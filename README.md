@@ -23,7 +23,12 @@ Together, the investigations show that Claude can construct and prove general tr
 - **Loops.** No whole-loop equivalence in investigation 3 is machine-checked; two of the published loop examples needed the authors' interactive proofs. The iteration lemmas do not show that Claude can prove loop transformations automatically.
 - **Modeling restrictions.** REFINITY models abstract code: abstract code is assumed to terminate, and thread interleavings, dynamic dispatch, allocation identity, `OutOfMemoryError` and stack depth are outside the models. Name capture and the number of replaced uses are side conditions outside the models. A model compares the return value, the thrown exception and selected memory locations, not the set of external calls our strategy observes; a pure call can disappear without changing a proved model.
 - **Proof trees.** The new runs keep proof obligations (`.zproof` bundles) and logs, not proof trees. The only proof trees are the authors' saved proofs in investigation 1.
-- **Spoon implementations: untested.** Claude received descriptions of the rules, not their Spoon implementations. Whether Claude can derive and prove a transformation's soundness from an existing Spoon implementation remains untested; it is a possible future experiment.
+- **Spoon implementations: untested.** Claude received descriptions of the rules, not their Spoon implementations. Whether Claude can derive and prove a transformation's soundness from an existing Spoon implementation remains untested; it is the next experiment (see [Next steps](#next-steps)).
+
+## Next steps
+
+- Select a small set of method-level transformation rules for Stage 1, starting with suitable rules already proved in the published KeY/REFINITY models and in our experiments. Before adopting a rule, establish that its formalization captures our definition of semantic equivalence and that its applicability conditions can be checked conservatively using Spoon. For additional rules, Claude develops the formalizations, proves their soundness and investigates their applicability conditions.
+- The next experiment evaluates whether Claude can establish the soundness of existing Spoon-based transformation implementations: given an implementation, whether the applicability checks it performs are sufficient to guarantee semantic preservation.
 
 ## Layout
 
