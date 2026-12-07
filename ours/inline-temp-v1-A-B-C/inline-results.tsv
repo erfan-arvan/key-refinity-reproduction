@@ -1,0 +1,9 @@
+A-exact	RESULT  CLOSED (proved) NODES   859   OPEN GOALS 0   TIME 3.125s 
+B-general	RESULT  CLOSED (proved) NODES   1363   OPEN GOALS 0   TIME 5.461s 
+B-neg-S-reads-x	RESULT  OPEN NODES   1435   OPEN GOALS 1   TIME 5.659s 
+B-neg-S-returns-or-throws	RESULT  OPEN NODES   3309   OPEN GOALS 3   TIME 8.832s 
+B-neg-S-writes-e-fp	RESULT  OPEN NODES   1344   OPEN GOALS 1   TIME 5.26s 
+B-neg-e-throws	RESULT  OPEN NODES   1963   OPEN GOALS 1   TIME 5.927s 
+C-conditional-unobservable-e	RESULT  CLOSED (proved) NODES   1707   OPEN GOALS 0   TIME 5.122s 
+C-neg-e-throws	RESULT  OPEN NODES   2651   OPEN GOALS 3   TIME 6.588s 
+C-neg-observable-side-effect	RESULT  OPEN NODES   1685   OPEN GOALS 2   TIME 5.698s 

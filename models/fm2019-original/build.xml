@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<project name="Abstract Execution" default="runTests" basedir=".">
+	<property name="src.dir" value="${basedir}/src" />
+	<property name="build.dir" value="${basedir}/bin" />
+	<property name="dist.dir" value="${basedir}/dist" />
+	<property name="ext.dir" value="${basedir}/lib" />
+
+	<target name="deploy" depends="compile" description="Create a JAR archive in the destination directory.">
+		<mkdir dir="${dist.dir}" />
+		<mkdir dir="${dist.dir}/lib" />
+		<mkdir dir="${dist.dir}/resources" />
+		<copy todir="${dist.dir}/lib">
+			<fileset file="${ext.dir}/KeY/components/key.util.jar" />
+			<fileset file="${ext.dir}/KeY/components/key.core.jar" />
+			<fileset file="${ext.dir}/junit-4.12.jar" />
+			<fileset file="${ext.dir}/hamcrest-core-1.3.jar" />
+			<fileset file="${ext.dir}/antlr.jar" />
+			<fileset file="${ext.dir}/recoderKey.jar" />
+		</copy>
+		<copy todir="${dist.dir}/resources">
+			<fileset dir="${basedir}/resources" />
+		</copy>
+		<jar destfile="${dist.dir}/abstract-execution-tests.jar" basedir="${build.dir}" manifest="${basedir}/META-INF/MANIFEST.MF" />
+	</target>
+
+	<target name="runTests" depends="compile">
+		<junit printsummary="withOutAndErr" haltonfailure="no" fork="yes" forkMode="once" haltonerror="no" enableTestListenerEvents="false" showoutput="yes" dir="${basedir}">
+			<jvmarg value="-Xmx3072m" />
+			<jvmarg value="-Dkey.disregardSettings=true" />
+			<jvmarg value="-ea" />
+			<classpath>
+				<pathelement location="${ext.dir}/KeY/components/key.util.jar" />
+				<pathelement location="${ext.dir}/KeY/components/key.core.jar" />
+				<pathelement location="${ext.dir}/junit-4.12.jar" />
+				<pathelement location="${ext.dir}/hamcrest-core-1.3.jar" />
+				<pathelement location="${ext.dir}/antlr.jar" />
+				<pathelement location="${ext.dir}/recoderKey.jar" />
+				<pathelement path="${basedir}/bin" />
+			</classpath>
+			<formatter type="brief" usefile="false" />
+			<test name="org.key_project.abstract_execution.test.suite.RefactoringTestSuite" />
+		</junit>
+	</target>
+
+	<target name="compile" depends="copy" description="Compile all source files into the build directory.">
+		<mkdir dir="${build.dir}" />
+		<javac srcdir="${src.dir}" destdir="${build.dir}" includeantruntime="false" source="1.8" target="1.8" deprecation="off" debug="on" depend="${build.depend}" optimize="off">
+			<classpath>
+				<pathelement location="${ext.dir}/KeY/components/key.util.jar" />
+				<pathelement location="${ext.dir}/KeY/components/key.core.jar" />
+				<pathelement location="${ext.dir}/junit-4.12.jar" />
+				<pathelement location="${ext.dir}/hamcrest-core-1.3.jar" />
+				<pathelement location="${ext.dir}/antlr.jar" />
+				<pathelement location="${ext.dir}/recoderKey.jar" />
+			</classpath>
+		</javac>
+	</target>
+
+	<target name="prepare">
+		<echo message="Please set (if you have not yet done so)  the environment variable ANT_OPTS to -Xms512m -Xmx512m" />
+		<property name="lib.dir" value="${basedir}/../key.core/lib" />
+		<mkdir dir="${build.dir}" />
+	</target>
+
+	<target name="copy" depends="prepare" description="Copy all resources into the binary directory.">
+		<copy todir="${build.dir}">
+			<fileset dir="${basedir}/resources/" />
+		</copy>
+		<copy todir="${build.dir}/META-INF">
+			<fileset dir="${basedir}/META-INF/" />
+		</copy>
+	</target>
+
+	<target name="clean" description="Deletes all generated files and folders.">
+		<delete dir="${build.dir}" />
+		<delete dir="${dist.dir}" />
+	</target>
+
+	<target name="build.dir" depends="prepare">
+		<mkdir dir="${build.dir}" />
+	</target>
+
+	<target name="zip">
+		<zip destfile="${dist.dir}/AbstractExecution.zip" basedir="." excludes="${build.dir}, ${dist.dir}, .*" />
+	</target>
+</project>

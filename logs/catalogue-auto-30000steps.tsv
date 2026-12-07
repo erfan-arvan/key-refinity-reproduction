@@ -1,0 +1,33 @@
+bundled	./ConsolidateConditionalExpression/Correct-NoShortCircuit/ConsolidateConditionalExpression-ORs.aer	RESULT  CLOSED (proved) NODES   2753   OPEN GOALS 0   TIME 5.969s 
+bundled	./ConsolidateConditionalExpression/Correct/ConsolidateConditionalExpression-ANDs.aer	RESULT  CLOSED (proved) NODES   2553   OPEN GOALS 0   TIME 10.227s 
+bundled	./ConsolidateConditionalExpression/Correct/ConsolidateConditionalExpression-ORs.aer	RESULT  CLOSED (proved) NODES   3960   OPEN GOALS 0   TIME 20.433s 
+bundled	./ConsolidateConditionalExpression/InCorrect-NoShortCircuit/ConsolidateConditionalExpression-ANDs.aer	RESULT  OPEN NODES   2641   OPEN GOALS 2   TIME 10.03s 
+bundled	./ConsolidateConditionalExpression/InCorrect-NoShortCircuit/ConsolidateConditionalExpression-ORs.aer	RESULT  OPEN NODES   5099   OPEN GOALS 6   TIME 19.952s 
+bundled	./ConsolidateDuplicateConditionalFragments/ExtractPostfix/consolidateDuplicateConditionalFragments.aer	RESULT  CLOSED (proved) NODES   4564   OPEN GOALS 0   TIME 17.359s 
+bundled	./ConsolidateDuplicateConditionalFragments/ExtractPostfixFromTryCatchCorrect/consolidateDuplicateConditionalFragments.aer	RESULT  CLOSED (proved) NODES   3067   OPEN GOALS 0   TIME 16.917s 
+bundled	./ConsolidateDuplicateConditionalFragments/ExtractPostfixFromTryCatchNoFinallyCorrect/consolidateDuplicateConditionalFragments.aer	RESULT  CLOSED (proved) NODES   3364   OPEN GOALS 0   TIME 14.725s 
+bundled	./ConsolidateDuplicateConditionalFragments/ExtractPrefixCorrect/consolidateDuplicateConditionalFragments.aer	RESULT  CLOSED (proved) NODES   6553   OPEN GOALS 0   TIME 16.125s 
+bundled	./ConsolidateDuplicateConditionalFragments/ExtractPrefixIncorrect/consolidateDuplicateConditionalFragments.aer	RESULT  OPEN NODES   15309   OPEN GOALS 49   TIME 47.363s 
+bundled	./DecomposeConditional/Correct/decomposeConditional.aer	RESULT  CLOSED (proved) NODES   3450   OPEN GOALS 0   TIME 10.197s 
+bundled	./ExtractMethod/CorrectExceptionAllowed/extractMethodRefactoring-SurroundingTry.aer	RESULT  CLOSED (proved) NODES   4364   OPEN GOALS 0   TIME 27.593s 
+bundled	./ExtractMethod/CorrectExceptionAllowed/extractMethodRefactoring-UnchangedVar.aer	RESULT  CLOSED (proved) NODES   1261   OPEN GOALS 0   TIME 4.125s 
+bundled	./ExtractMethod/CorrectSpecified/extractMethodRefactoring.aer	RESULT  CLOSED (proved) NODES   2949   OPEN GOALS 0   TIME 17.587s 
+bundled	./ExtractMethod/IncorrectQThrowsException/extractMethodRefactoring.aer	RESULT  OPEN NODES   3163   OPEN GOALS 1   TIME 17.347s 
+bundled	./LoopExtraction/Correct/loopExtraction.aer	RESULT  CLOSED (proved) NODES   8268   OPEN GOALS 0   TIME 52.311s 
+bundled	./LoopExtraction/Simplified/loopExtraction.aer	RESULT  CLOSED (proved) NODES   5990   OPEN GOALS 0   TIME 30.794s 
+bundled	./MoveStatementsToCallers/Correct/MoveStatementsToCallers.aer	RESULT  CLOSED (proved) NODES   2149   OPEN GOALS 0   TIME 7.799s 
+bundled	./MoveStatementsToCallers/Wrong/MoveStatementsToCallers-MovedReturns.aer	RESULT  OPEN NODES   2495   OPEN GOALS 1   TIME 7.802s 
+bundled	./RemoveControlFlag/Correct/RemoveControlFlag.aer	RESULT  CLOSED (proved) NODES   20373   OPEN GOALS 0   TIME 87.984s 
+bundled	./ReplaceExceptionWithTest/CorrectImplicitRollback/replaceExceptionWithTest.aer	RESULT  CLOSED (proved) NODES   2263   OPEN GOALS 0   TIME 5.914s 
+bundled	./ReplaceExceptionWithTest/CorrectRollback/replaceExceptionWithTest.aer	RESULT  CLOSED (proved) NODES   3674   OPEN GOALS 0   TIME 9.376s 
+bundled	./ReplaceExceptionWithTest/CorrectWithoutRollback/replaceExceptionWithTest.aer	RESULT  CLOSED (proved) NODES   3763   OPEN GOALS 0   TIME 8.581s 
+bundled	./ReplaceExceptionWithTest/IncorrectMissingRollback/replaceExceptionWithTest.aer	RESULT  OPEN NODES   2689   OPEN GOALS 9   TIME 5.984s 
+bundled	./SlideStatements/Correct/slideStatements.aer	RESULT  CLOSED (proved) NODES   3966   OPEN GOALS 0   TIME 8.804s 
+bundled	./SlideStatements/Correct/slideStatementsWeakenedPostCond.aer	RESULT  CLOSED (proved) NODES   4166   OPEN GOALS 0   TIME 8.847s 
+bundled	./SplitLoop/Correct/SplitLoop-Simple.aer	RESULT  OPEN NODES   12466   OPEN GOALS 8   TIME 46.007s 
+bundled	./SplitLoop/Correct/SplitLoop.aer	RESULT  CLOSED (proved) NODES   15538   OPEN GOALS 0   TIME 71.302s 
+bundled	./StrongestLoopInv/strongestLoopInv.aer	RESULT  CLOSED (proved) NODES   4862   OPEN GOALS 0   TIME 19.99s 
+parallelization	rs/CUElimination/CUElimination.aer	RESULT  CLOSED (proved) NODES   1286   OPEN GOALS 0   TIME 4.297s 
+parallelization	rs/GeometricDecomposition/GeometricDecomposition.aer	RESULT  OPEN NODES   30546   OPEN GOALS 335   TIME 90.447s 
+parallelization	rs/LoopSplitting/LoopSplitting.aer	RESULT  OPEN NODES   30163   OPEN GOALS 73   TIME 187.359s 
+DONE

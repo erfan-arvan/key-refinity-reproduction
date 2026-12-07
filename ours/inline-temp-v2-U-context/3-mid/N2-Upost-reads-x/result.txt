@@ -1,0 +1,1 @@
+N2-Upost-reads-x	RESULT  OPEN NODES   3238   OPEN GOALS 9   TIME 19.986s 

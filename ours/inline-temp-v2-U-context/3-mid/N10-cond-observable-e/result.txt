@@ -1,0 +1,1 @@
+N10-cond-observable-e	RESULT  OPEN NODES   10874   OPEN GOALS 37   TIME 66.797s 

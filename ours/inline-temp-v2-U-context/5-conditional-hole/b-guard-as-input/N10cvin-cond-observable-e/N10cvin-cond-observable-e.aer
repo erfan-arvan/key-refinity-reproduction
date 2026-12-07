@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(x, relevant) &amp;&amp;
+  @   \disjoint(x, frameE) &amp;&amp;
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(x, frameMid) &amp;&amp;
+  @   \disjoint(x, footprintMid) &amp;&amp;
+  @   \disjoint(x, frameUpost) &amp;&amp;
+  @   \disjoint(x, footprintUpost) &amp;&amp;
+  @   \disjoint(h, relevant) &amp;&amp;
+  @   \disjoint(h, frameE) &amp;&amp;
+  @   \disjoint(h, footprintE) &amp;&amp;
+  @   \disjoint(h, frameMid) &amp;&amp;
+  @   \disjoint(h, footprintMid) &amp;&amp;
+  @   \disjoint(frameMid, footprintE) &amp;&amp;
+  @   \disjoint(frameE, footprintMid) &amp;&amp;
+  @   \disjoint(frameE, frameMid) &amp;&amp;
+  @   \disjoint(cv, relevant) &amp;&amp;
+  @   \disjoint(cv, frameE) &amp;&amp;
+  @   \disjoint(cv, frameMid) &amp;&amp;
+  @   \disjoint(cv, frameUpost) &amp;&amp;
+  @   \disjoint(frameE, footprintUpost);
+  @*/
+
+x = (/*@ assignable frameE;
+    @ accessible footprintE;
+    @ exceptional_behavior requires false;
+    @*/
+   \abstract_expression int e);
+
+/*@ assignable frameMid;
+  @ accessible footprintMid;
+  @ exceptional_behavior requires false;
+  @ return_behavior requires false;
+  @*/
+\abstract_statement Mid;
+
+if (cv) {
+  h = x;
+}
+
+/*@ assignable frameUpost;
+  @ accessible footprintUpost;
+  @ exceptional_behavior requires throwsExcUpost(\value(footprintUpost));
+  @ return_behavior requires returnsUpost(\value(footprintUpost));
+  @*/
+\abstract_statement Upost;</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(x, relevant) &amp;&amp;
+  @   \disjoint(x, frameE) &amp;&amp;
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(x, frameMid) &amp;&amp;
+  @   \disjoint(x, footprintMid) &amp;&amp;
+  @   \disjoint(x, frameUpost) &amp;&amp;
+  @   \disjoint(x, footprintUpost) &amp;&amp;
+  @   \disjoint(h, relevant) &amp;&amp;
+  @   \disjoint(h, frameE) &amp;&amp;
+  @   \disjoint(h, footprintE) &amp;&amp;
+  @   \disjoint(h, frameMid) &amp;&amp;
+  @   \disjoint(h, footprintMid) &amp;&amp;
+  @   \disjoint(frameMid, footprintE) &amp;&amp;
+  @   \disjoint(frameE, footprintMid) &amp;&amp;
+  @   \disjoint(frameE, frameMid) &amp;&amp;
+  @   \disjoint(cv, relevant) &amp;&amp;
+  @   \disjoint(cv, frameE) &amp;&amp;
+  @   \disjoint(cv, frameMid) &amp;&amp;
+  @   \disjoint(cv, frameUpost) &amp;&amp;
+  @   \disjoint(frameE, footprintUpost);
+  @*/
+
+/*@ assignable frameMid;
+  @ accessible footprintMid;
+  @ exceptional_behavior requires false;
+  @ return_behavior requires false;
+  @*/
+\abstract_statement Mid;
+
+if (cv) {
+  h = (/*@ assignable frameE;
+    @ accessible footprintE;
+    @ exceptional_behavior requires false;
+    @*/
+   \abstract_expression int e);
+}
+
+/*@ assignable frameUpost;
+  @ accessible footprintUpost;
+  @ exceptional_behavior requires throwsExcUpost(\value(footprintUpost));
+  @ return_behavior requires returnsUpost(\value(footprintUpost));
+  @*/
+\abstract_statement Upost;</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameMid"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintMid"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameUpost"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintUpost"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions/>
+    <predicates>
+        <predicate predName="throwsExcUpost"><argSort>any</argSort></predicate>
+        <predicate predName="returnsUpost"><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="x"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="h"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="boolean" varName="cv"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

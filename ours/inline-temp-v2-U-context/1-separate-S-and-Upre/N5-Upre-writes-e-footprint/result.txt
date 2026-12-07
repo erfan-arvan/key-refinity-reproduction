@@ -1,0 +1,1 @@
+N5-Upre-writes-e-footprint	RESULT  OPEN NODES   4103   OPEN GOALS 9   TIME 36.562s 

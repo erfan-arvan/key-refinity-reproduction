@@ -1,0 +1,1 @@
+C-neg-observable-side-effect	RESULT  OPEN NODES   1685   OPEN GOALS 2   TIME 5.698s 

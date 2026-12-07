@@ -1,0 +1,4 @@
+Mcvin-cond	RESULT  OPEN NODES   5776   OPEN GOALS 18   TIME 31.536s 
+N10cvin-cond-observable-e	RESULT  OPEN NODES   5753   OPEN GOALS 18   TIME 32.585s 
+N12cvin-cond-Upost-reads-e-effects	RESULT  OPEN NODES   5726   OPEN GOALS 18   TIME 30.053s 
+N13cvin-cond-e-may-throw	RESULT  OPEN NODES   8602   OPEN GOALS 28   TIME 44.804s 

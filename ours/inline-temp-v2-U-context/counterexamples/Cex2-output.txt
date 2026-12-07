@@ -1,0 +1,33 @@
+N1-x-live-after-U              DIFFERENT
+                                 before: res=14 log=7 counter=0 a=3
+                                 after:  res=14 log=0 counter=0 a=3
+N2-Upost-reads-x               DIFFERENT
+                                 before: res=14 log=0 counter=0 a=3
+                                 after:  res=7 log=0 counter=0 a=3
+N3-Mid-writes-x                DIFFERENT
+                                 before: res=200 log=0 counter=0 a=3
+                                 after:  res=14 log=0 counter=0 a=3
+N4-Mid-reads-x                 DIFFERENT
+                                 before: res=14 log=7 counter=0 a=3
+                                 after:  res=14 log=0 counter=0 a=3
+N5-Mid-writes-e-footprint      DIFFERENT
+                                 before: res=14 log=0 counter=0 a=0
+                                 after:  res=8 log=0 counter=0 a=0
+N6-e-writes-Mid-footprint      DIFFERENT
+                                 before: res=2 log=1 counter=1 a=3
+                                 after:  res=2 log=0 counter=1 a=3
+N7-e-Mid-write-write           DIFFERENT
+                                 before: res=2 log=0 counter=10 a=3
+                                 after:  res=22 log=0 counter=11 a=3
+N8-e-may-throw                 DIFFERENT
+                                 before: threw, res=0 log=0 counter=0 a=0
+                                 after:  threw, res=0 log=1 counter=0 a=0
+N9-Mid-may-complete-abruptly   DIFFERENT
+                                 before: returned, res=0 log=0 counter=1 a=3
+                                 after:  returned, res=0 log=0 counter=0 a=3
+N10-cond-observable-e          DIFFERENT
+                                 before: res=0 log=0 counter=1 a=3
+                                 after:  res=0 log=0 counter=0 a=3
+N11-weak-without-case-split    DIFFERENT
+                                 before: threw, res=0 log=0 counter=0 a=0
+                                 after:  returned, res=0 log=0 counter=0 a=0

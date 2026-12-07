@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="eNeverThrows &lt;==&gt; (\forall any fp; !throwsExcE(fp)) &amp;&amp;
+betweenNormal &lt;==&gt; ((\forall any fp; !throwsExcS(fp) &amp;&amp; !returnsS(fp)) &amp;&amp;
+                    (\forall any fp; !throwsExcUpre(fp) &amp;&amp; !returnsUpre(fp)))" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(x, relevant) &amp;&amp;
+  @   \disjoint(x, frameE) &amp;&amp;
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(x, frameS) &amp;&amp;
+  @   \disjoint(x, footprintS) &amp;&amp;
+  @   \disjoint(x, frameUpre) &amp;&amp;
+  @   \disjoint(x, footprintUpre) &amp;&amp;
+  @   \disjoint(x, frameUpost) &amp;&amp;
+  @   \disjoint(x, footprintUpost) &amp;&amp;
+  @   \disjoint(h, relevant) &amp;&amp;
+  @   \disjoint(h, frameE) &amp;&amp;
+  @   \disjoint(h, footprintE) &amp;&amp;
+  @   \disjoint(h, frameS) &amp;&amp;
+  @   \disjoint(h, footprintS) &amp;&amp;
+  @   \disjoint(h, frameUpre) &amp;&amp;
+  @   \disjoint(h, footprintUpre) &amp;&amp;
+  @   \disjoint(frameS, footprintE) &amp;&amp;
+  @   \disjoint(frameUpre, footprintE) &amp;&amp;
+  @   \disjoint(frameE, footprintS) &amp;&amp;
+  @   \disjoint(frameE, footprintUpre) &amp;&amp;
+  @   \disjoint(frameE, frameS) &amp;&amp;
+  @   \disjoint(frameE, frameUpre) &amp;&amp;
+  @   ((eNeverThrows &amp;&amp; betweenNormal) ||
+  @    (eNeverThrows &amp;&amp; \disjoint(frameE, relevant)) ||
+  @    (betweenNormal &amp;&amp; \disjoint(frameS, relevant) &amp;&amp; \disjoint(frameUpre, relevant)));
+  @*/
+
+x = (/*@ assignable frameE;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+
+/*@ assignable frameS;
+  @ accessible footprintS;
+  @ exceptional_behavior requires throwsExcS(\value(footprintS));
+  @ return_behavior requires returnsS(\value(footprintS));
+  @*/
+\abstract_statement S;
+
+/*@ assignable frameUpre;
+  @ accessible footprintUpre;
+  @ exceptional_behavior requires throwsExcUpre(\value(footprintUpre));
+  @ return_behavior requires returnsUpre(\value(footprintUpre));
+  @*/
+\abstract_statement Upre;
+
+h = x;
+
+/*@ assignable frameUpost;
+  @ accessible footprintUpost;
+  @ exceptional_behavior requires throwsExcUpost(\value(footprintUpost));
+  @ return_behavior requires returnsUpost(\value(footprintUpost));
+  @*/
+\abstract_statement Upost;</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(x, relevant) &amp;&amp;
+  @   \disjoint(x, frameE) &amp;&amp;
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(x, frameS) &amp;&amp;
+  @   \disjoint(x, footprintS) &amp;&amp;
+  @   \disjoint(x, frameUpre) &amp;&amp;
+  @   \disjoint(x, footprintUpre) &amp;&amp;
+  @   \disjoint(x, frameUpost) &amp;&amp;
+  @   \disjoint(x, footprintUpost) &amp;&amp;
+  @   \disjoint(h, relevant) &amp;&amp;
+  @   \disjoint(h, frameE) &amp;&amp;
+  @   \disjoint(h, footprintE) &amp;&amp;
+  @   \disjoint(h, frameS) &amp;&amp;
+  @   \disjoint(h, footprintS) &amp;&amp;
+  @   \disjoint(h, frameUpre) &amp;&amp;
+  @   \disjoint(h, footprintUpre) &amp;&amp;
+  @   \disjoint(frameS, footprintE) &amp;&amp;
+  @   \disjoint(frameUpre, footprintE) &amp;&amp;
+  @   \disjoint(frameE, footprintS) &amp;&amp;
+  @   \disjoint(frameE, footprintUpre) &amp;&amp;
+  @   \disjoint(frameE, frameS) &amp;&amp;
+  @   \disjoint(frameE, frameUpre) &amp;&amp;
+  @   ((eNeverThrows &amp;&amp; betweenNormal) ||
+  @    (eNeverThrows &amp;&amp; \disjoint(frameE, relevant)) ||
+  @    (betweenNormal &amp;&amp; \disjoint(frameS, relevant) &amp;&amp; \disjoint(frameUpre, relevant)));
+  @*/
+
+/*@ assignable frameS;
+  @ accessible footprintS;
+  @ exceptional_behavior requires throwsExcS(\value(footprintS));
+  @ return_behavior requires returnsS(\value(footprintS));
+  @*/
+\abstract_statement S;
+
+/*@ assignable frameUpre;
+  @ accessible footprintUpre;
+  @ exceptional_behavior requires throwsExcUpre(\value(footprintUpre));
+  @ return_behavior requires returnsUpre(\value(footprintUpre));
+  @*/
+\abstract_statement Upre;
+
+h = (/*@ assignable frameE;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+
+/*@ assignable frameUpost;
+  @ accessible footprintUpost;
+  @ exceptional_behavior requires throwsExcUpost(\value(footprintUpost));
+  @ return_behavior requires returnsUpost(\value(footprintUpost));
+  @*/
+\abstract_statement Upost;</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameS"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintS"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameUpre"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintUpre"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameUpost"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintUpost"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions/>
+    <predicates>
+        <predicate predName="throwsExcUpost"><argSort>any</argSort></predicate>
+        <predicate predName="returnsUpost"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcE"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcS"><argSort>any</argSort></predicate>
+        <predicate predName="returnsS"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcUpre"><argSort>any</argSort></predicate>
+        <predicate predName="returnsUpre"><argSort>any</argSort></predicate>
+        <predicate predName="eNeverThrows"/>
+        <predicate predName="betweenNormal"/>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="x"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="h"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

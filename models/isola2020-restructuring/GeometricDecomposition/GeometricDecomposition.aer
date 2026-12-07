@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="// t is positive, N is greater than 1 (at least 2 portions) and&#10;// smaller than t (no singleton portions) and t is divisible by N&#10;&#10;t &gt;= 0 &amp;&amp; N &gt; 1 &amp;&amp; N &lt; t &amp;&amp; (\exists int k; k &gt;= 0; k * (int) N == t)&#10;&#10;// Subframes are subframes of the whole loop frame&#10;&#10;&amp;&amp; (\forall int i; i &gt;= 0 &amp;&amp; i &lt; N; \subset(subFrame(i), loopFrame))&#10;&#10;// Subframes are disjoint&#10;&#10;&amp;&amp; (\forall int i; i &gt;= 0 &amp;&amp; i &lt; N;&#10;     (\forall int j; j &gt;= 0 &amp;&amp; j &lt; N &amp;&amp; i != j;&#10;       \disjoint(subFrame(i), subFrame(j))))&#10;&#10;// Subframes span the whole loop frame&#10;&#10;&amp;&amp; (\forall Object o; (\forall \field f;&#10;     (\disjoint(\singleton(o,f), loopFrame) ||&#10;       (\exists int i; i &gt;= 0 &amp;&amp; i &lt; N;&#10;         !\disjoint(\singleton(o,f), subFrame(i))))))&#10;&#10;&amp;&amp;  (\forall \progvar pv;&#10;      (\disjoint(pv, loopFrame) ||&#10;        (\exists int i; i &gt;= 0 &amp;&amp; i &lt; N;&#10;          !\disjoint(pv, subFrame(i)))))&#10;&#10;// Strongest invariant property&#10;&#10;&amp;&amp; (\exists any _fr; (\exists int _i;&#10;     (\forall any fr; (\forall int i; (&#10;            (i &gt;= 0 &amp;&amp; i &lt;= t &amp;&amp; i &gt;= t &amp;&amp;&#10;             (\forall int k; k &gt;= 0 &amp;&amp; k &lt; i; loopInv(k, fr)))&#10;       &lt;==&gt; (_fr == fr &amp;&amp; _i == i)&#10;   )))))" postCondition="\result_1==\result_2">
+    <programOne>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int i = 0;
+
+/*@ ae_constraint
+  @   \disjoint(i, loopFrame) &amp;&amp;
+  @   \disjoint(t, loopFrame) &amp;&amp;
+  @   \disjoint(N, loopFrame);
+  @*/
+{ ; }
+
+
+/*@ loop_invariant
+  @   i &gt;= 0 &amp;&amp; i &lt;= t &amp;&amp;
+  @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt; i;
+  @     partialLoopInv(k, \value(subFrame(k / (t / N)))));
+  @ assignable loopFrame;
+  @ decreases t - i;
+  @*/
+while (i &lt; t) {
+    //@ ghost int j = i / (t/N);
+
+    /*@ ae_constraint
+      @   \disjoint(i, loopFrame) &amp;&amp;
+      @   \disjoint(j, loopFrame) &amp;&amp;
+      @   \disjoint(t, loopFrame) &amp;&amp;
+      @   \disjoint(N, loopFrame);
+      @*/
+    { ; }
+
+    /*@ assignable subFrame(j);
+      @ accessible subFrame(j);
+      @ normal_behavior ensures
+      @   (\forall int k; k &gt;= j * (t / N) &amp;&amp; k &lt;= i;
+      @     partialLoopInv(k, \value(subFrame(j))));
+      @ exceptional_behavior requires false;
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement OrigBody;
+
+    i++;
+}
+
+/*@ ae_constraint
+  @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt; t;
+  @     partialLoopInv(k, \value(subFrame(k / (t / N))))) &lt;==&gt;
+  @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt; t;
+  @     loopInv(k, \value(loopFrame)));
+  @*/
+{ ; }</programOne>
+    <programTwo>int j = 0;
+
+/*@ ae_constraint
+  @   \disjoint(j, loopFrame) &amp;&amp;
+  @   \disjoint(t, loopFrame) &amp;&amp;
+  @   \disjoint(N, loopFrame);
+  @*/
+{ ; }
+
+/*@ loop_invariant
+  @   j &gt;= 0 &amp;&amp; j &lt;= N &amp;&amp;
+  @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt; j * (t / N);
+  @     partialLoopInv(k, \value(subFrame(k / (t / N)))));
+  @ assignable loopFrame;
+  @ decreases N - j;
+  @*/
+while (j &lt; N) {
+    int i = j * (t / N);
+
+    /*@ ae_constraint
+      @   \disjoint(i, loopFrame) &amp;&amp;
+      @   \disjoint(j, loopFrame) &amp;&amp;
+      @   \disjoint(t, loopFrame) &amp;&amp;
+      @   \disjoint(N, loopFrame);
+      @*/
+    { ; }
+
+    /*@ loop_invariant
+      @   i &gt;= j * (t / N) &amp;&amp; i &lt;= (j + 1) * (t / N) &amp;&amp;
+      @   (\forall int k; k &gt;= j * (t / N) &amp;&amp; k &lt; i;
+      @     partialLoopInv(k, \value(subFrame(j))));
+      @ assignable subFrame(j);
+      @ decreases t - i;
+      @*/
+    while (i &lt; (j + 1) * (t / N)) {
+
+
+        /*@ ae_constraint
+          @   \disjoint(i, loopFrame) &amp;&amp;
+          @   \disjoint(j, loopFrame) &amp;&amp;
+          @   \disjoint(t, loopFrame) &amp;&amp;
+          @   \disjoint(N, loopFrame);
+          @*/
+        { ; }
+
+        /*@ assignable subFrame(j);
+          @ accessible subFrame(j);
+          @ normal_behavior ensures
+          @   (\forall int k; k &gt;= j * (t / N) &amp;&amp; k &lt;= i;
+          @     partialLoopInv(k, \value(subFrame(j))));
+          @ exceptional_behavior requires false;
+          @ return_behavior requires false;
+          @ break_behavior requires false;
+          @ continue_behavior requires false;
+          @*/
+        \abstract_statement OrigBody;
+
+        i++;
+    }
+
+    /*@ ae_constraint
+      @   \disjoint(i, loopFrame) &amp;&amp;
+      @   \disjoint(j, loopFrame) &amp;&amp;
+      @   \disjoint(t, loopFrame) &amp;&amp;
+      @   \disjoint(N, loopFrame);
+      @*/
+    { ; }
+
+    j++;
+}
+
+/*@ ae_constraint
+  @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt; t;
+  @     partialLoopInv(k, \value(subFrame(k / (t / N))))) &lt;==&gt;
+  @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt; t;
+  @     loopInv(k, \value(loopFrame)));
+  @*/
+{ ; }</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="loopFrame">
+            <relevantOne>0</relevantOne>
+            <relevantTwo>0</relevantTwo>
+            <resultSortName>LocSet</resultSortName>
+        </locationSet>
+        <locationSet funcName="subFrame">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+            <resultSortName>LocSet</resultSortName>
+            <argSort>int</argSort>
+        </locationSet>
+    </locationSets>
+    <functions/>
+    <predicates>
+        <predicate predName="partialLoopInv">
+            <argSort>int</argSort>
+            <argSort>any</argSort>
+        </predicate>
+        <predicate predName="loopInv">
+            <argSort>int</argSort>
+            <argSort>any</argSort>
+        </predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="t">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        </programVariable>
+        <programVariable typeName="int" varName="N">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        </programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

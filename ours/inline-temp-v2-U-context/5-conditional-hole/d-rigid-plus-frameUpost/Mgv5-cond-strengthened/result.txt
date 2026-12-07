@@ -1,0 +1,1 @@
+Mgv5-cond-strengthened	RESULT  OPEN NODES   5443   OPEN GOALS 3   TIME 22.053s 

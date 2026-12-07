@@ -1,0 +1,6 @@
+W1-e-never-throws-Mid-may-be-abrupt-e-unobservable	RESULT  CLOSED (proved) NODES   4062   OPEN GOALS 0   TIME 20.846s 
+W2-e-may-throw-Mid-normal-Mid-unobservable	RESULT  CLOSED (proved) NODES   3218   OPEN GOALS 0   TIME 17.307s 
+Mcv-cond	RESULT  OPEN NODES   9564   OPEN GOALS 36   TIME 47.071s 
+N10cv-cond-observable-e	RESULT  OPEN NODES   9538   OPEN GOALS 36   TIME 49.76s 
+N12cv-cond-Upost-reads-e-effects	RESULT  OPEN NODES   9487   OPEN GOALS 36   TIME 51.16s 
+N13cv-cond-e-may-throw	RESULT  OPEN NODES   10865   OPEN GOALS 40   TIME 55.911s 

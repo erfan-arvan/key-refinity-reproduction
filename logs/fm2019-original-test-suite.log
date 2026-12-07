@@ -1,0 +1,89 @@
+Closed proof "Consolidate Duplicate Conditional Fragments (Prefix)".
+Nodes:           3806
+Auto mode time:  5450 ms
+TEST	TestConsolidateDuplicateConditionalFragmentsRefactoring	correctConsolidateDuplicateConditionalFragmentsRefactoringPrefixVariant	PASS	8.003s
+Closed proof "Consolidate Duplicate Conditional Fragments (Postfix)".
+Nodes:           3829
+Auto mode time:  3016 ms
+TEST	TestConsolidateDuplicateConditionalFragmentsRefactoring	correctConsolidateDuplicateConditionalFragmentsRefactoring	PASS	3.354s
+Closed proof "Consolidate Duplicate Conditional Fragments (Try Catch Postfix, no finally)".
+Nodes:           5025
+Auto mode time:  7729 ms
+TEST	TestConsolidateDuplicateConditionalFragmentsRefactoring	correctConsolidateDuplicateConditionalFragmentsRefactoringTryCatchNoFinallyVariant	PASS	8.084s
+Closed proof "Consolidate Duplicate Conditional Fragments (Try Catch Postfix)".
+Nodes:           4509
+Auto mode time:  5564 ms
+TEST	TestConsolidateDuplicateConditionalFragmentsRefactoring	correctConsolidateDuplicateConditionalFragmentsRefactoringTryCatchFinallyVariant	PASS	5.955s
+Closed proof "Consolidate Duplicate Conditional Fragments (complex abstract expression)".
+Nodes:           7440
+Auto mode time:  10378 ms
+TEST	TestConsolidateDuplicateConditionalFragmentsRefactoring	correctConsolidateDuplicateConditionalFragmentsAsSlideStatements	PASS	10.634s
+TEST	TestConsolidateDuplicateConditionalFragmentsRefactoring	incorrectConsolidateDuplicateConditionalFragmentsRefactoringPrefixVariantUnspecified	PASS	4.733s
+TEST	TestExtractMethodRefactoring	incorrectExtractMethodRefactoringToPermissiveAssignable	PASS	4.875s
+Closed proof "Extract Method (Reload)".
+Nodes:           3003
+TEST	TestExtractMethodRefactoring	correctExtractMethodRefactoringReload	PASS	0.724s
+Closed proof "Extract Method".
+Nodes:           3003
+Auto mode time:  6009 ms
+TEST	TestExtractMethodRefactoring	correctExtractMethodRefactoring	PASS	6.266s
+TEST	TestExtractMethodRefactoring	incorrectExtractMethodRefactoringWrongAccessible	PASS	0.113s
+TEST	TestExtractMethodRefactoring	incorrectExtractMethodRefactoringWithoutReturnSpec	PASS	6.189s
+Closed proof "Extract Method (with field)".
+Nodes:           2919
+Auto mode time:  4518 ms
+TEST	TestExtractMethodRefactoring	correctExtractMethodRefactoringField	PASS	4.82s
+Closed proof "Decompose Conditional".
+Nodes:           5949
+Auto mode time:  9532 ms
+TEST	TestDecomposeConditionalRefactoring	correctDecomposeConditionalRefactoring	PASS	9.788s
+TEST	TestReplaceExceptionWithTestRefactoring	incorrectReplaceExceptionWithTestRefactoringMissingRollback	PASS	0.349s
+Closed proof "Replace Exception with Test (Single Variable Rollback)".
+Nodes:           14171
+Auto mode time:  21278 ms
+TEST	TestReplaceExceptionWithTestRefactoring	correctReplaceExceptionWithTestRollbackForSinglePVRefactoring	PASS	21.624s
+Closed proof "Replace Exception with Test (Skolem Locset Rollback)".
+Nodes:           18560
+Auto mode time:  28608 ms
+TEST	TestReplaceExceptionWithTestRefactoring	correctReplaceExceptionWithTestRollbackForSkolemLocsetRefactoring	PASS	28.952s
+Closed proof "Slide Statements".
+Nodes:           7168
+Auto mode time:  14310 ms
+TEST	TestSlideStatementsRefactoring	correctSlideStatementsRefactoring	PASS	14.544s
+Closed proof "Move Statements to Callers".
+Nodes:           2879
+Auto mode time:  3215 ms
+TEST	TestMoveStatementsToCallersRefactoring	correctMoveStatementsToCallersRefactoring	PASS	3.429s
+    1: 'script 'removeControlFlag.script''
+Dec 07, 2026 3:09:40 PM de.uka.ilkd.key.macros.scripts.ScriptCommand execute
+INFO: Included script /tmp/claude-0/s/386389836444/scratchpad/web/fm19/x/resources/RemoveControlFlag/Correct/removeControlFlag.script
+Closed proof "Remove Control Flag (Manuall Unrolling)".
+Nodes:           8907
+Auto mode time:  15578 ms
+TEST	TestRemoveControlFlagRefactoring	correctRemoveControlFlagRefactoringSearchProof	PASS	15.953s
+Closed proof "Remove Control Flag (Manuall Unrolling, Reload)".
+Nodes:           8907
+TEST	TestRemoveControlFlagRefactoring	correctRemoveControlFlagRefactoringLoadProof	PASS	1.205s
+    1: 'script 'removeControlFlag.script''
+Dec 07, 2026 3:09:58 PM de.uka.ilkd.key.macros.scripts.ScriptCommand execute
+INFO: Included script /tmp/claude-0/s/386389836444/scratchpad/web/fm19/x/resources/RemoveControlFlag/CorrectWithUnrollingInvRule/removeControlFlag.script
+Closed proof "Remove Control Flag (Unrolling Inv Rule)".
+Nodes:           8923
+Auto mode time:  15223 ms
+TEST	TestRemoveControlFlagRefactoring	correctRemoveControlFlagWithUnrollingInvRuleRefactoringSearchProof	PASS	15.543s
+Closed proof "Remove Control Flag (Unrolling Inv Rule, reload)".
+Nodes:           8923
+TEST	TestRemoveControlFlagRefactoring	correctRemoveControlFlagWithUnrollingInvRuleRefactoringLoadProof	PASS	1.287s
+Closed proof "Split Loop (Reload)".
+Nodes:           40195
+TEST	TestSplitLoopRefactoring	correctSplitLoopRefactoringLoadProof	PASS	8.127s
+    1: 'script 'splitLoopRefactoring.script''
+Dec 07, 2026 3:10:22 PM de.uka.ilkd.key.macros.scripts.ScriptCommand execute
+INFO: Included script /tmp/claude-0/s/386389836444/scratchpad/web/fm19/x/resources/SplitLoop/Correct/splitLoopRefactoring.script
+Dec 07, 2026 3:10:22 PM de.uka.ilkd.key.macros.scripts.LeaveCommand execute
+INFO: Deactivating 7
+Closed proof "Split Loop".
+Nodes:           40195
+Auto mode time:  147326 ms
+TEST	TestSplitLoopRefactoring	correctSplitLoopRefactoringSearchProof	PASS	147.813s
+SUMMARY run=24 fail=0

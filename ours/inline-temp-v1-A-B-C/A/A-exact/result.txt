@@ -1,0 +1,1 @@
+A-exact	RESULT  CLOSED (proved) NODES   859   OPEN GOALS 0   TIME 3.125s 

@@ -1,0 +1,1 @@
+P3-no-x-footprintE	RESULT  OPEN NODES   4109   OPEN GOALS 9   TIME 28.103s 

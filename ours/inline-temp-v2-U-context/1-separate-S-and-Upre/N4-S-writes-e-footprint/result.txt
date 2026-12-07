@@ -1,0 +1,1 @@
+N4-S-writes-e-footprint	RESULT  OPEN NODES   4118   OPEN GOALS 9   TIME 25.786s 

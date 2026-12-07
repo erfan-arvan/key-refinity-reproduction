@@ -1,0 +1,1 @@
+N3-Upre-writes-x	RESULT  OPEN NODES   4073   OPEN GOALS 9   TIME 24.706s 

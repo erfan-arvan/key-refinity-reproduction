@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @     \disjoint(footprintR, frameQ);
+  @*/
+
+/*@ assignable frameP;
+  @ accessible footprintP;
+  @*/
+\abstract_statement P;
+
+// If Q throws an exception, it might still before
+// change the value of var. After extraction, this
+// is not possible!
+
+/*@ assignable \hasTo(var), frameQ;
+  @ accessible footprintQ;
+  @ return_behavior requires false;
+  @ exceptional_behavior requires false;
+  @*/
+\abstract_statement Q;
+
+/*@ assignable frameR;
+  @ accessible var, footprintR;
+  @*/
+\abstract_statement R;</programOne>
+    <programTwo>/*@ ae_constraint
+  @     \disjoint(footprintR, frameQ);
+  @*/
+
+/*@ assignable frameP;
+  @ accessible footprintP;
+  @*/
+\abstract_statement P;
+
+var = extracted(var);
+
+/*@ assignable frameR;
+  @ accessible var, footprintR;
+  @*/
+\abstract_statement R;</programTwo>
+    <methodLevelContext>private Object extracted(Object var) {
+	Object res = null;
+
+	/*@ ae_constraint
+	  @   \disjoint(res, relevant) &amp;&amp;
+	  @   \disjoint(res, footprintR) &amp;&amp;
+	  @   \disjoint(res, footprintQ);
+	  @*/
+	
+	/*@ assignable \hasTo(res), frameQ;
+  	  @ accessible footprintQ;
+      @ return_behavior requires false;
+      @ exceptional_behavior requires false;
+      @*/
+     \abstract_statement Q;
+     
+     return res;
+}</methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant">
+            <relevantOne>0</relevantOne>
+            <relevantTwo>0</relevantTwo>
+        <resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameP">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        <resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintP">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        <resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameQ">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        <resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintQ">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        <resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameR">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        <resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintR">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        <resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions/>
+    <predicates/>
+    <programVariables>
+        <programVariable typeName="java.lang.Object" varName="var">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        </programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

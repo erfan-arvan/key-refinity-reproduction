@@ -1,0 +1,1 @@
+B-neg-S-reads-x	RESULT  OPEN NODES   1435   OPEN GOALS 1   TIME 5.659s 

@@ -1,0 +1,4 @@
+Mgv5-cond-strengthened	RESULT  OPEN NODES   5443   OPEN GOALS 3   TIME 22.053s 
+N10gv5-cond-observable-e	RESULT  OPEN NODES   5448   OPEN GOALS 3   TIME 20.298s 
+N12gv5-cond-Upost-reads-e-effects	RESULT  OPEN NODES   5795   OPEN GOALS 9   TIME 21.781s 
+N13gv5-cond-e-may-throw	RESULT  OPEN NODES   6859   OPEN GOALS 7   TIME 23.555s 

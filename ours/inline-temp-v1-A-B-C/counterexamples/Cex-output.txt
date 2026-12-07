@@ -1,0 +1,6 @@
+B-neg-S-writes-e-fp            before: 14 a=0             after: 8 a=0              DIFFERENT
+B-neg-S-reads-x                before: 14 log=7           after: 14 log=0           DIFFERENT
+B-neg-e-throws                 before: threw, log=0       after: threw, log=1       DIFFERENT
+B-neg-S-returns-or-throws      before: early, counter=1   after: early, counter=0   DIFFERENT
+C-neg-observable-side-effect   before: skipped, counter=1 after: skipped, counter=0 DIFFERENT
+C-neg-e-throws                 before: threw              after: skipped            DIFFERENT

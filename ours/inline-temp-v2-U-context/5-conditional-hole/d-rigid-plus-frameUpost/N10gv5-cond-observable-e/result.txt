@@ -1,0 +1,1 @@
+N10gv5-cond-observable-e	RESULT  OPEN NODES   5448   OPEN GOALS 3   TIME 20.298s 

@@ -1,0 +1,5 @@
+replay-own-jar	rs/CUElimination/CUElimination.aer.zproof	REPLAY  CLOSED (proved)   NODES 994   OPEN GOALS 0   TIME 5.212s 
+replay-own-jar	rs/GeometricDecomposition/GeometricDecomposition.aer.zproof	REPLAY  CLOSED (proved)   NODES 84209   OPEN GOALS 0   TIME 16.862s 
+replay-own-jar	rs/LoopSplitting/LoopSplitting.aer.zproof	REPLAY  CLOSED (proved)   NODES 15599   OPEN GOALS 0   TIME 11.79s 
+replay	ConsolidateDuplicateConditionalFragments/ExtractPrefixCorrect/consolidateDuplicateConditionalFragments.aer.zproof	REPLAY  CLOSED (proved)   NODES 7501   OPEN GOALS 0   TIME 7.483s 
+replay	ExtractMethod/CorrectSpecified/extractMethodRefactoring.aer.zproof	REPLAY  CLOSED (proved)   NODES 2967   OPEN GOALS 0   TIME 7.038s 

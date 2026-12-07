@@ -1,0 +1,1 @@
+N6-e-writes-Mid-footprint	RESULT  OPEN NODES   3289   OPEN GOALS 9   TIME 19.023s 

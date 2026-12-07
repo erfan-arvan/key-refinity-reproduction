@@ -1,0 +1,1 @@
+B-general	RESULT  CLOSED (proved) NODES   1363   OPEN GOALS 0   TIME 5.461s 

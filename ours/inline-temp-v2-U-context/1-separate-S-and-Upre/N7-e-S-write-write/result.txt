@@ -1,0 +1,1 @@
+N7-e-S-write-write	RESULT  OPEN NODES   4136   OPEN GOALS 9   TIME 29.099s 

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(r, frameE) &amp;&amp;
+  @   \disjoint(r, footprintE) &amp;&amp;
+  @   \disjoint(r, frameC) &amp;&amp;
+  @   \disjoint(r, footprintC) &amp;&amp;
+  @   \disjoint(x, frameC) &amp;&amp;
+  @   \disjoint(x, footprintC) &amp;&amp;
+  @   \disjoint(x, relevant) &amp;&amp;
+  @   \disjoint(x, frameE) &amp;&amp;
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(frameC, footprintE) &amp;&amp;
+  @   \disjoint(frameE, footprintC) &amp;&amp;
+  @   \disjoint(frameE, frameC);
+  @*/
+
+x = (/*@ assignable frameE;
+    @ accessible footprintE;
+    @ exceptional_behavior requires false;
+    @*/
+   \abstract_expression int e);
+
+if ((/*@ assignable frameC;
+    @ accessible footprintC;
+    @ exceptional_behavior requires throwsExcC(\value(footprintC));
+    @*/
+   \abstract_expression boolean c)) {
+  r = x * 2;
+}</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(r, frameE) &amp;&amp;
+  @   \disjoint(r, footprintE) &amp;&amp;
+  @   \disjoint(r, frameC) &amp;&amp;
+  @   \disjoint(r, footprintC) &amp;&amp;
+  @   \disjoint(x, frameC) &amp;&amp;
+  @   \disjoint(x, footprintC) &amp;&amp;
+  @   \disjoint(x, relevant) &amp;&amp;
+  @   \disjoint(x, frameE) &amp;&amp;
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(frameC, footprintE) &amp;&amp;
+  @   \disjoint(frameE, footprintC) &amp;&amp;
+  @   \disjoint(frameE, frameC);
+  @*/
+
+if ((/*@ assignable frameC;
+    @ accessible footprintC;
+    @ exceptional_behavior requires throwsExcC(\value(footprintC));
+    @*/
+   \abstract_expression boolean c)) {
+  r = (/*@ assignable frameE;
+    @ accessible footprintE;
+    @ exceptional_behavior requires false;
+    @*/
+   \abstract_expression int e) * 2;
+}</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameC"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintC"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions/>
+    <predicates>
+        <predicate predName="throwsExcC"><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="r"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="x"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

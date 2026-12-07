@@ -1,0 +1,1 @@
+M-main	RESULT  CLOSED (proved) NODES   2612   OPEN GOALS 0   TIME 13.412s 

@@ -1,0 +1,6 @@
+N12-cond-Upost-reads-e-effects DIFFERENT
+                                 before: res=0 log=1
+                                 after:  res=0 log=0
+N13-cond-e-may-throw           DIFFERENT
+                                 before: threw, res=0 log=0
+                                 after:  res=0 log=0

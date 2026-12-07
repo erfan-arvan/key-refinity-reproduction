@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="t &gt; 0 &amp;&amp; D &gt;= 0 &amp;&amp; (int) D + 1 &lt; t&#10;&#10;// Subframes are subframes of the whole loop frame&#10;&#10;&amp;&amp; \disjoint(loopFrameHead, loopFrameTail)&#10;&amp;&amp; (\forall int i; i &gt;= 0 &amp;&amp; i &lt;= D; \subset(subFrame(i), loopFrameHead))&#10;&amp;&amp; (\forall int i; i &gt; D &amp;&amp; i &lt; t; \subset(subFrame(i), loopFrameTail))&#10;&#10;// Subframes from D+1 on are disjoint&#10;&#10;&amp;&amp; (\forall int i; i &gt; D &amp;&amp; i &lt; t;&#10;     (\forall int j; j &gt; D &amp;&amp; j &lt; t &amp;&amp; i != j;&#10;       \disjoint(subFrame(i), subFrame(j))))&#10;&#10;&amp;&amp; (\forall int i; i &gt;= 0 &amp;&amp; i &lt;= D;&#10;     \disjoint(subFrame(i), loopFrameTail))&#10;&#10;&amp;&amp; (\forall int i; i &gt; (int)D &amp;&amp; i &lt; t;&#10;     \disjoint(subFrame(i), loopFrameHead))&#10;&#10;// Subframes span the whole head / tail frames&#10;&#10;&amp;&amp; (\forall Object o; (\forall \field f;&#10;     (\disjoint(\singleton(o,f), loopFrameHead) ||&#10;       (\exists int i; i &gt;= 0 &amp;&amp; i &lt;= D;&#10;         !\disjoint(\singleton(o,f), subFrame(i))))))&#10;&#10;&amp;&amp;  (\forall \progvar pv;&#10;      (\disjoint(pv, loopFrameHead) ||&#10;        (\exists int i; i &gt;= 0 &amp;&amp; i &lt;= D;&#10;          !\disjoint(pv, subFrame(i)))))&#10;&#10;&amp;&amp; (\forall Object o; (\forall \field f;&#10;     (\disjoint(\singleton(o,f), loopFrameTail) ||&#10;       (\exists int i; i &gt; D &amp;&amp; i &lt; t;&#10;         !\disjoint(\singleton(o,f), subFrame(i))))))&#10;&#10;&amp;&amp;  (\forall \progvar pv;&#10;      (\disjoint(pv, loopFrameTail) ||&#10;        (\exists int i;  i &gt; D &amp;&amp; i &lt; t;&#10;          !\disjoint(pv, subFrame(i)))))&#10;&#10;// Strongest invariant property&#10;&#10;&amp;&amp; (\exists int _i; (\exists any _frH; (\exists any _frT;&#10;     (\forall int i; (\forall any frH; (\forall any frT; (&#10;            (i &gt;= 0 &amp;&amp; i == t &amp;&amp;&#10;              (\forall int k1; k1 &gt;= 0 &amp;&amp; k1 &lt; i &amp;&amp; k1 &lt;= D;&#10;                loopInvHead(k1, frH)) &amp;&amp;&#10;              (\forall int k2; k2 &gt; D &amp;&amp; k2 &lt; i;&#10;                loopInvTail(k2, frT)))&#10;       &lt;==&gt; (_i == i &amp;&amp; _frH == frH &amp;&amp; _frT == frT)&#10;   )))))))" postCondition="\result_1==\result_2">
+    <programOne>int i = 0;
+
+/*@ loop_invariant
+  @   i &gt;= 0 &amp;&amp; i &lt;= t &amp;&amp;
+  @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt; i &amp;&amp; k &lt;= D;
+  @     loopInvHead(k, \value(loopFrameHead))) &amp;&amp;
+  @   (\forall int k; k &gt; D &amp;&amp; k &lt; i;
+  @     partialLoopInv(k, \value(subFrame(k))));
+  @ assignable loopFrameHead, loopFrameTail;
+  @ decreases t - i;
+  @*/
+while (i &lt; t) {
+    /*@ ae_constraint
+      @   \disjoint(i, loopFrameHead) &amp;&amp;
+      @   \disjoint(t, loopFrameHead) &amp;&amp;
+      @   \disjoint(D, loopFrameHead) &amp;&amp;
+      @   \disjoint(i, loopFrameTail) &amp;&amp;
+      @   \disjoint(t, loopFrameTail) &amp;&amp;
+      @   \disjoint(D, loopFrameTail);
+      @*/
+    { ; }
+    
+    /*@ assignable subFrame(i);
+      @ accessible subFrame(i);
+      @
+      @ normal_behavior ensures
+      @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt;= i &amp;&amp; k &lt;= D;
+      @     loopInvHead(k, \value(loopFrameHead))) &amp;&amp;
+      @   (\forall int k; k &gt; D &amp;&amp; k &lt;= i;
+      @     partialLoopInv(k, \value(subFrame(k))));
+      @
+      @ exceptional_behavior requires false;
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement LoopBody;
+
+    i++;
+}
+
+/*@ ae_constraint
+  @   \disjoint(i, loopFrameHead) &amp;&amp;
+  @   \disjoint(t, loopFrameHead) &amp;&amp;
+  @   \disjoint(D, loopFrameHead) &amp;&amp;
+  @   \disjoint(i, loopFrameTail) &amp;&amp;
+  @   \disjoint(t, loopFrameTail) &amp;&amp;
+  @   \disjoint(D, loopFrameTail);
+  @*/
+{ ; }
+
+/*@ ae_constraint
+  @   (\forall int k; k &gt; D &amp;&amp; k &lt; t;
+  @     partialLoopInv(k, \value(subFrame(k)))) &lt;==&gt;
+  @   (\forall int k; k &gt; D &amp;&amp; k &lt; t;
+  @     loopInvTail(k, \value(loopFrameTail)));
+  @*/
+{ ; }</programOne>
+    <programTwo>int i = 0;
+
+/*@ loop_invariant
+  @   i &gt;= 0 &amp;&amp; i &lt;= D + 1 &amp;&amp;
+  @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt; i;
+  @     loopInvHead(k, \value(loopFrameHead)));
+  @
+  @
+  @ assignable loopFrameHead;
+  @ decreases D + 1 - i;
+  @*/
+while (i &lt;= D) {
+    /*@ ae_constraint
+      @   \disjoint(i, loopFrameHead) &amp;&amp;
+      @   \disjoint(t, loopFrameHead) &amp;&amp;
+      @   \disjoint(D, loopFrameHead) &amp;&amp;
+      @   \disjoint(i, loopFrameTail) &amp;&amp;
+      @   \disjoint(t, loopFrameTail) &amp;&amp;
+      @   \disjoint(D, loopFrameTail);
+      @*/
+    { ; }
+    
+    /*@ assignable subFrame(i);
+      @ accessible subFrame(i);
+      @
+      @ normal_behavior ensures
+      @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt;= i &amp;&amp; k &lt;= D;
+      @     loopInvHead(k, \value(loopFrameHead))) &amp;&amp;
+      @   (\forall int k; k &gt; D &amp;&amp; k &lt;= i;
+      @     partialLoopInv(k, \value(loopFrameTail)));
+      @
+      @ exceptional_behavior requires false;
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement LoopBody;
+
+    i++;
+}
+
+/*@ ae_constraint
+  @   \disjoint(i, loopFrameHead) &amp;&amp;
+  @   \disjoint(t, loopFrameHead) &amp;&amp;
+  @   \disjoint(D, loopFrameHead) &amp;&amp;
+  @   \disjoint(i, loopFrameTail) &amp;&amp;
+  @   \disjoint(t, loopFrameTail) &amp;&amp;
+  @   \disjoint(D, loopFrameTail);
+  @*/
+{ ; }
+
+/*@ loop_invariant
+  @   i &gt;= D + 1 &amp;&amp; i &lt;= t &amp;&amp;
+  @   (\forall int k; k &gt; D &amp;&amp; k &lt; i;
+  @     partialLoopInv(k, \value(subFrame(k))));
+  @ assignable loopFrameTail;
+  @ decreases t - i;
+  @*/
+while (i &lt; t) {
+    /*@ ae_constraint
+      @   \disjoint(i, loopFrameHead) &amp;&amp;
+      @   \disjoint(t, loopFrameHead) &amp;&amp;
+      @   \disjoint(D, loopFrameHead) &amp;&amp;
+      @   \disjoint(i, loopFrameTail) &amp;&amp;
+      @   \disjoint(t, loopFrameTail) &amp;&amp;
+      @   \disjoint(D, loopFrameTail);
+      @*/
+    { ; }
+    
+    /*@ assignable subFrame(i);
+      @ accessible subFrame(i);
+      @
+      @ normal_behavior ensures
+      @   (\forall int k; k &gt;= 0 &amp;&amp; k &lt;= i &amp;&amp; k &lt;= D;
+      @     loopInvHead(k, \value(loopFrameHead))) &amp;&amp;
+      @   (\forall int k; k &gt; D &amp;&amp; k &lt;= i;
+      @     partialLoopInv(k, \value(subFrame(k))));
+      @
+      @ exceptional_behavior requires false;
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement LoopBody;
+
+    i++;
+}
+
+/*@ ae_constraint
+  @   \disjoint(i, loopFrameHead) &amp;&amp;
+  @   \disjoint(t, loopFrameHead) &amp;&amp;
+  @   \disjoint(D, loopFrameHead) &amp;&amp;
+  @   \disjoint(i, loopFrameTail) &amp;&amp;
+  @   \disjoint(t, loopFrameTail) &amp;&amp;
+  @   \disjoint(D, loopFrameTail);
+  @*/
+{ ; }
+
+/*@ ae_constraint
+  @   (\forall int k; k &gt; D &amp;&amp; k &lt; t;
+  @     partialLoopInv(k, \value(subFrame(k)))) &lt;==&gt;
+  @   (\forall int k; k &gt; D &amp;&amp; k &lt; t;
+  @     loopInvTail(k, \value(loopFrameTail)));
+  @*/
+{ ; }</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="subFrame">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+            <resultSortName>LocSet</resultSortName>
+            <argSort>int</argSort>
+        </locationSet>
+        <locationSet funcName="loopFrameHead">
+            <relevantOne>0</relevantOne>
+            <relevantTwo>0</relevantTwo>
+            <resultSortName>LocSet</resultSortName>
+        </locationSet>
+        <locationSet funcName="loopFrameTail">
+            <relevantOne>1</relevantOne>
+            <relevantTwo>1</relevantTwo>
+            <resultSortName>LocSet</resultSortName>
+        </locationSet>
+    </locationSets>
+    <functions/>
+    <predicates>
+        <predicate predName="loopInvHead">
+            <argSort>int</argSort>
+            <argSort>any</argSort>
+        </predicate>
+        <predicate predName="partialLoopInv">
+            <argSort>int</argSort>
+            <argSort>any</argSort>
+        </predicate>
+        <predicate predName="loopInvTail">
+            <argSort>int</argSort>
+            <argSort>any</argSort>
+        </predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="t">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        </programVariable>
+        <programVariable typeName="int" varName="D">
+            <relevantOne>-1</relevantOne>
+            <relevantTwo>-1</relevantTwo>
+        </programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

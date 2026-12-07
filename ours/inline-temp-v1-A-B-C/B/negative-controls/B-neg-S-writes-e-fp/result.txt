@@ -1,0 +1,1 @@
+B-neg-S-writes-e-fp	RESULT  OPEN NODES   1344   OPEN GOALS 1   TIME 5.26s 

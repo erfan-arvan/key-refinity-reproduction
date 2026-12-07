@@ -1,0 +1,5 @@
+# APLAS 2020 Fig. 3 transcription (models/aplas2020-fig3-transcription), RunAER, KeY 2.7-AE, 30,000 steps.
+# Console lines as recorded in the run of 2026-12-06 (per-run console files were not kept).
+REwT-paper.aer	RESULT  CLOSED (proved) NODES   3674   OPEN GOALS 0   TIME 8.943s
+REwT-noRollback.aer	RESULT  OPEN NODES   2721   OPEN GOALS 9   TIME 6.103s
+REwT-noDisjoint.aer	RESULT  OPEN NODES   5847   OPEN GOALS 25   TIME 14.529s

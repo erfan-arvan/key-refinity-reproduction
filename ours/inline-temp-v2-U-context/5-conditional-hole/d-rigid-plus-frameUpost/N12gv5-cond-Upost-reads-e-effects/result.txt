@@ -1,0 +1,1 @@
+N12gv5-cond-Upost-reads-e-effects	RESULT  OPEN NODES   5795   OPEN GOALS 9   TIME 21.781s 

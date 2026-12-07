@@ -1,0 +1,1 @@
+W1-e-never-throws-Mid-may-be-abrupt-e-unobservable	RESULT  CLOSED (proved) NODES   4062   OPEN GOALS 0   TIME 20.846s 

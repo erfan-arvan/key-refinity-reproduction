@@ -1,0 +1,1 @@
+P2-no-x-frameE	RESULT  CLOSED (proved) NODES   2579   OPEN GOALS 0   TIME 15.194s 

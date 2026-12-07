@@ -1,0 +1,1 @@
+N12cvin-cond-Upost-reads-e-effects	RESULT  OPEN NODES   5726   OPEN GOALS 18   TIME 30.053s 

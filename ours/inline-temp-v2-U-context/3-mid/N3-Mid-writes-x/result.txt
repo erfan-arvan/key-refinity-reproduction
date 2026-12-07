@@ -1,0 +1,1 @@
+N3-Mid-writes-x	RESULT  OPEN NODES   3313   OPEN GOALS 9   TIME 16.015s 

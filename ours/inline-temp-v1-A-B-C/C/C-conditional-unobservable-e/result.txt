@@ -1,0 +1,1 @@
+C-conditional-unobservable-e	RESULT  CLOSED (proved) NODES   1707   OPEN GOALS 0   TIME 5.122s 

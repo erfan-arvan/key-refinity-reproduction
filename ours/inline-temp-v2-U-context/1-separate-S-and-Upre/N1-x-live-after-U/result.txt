@@ -1,0 +1,1 @@
+N1-x-live-after-U	RESULT  OPEN NODES   4049   OPEN GOALS 9   TIME 23.206s 

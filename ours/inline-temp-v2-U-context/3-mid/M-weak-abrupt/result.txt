@@ -1,0 +1,1 @@
+M-weak-abrupt	RESULT  OPEN NODES   6144   OPEN GOALS 46   TIME 22.841s 

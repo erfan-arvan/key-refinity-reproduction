@@ -1,0 +1,3 @@
+auto-500k	../dl/ex/abstract_execution/SplitLoop/Correct/SplitLoop-Simple.aer	RESULT  OPEN NODES   12466   OPEN GOALS 8   TIME 47.165s 
+auto-500k	rs/GeometricDecomposition/GeometricDecomposition.aer	RESULT  OPEN NODES   507813   OPEN GOALS 7039   TIME 1418.17s 
+auto-500k	rs/LoopSplitting/LoopSplitting.aer	RESULT  OPEN NODES   503060   OPEN GOALS 1103   TIME 2554.065s 

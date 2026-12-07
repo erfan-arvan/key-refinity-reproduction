@@ -1,0 +1,1 @@
+N11-weak-without-case-split	RESULT  OPEN NODES   9136   OPEN GOALS 18   TIME 39.006s 

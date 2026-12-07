@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+
+# Java build artifacts
+*.class
+*.jar
+target/
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Temporary files
+*.tmp
+*.swp
+
+# Microsoft Word temporary files
+~$*.docx

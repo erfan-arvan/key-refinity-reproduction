@@ -1,0 +1,1 @@
+W2-e-may-throw-Mid-normal-Mid-unobservable	RESULT  CLOSED (proved) NODES   3218   OPEN GOALS 0   TIME 17.307s 
