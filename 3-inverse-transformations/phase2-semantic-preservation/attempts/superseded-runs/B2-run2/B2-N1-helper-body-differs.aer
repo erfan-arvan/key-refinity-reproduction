@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(b, relevant) &amp;&amp;
+  @   \disjoint(b, footprintE) &amp;&amp;
+  @   \disjoint(s, frameE) &amp;&amp;
+  @   \disjoint(b, frameT) &amp;&amp;
+  @   \disjoint(b, frameF);
+  @*/
+
+/*@ assignable \hasTo(b), frameE;
+      @ accessible s, footprintE;
+      @ exceptional_behavior requires throwsExcE(s, \value(footprintE));
+      @ return_behavior requires false;
+      @*/
+    \abstract_statement E;
+if (b) {
+    /*@ assignable frameT;
+      @ accessible footprintT;
+      @ exceptional_behavior requires throwsExcT(\value(footprintT));
+      @ return_behavior requires returnsT(\value(footprintT));
+      @*/
+    \abstract_statement T;
+} else {
+    /*@ assignable frameF;
+      @ accessible footprintF;
+      @ exceptional_behavior requires throwsExcF(\value(footprintF));
+      @ return_behavior requires returnsF(\value(footprintF));
+      @*/
+    \abstract_statement F;
+}</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(b, relevant) &amp;&amp;
+  @   \disjoint(b, footprintE) &amp;&amp;
+  @   \disjoint(s, frameE) &amp;&amp;
+  @   \disjoint(b, frameT) &amp;&amp;
+  @   \disjoint(b, frameF);
+  @*/
+
+b = helper(s);
+if (b) {
+    /*@ assignable frameT;
+      @ accessible footprintT;
+      @ exceptional_behavior requires throwsExcT(\value(footprintT));
+      @ return_behavior requires returnsT(\value(footprintT));
+      @*/
+    \abstract_statement T;
+} else {
+    /*@ assignable frameF;
+      @ accessible footprintF;
+      @ exceptional_behavior requires throwsExcF(\value(footprintF));
+      @ return_behavior requires returnsF(\value(footprintF));
+      @*/
+    \abstract_statement F;
+}</programTwo>
+    <methodLevelContext>private static boolean helper(String s) {
+    boolean res = false;
+    /*@ ae_constraint
+      @   \disjoint(res, relevant);
+      @*/
+    /*@ assignable \hasTo(res), frameE2;
+      @ accessible s, footprintE2;
+      @ exceptional_behavior requires throwsExcE2(s, \value(footprintE2));
+      @ return_behavior requires false;
+      @*/
+    \abstract_statement E2;
+    return res;
+}</methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameT"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintT"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameF"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintF"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameE2"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintE2"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throwsExcE"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcT"><argSort>any</argSort></predicate>
+        <predicate predName="returnsT"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcF"><argSort>any</argSort></predicate>
+        <predicate predName="returnsF"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcE2"><argSort>any</argSort><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="java.lang.String" varName="s"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="boolean" varName="b"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

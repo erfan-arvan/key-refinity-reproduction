@@ -1,0 +1,3 @@
+A1-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   6431   OPEN GOALS 0   TIME 92.994s 
+A2-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   6192   OPEN GOALS 0   TIME 102.039s 
+A3-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4831   OPEN GOALS 0   TIME 58.05s 

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1[0] == \result_2[0] &amp;&amp; ((Object)\result_1[1]) == ((Object)\result_2[1]) &amp;&amp; \result_1[2] == \result_2[2] &amp;&amp; (((Object)\result_1[1]) == null ==&gt; (\result_1[3] == \result_2[3] &amp;&amp; \result_1[4] == \result_2[4] &amp;&amp; \result_1[5] == \result_2[5]))">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(frameB, i) &amp;&amp;
+  @   \disjoint(frameB, q) &amp;&amp;
+  @   \disjoint(frameB, j) &amp;&amp;
+  @   \disjoint(frameB, x) &amp;&amp;
+  @   \disjoint(frameB, cnd) &amp;&amp;
+  @   \disjoint(frameB, al) &amp;&amp;
+  @   \disjoint(frameB, src) &amp;&amp;
+  @   \disjoint(footprintB, i) &amp;&amp;
+  @   \disjoint(footprintB, q) &amp;&amp;
+  @   \disjoint(footprintB, cnd) &amp;&amp;
+  @   \disjoint(footprintB, al) &amp;&amp;
+  @   \disjoint(footprintB, src) &amp;&amp;
+  @   \disjoint(footprintB, j) &amp;&amp;
+  @   \disjoint(footprintB, x) &amp;&amp;
+  @   \disjoint(i, relevant) &amp;&amp;
+  @   \disjoint(q, relevant) &amp;&amp;
+  @   \disjoint(j, relevant) &amp;&amp;
+  @   \disjoint(x, relevant) &amp;&amp;
+  @   \disjoint(cnd, relevant) &amp;&amp;
+  @   \disjoint(al, relevant) &amp;&amp;
+  @   \disjoint(src, relevant) &amp;&amp;
+  @   a != null &amp;&amp; src == a &amp;&amp; q == i &amp;&amp; 0 &lt;= i &amp;&amp; i &lt; a.length;
+  @*/
+
+x = a[i];
+j = i;
+/*@ assignable frameB;
+  @ accessible j, x, footprintB;
+  @ exceptional_behavior requires throwsB(j, x, \value(footprintB));
+  @ return_behavior requires false;
+  @ break_behavior requires false;
+  @ continue_behavior requires false;
+  @*/
+\abstract_statement Body;
+i++;
+cnd = i &lt; a.length;
+al = a;</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(frameB, i) &amp;&amp;
+  @   \disjoint(frameB, q) &amp;&amp;
+  @   \disjoint(frameB, j) &amp;&amp;
+  @   \disjoint(frameB, x) &amp;&amp;
+  @   \disjoint(frameB, cnd) &amp;&amp;
+  @   \disjoint(frameB, al) &amp;&amp;
+  @   \disjoint(frameB, src) &amp;&amp;
+  @   \disjoint(footprintB, i) &amp;&amp;
+  @   \disjoint(footprintB, q) &amp;&amp;
+  @   \disjoint(footprintB, cnd) &amp;&amp;
+  @   \disjoint(footprintB, al) &amp;&amp;
+  @   \disjoint(footprintB, src) &amp;&amp;
+  @   \disjoint(footprintB, j) &amp;&amp;
+  @   \disjoint(footprintB, x) &amp;&amp;
+  @   \disjoint(i, relevant) &amp;&amp;
+  @   \disjoint(q, relevant) &amp;&amp;
+  @   \disjoint(j, relevant) &amp;&amp;
+  @   \disjoint(x, relevant) &amp;&amp;
+  @   \disjoint(cnd, relevant) &amp;&amp;
+  @   \disjoint(al, relevant) &amp;&amp;
+  @   \disjoint(src, relevant) &amp;&amp;
+  @   a != null &amp;&amp; src == a &amp;&amp; q == i &amp;&amp; 0 &lt;= i &amp;&amp; i &lt; a.length;
+  @*/
+
+x = src[q];
+j = i++;
+/*@ assignable frameB;
+  @ accessible j, x, footprintB;
+  @ exceptional_behavior requires throwsB(j, x, \value(footprintB));
+  @ return_behavior requires false;
+  @ break_behavior requires false;
+  @ continue_behavior requires false;
+  @*/
+\abstract_statement Body;
+q++;
+cnd = q &lt; src.length;
+al = src;</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameB"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintB"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throwsB"><argSort>any</argSort><argSort>any</argSort><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="i"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+        <programVariable typeName="boolean" varName="cnd"><relevantOne>2</relevantOne><relevantTwo>2</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object[]" varName="al"><relevantOne>3</relevantOne><relevantTwo>3</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object[]" varName="a"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object[]" varName="src"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="q"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="j"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object" varName="x"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

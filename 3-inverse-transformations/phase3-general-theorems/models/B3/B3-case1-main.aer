@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(r, frameP) &amp;&amp;
+  @   \disjoint(r, frameV) &amp;&amp;
+  @   \disjoint(r, footprintP) &amp;&amp;
+  @   \disjoint(r, footprintV) &amp;&amp;
+  @   \disjoint(frameP, footprintP) &amp;&amp;
+  @   \disjoint(frameV, footprintV) &amp;&amp;
+  @   \disjoint(frameP, footprintV) &amp;&amp;
+  @   \disjoint(frameV, footprintP) &amp;&amp;
+  @   \disjoint(frameP, relevant) &amp;&amp;
+  @   \disjoint(frameV, relevant) &amp;&amp;
+  @   \disjoint(frameP, footprintR) &amp;&amp;
+  @   \disjoint(frameV, footprintR);
+  @*/
+
+if ((/*@ assignable frameP;
+    @ accessible footprintP;
+    @ exceptional_behavior requires throwsExcP(\value(footprintP));
+    @*/
+   \abstract_expression boolean p)) {
+    r = (/*@ assignable frameV;
+    @ accessible footprintV;
+    @ exceptional_behavior requires throwsExcV(\value(footprintV));
+    @*/
+   \abstract_expression boolean v);
+} else {
+    if ((/*@ assignable frameV;
+    @ accessible footprintV;
+    @ exceptional_behavior requires throwsExcV(\value(footprintV));
+    @*/
+   \abstract_expression boolean v)) {
+        r = false;
+    } else {
+        /*@ assignable frameR;
+          @ accessible footprintR;
+          @ exceptional_behavior requires throwsExcR(\value(footprintR));
+          @ return_behavior requires returnsR(\value(footprintR));
+          @*/
+        \abstract_statement REST;
+    }
+}</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(r, frameP) &amp;&amp;
+  @   \disjoint(r, frameV) &amp;&amp;
+  @   \disjoint(r, footprintP) &amp;&amp;
+  @   \disjoint(r, footprintV) &amp;&amp;
+  @   \disjoint(frameP, footprintP) &amp;&amp;
+  @   \disjoint(frameV, footprintV) &amp;&amp;
+  @   \disjoint(frameP, footprintV) &amp;&amp;
+  @   \disjoint(frameV, footprintP) &amp;&amp;
+  @   \disjoint(frameP, relevant) &amp;&amp;
+  @   \disjoint(frameV, relevant) &amp;&amp;
+  @   \disjoint(frameP, footprintR) &amp;&amp;
+  @   \disjoint(frameV, footprintR);
+  @*/
+
+if ((/*@ assignable frameP;
+    @ accessible footprintP;
+    @ exceptional_behavior requires throwsExcP(\value(footprintP));
+    @*/
+   \abstract_expression boolean p) &amp;&amp; (/*@ assignable frameV;
+    @ accessible footprintV;
+    @ exceptional_behavior requires throwsExcV(\value(footprintV));
+    @*/
+   \abstract_expression boolean v)) {
+    r = true;
+} else {
+    if ((/*@ assignable frameP;
+    @ accessible footprintP;
+    @ exceptional_behavior requires throwsExcP(\value(footprintP));
+    @*/
+   \abstract_expression boolean p) || (/*@ assignable frameV;
+    @ accessible footprintV;
+    @ exceptional_behavior requires throwsExcV(\value(footprintV));
+    @*/
+   \abstract_expression boolean v)) {
+        r = false;
+    } else {
+        /*@ assignable frameR;
+          @ accessible footprintR;
+          @ exceptional_behavior requires throwsExcR(\value(footprintR));
+          @ return_behavior requires returnsR(\value(footprintR));
+          @*/
+        \abstract_statement REST;
+    }
+}</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameP"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintP"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameV"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintV"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameR"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintR"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throwsExcP"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcV"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcR"><argSort>any</argSort></predicate>
+        <predicate predName="returnsR"><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="boolean" varName="r"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

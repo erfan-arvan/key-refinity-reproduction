@@ -1,0 +1,18 @@
+B1-arrays-eq	INTRULES intRules:javaSemantics RESULT  OPEN NODES   12647   OPEN GOALS 3   TIME 95.72s 
+B1-arrays-gt	INTRULES intRules:javaSemantics RESULT  OPEN NODES   12209   OPEN GOALS 3   TIME 135.823s 
+B1-eq-all-int	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4546   OPEN GOALS 0   TIME 32.156s 
+B1-ge-all-int	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8709   OPEN GOALS 18   TIME 80.018s 
+B1-ge-no-overflow	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4234   OPEN GOALS 0   TIME 38.169s 
+B1-ge-nonneg	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4116   OPEN GOALS 0   TIME 37.604s 
+B1-gt-all-int	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8709   OPEN GOALS 18   TIME 105.799s 
+B1-gt-no-overflow	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4252   OPEN GOALS 0   TIME 51.395s 
+B1-gt-nonneg	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4158   OPEN GOALS 0   TIME 51.831s 
+B1-le-all-int	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8722   OPEN GOALS 18   TIME 97.022s 
+B1-le-no-overflow	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4264   OPEN GOALS 0   TIME 47.297s 
+B1-le-nonneg	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4150   OPEN GOALS 0   TIME 50.055s 
+B1-lt-all-int	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8755   OPEN GOALS 18   TIME 91.872s 
+B1-lt-no-overflow	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4254   OPEN GOALS 0   TIME 54.2s 
+B1-lt-nonneg	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4168   OPEN GOALS 0   TIME 50.679s 
+B1-ne-all-int	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4562   OPEN GOALS 0   TIME 41.028s 
+B1-arrays-eq	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5302   OPEN GOALS 0   TIME 41.323s 
+B1-arrays-gt	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4705   OPEN GOALS 0   TIME 48.222s 

@@ -1,0 +1,31 @@
+SAME      C2-even-len (len = 2n = 10)
+    before:  iterations=5 calls=5 hash=-1403550005 last=4:8
+    after :  iterations=5 calls=5 hash=-1403550005 last=4:8
+SAME      C2-odd-len-2n-1 (len = 2n - 1 = 9): outside the document's condition, still equivalent
+    before:  iterations=5 calls=5 hash=-1403550005 last=4:8
+    after :  iterations=5 calls=5 hash=-1403550005 last=4:8
+SAME      C2-negative-len (len = -4, n = 0)
+    before:  iterations=0 calls=0 hash=1 last=-
+    after :  iterations=0 calls=0 hash=1 last=-
+DIFFERENT C2-N-floor-odd (len = 2n + 1 = 11, b = new byte[len / 2]): extra iteration
+    before:  iterations=5 calls=5 hash=-1403550005 last=4:8
+    after :  iterations=6 calls=6 hash=-558740967 last=5:10
+DIFFERENT C2-N-mismatch (len = 2n + 2 = 12)
+    before:  iterations=5 calls=5 hash=-1403550005 last=4:8
+    after :  iterations=6 calls=6 hash=-558740967 last=5:10
+DIFFERENT C2-N-max-odd (len = Integer.MAX_VALUE = 2n - 1, n = 2^30): i += 2 wraps around
+    before:  iterations=1073741824 calls=1073741824 last=(1073741823,2147483646)
+    after :  ...(more than 3221225472 iterations) calls=3221225472 last=(1073741823,2147483646)
+SAME      C1-small-destination (b.length < a.length): same exception, same partial result
+    before: [x, y] threw java.lang.ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 2
+    after : [x, y] threw java.lang.ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 2
+SAME      C1-body-writes-later-elements: equivalent
+    before: [10, 1021, 1032, 1043] [1, 102, 103, 104]
+    after : [10, 1021, 1032, 1043] [1, 102, 103, 104]
+DIFFERENT C1-N-reread-after-write (body writes a[i], then reads a[i] again; e is a copy)
+    before: [0, 0, 0]
+    after : [1, 2, 3]
+DIFFERENT C1-N-counter-observed-after-exception
+    before: i=1 threw NullPointerException
+    after : i=2 threw NullPointerException
+Phase3Cex: DIFFERENT 5, SAME 5

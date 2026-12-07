@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(h, footprintE);
+  @*/
+
+x = (/*@ assignable \\nothing;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+h = x;</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(h, footprintE);
+  @*/
+
+x = (/*@ assignable \\nothing;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+h = (/*@ assignable \\nothing;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throwsExcE"><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="h"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="x"><relevantOne>2</relevantOne><relevantTwo>2</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

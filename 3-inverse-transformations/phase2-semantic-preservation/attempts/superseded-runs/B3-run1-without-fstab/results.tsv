@@ -1,0 +1,8 @@
+B3-N1-contract-broken	INTRULES intRules:javaSemantics RESULT  OPEN NODES   10510   OPEN GOALS 24   TIME 61.647s 
+B3-N2-f-throws-on-else-path	INTRULES intRules:javaSemantics RESULT  OPEN NODES   10539   OPEN GOALS 24   TIME 61.457s 
+B3-N3-f-effects-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   11269   OPEN GOALS 30   TIME 69.224s 
+B3-N4-Q-effect-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   9885   OPEN GOALS 25   TIME 62.956s 
+B3-N5-Q-changes-f-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   12210   OPEN GOALS 61   TIME 79.898s 
+B3-N6-i-used-on-else-path	INTRULES intRules:javaSemantics RESULT  OPEN NODES   10733   OPEN GOALS 30   TIME 87.161s 
+B3-case1-N1-p-effect-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6380   OPEN GOALS 6   TIME 55.252s 
+B3-case1-N2-v-changes-p-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7512   OPEN GOALS 7   TIME 58.764s 

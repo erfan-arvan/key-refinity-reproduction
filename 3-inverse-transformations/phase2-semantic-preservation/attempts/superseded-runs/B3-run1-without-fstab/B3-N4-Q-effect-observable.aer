@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="(\forall any fp; (throwsExcF(fp) ==&gt; pP(fVal(fp))))" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(i, frameF) &amp;&amp;
+  @   \disjoint(i, footprintF) &amp;&amp;
+  @   \disjoint(i, frameQ) &amp;&amp;
+  @   \disjoint(i, footprintQ) &amp;&amp;
+  @   \disjoint(i, relevant) &amp;&amp;
+  @   \disjoint(i, footprintB) &amp;&amp;
+  @   \disjoint(frameF, relevant) &amp;&amp;
+  @   \disjoint(frameF, footprintB) &amp;&amp;
+  @   \disjoint(frameQ, footprintF) &amp;&amp;
+  @   \disjoint(frameQ, footprintA) &amp;&amp;
+  @   \disjoint(frameQ, footprintB);
+  @*/
+
+i = (/*@ assignable frameF;
+    @ accessible footprintF;
+    @ normal_behavior ensures \result == fVal(\value(footprintF));
+    @ exceptional_behavior requires throwsExcF(\value(footprintF));
+    @*/
+   \abstract_expression int f);
+if ((/*@ assignable \nothing;
+    @ accessible i;
+    @ normal_behavior ensures (boolean) \result &lt;==&gt; pP(i);
+    @ exceptional_behavior requires false;
+    @*/
+   \abstract_expression boolean p)) {
+    /*@ assignable frameA;
+      @ accessible i, footprintA;
+      @ exceptional_behavior requires throwsExcA(i, \value(footprintA));
+      @ return_behavior requires returnsA(i, \value(footprintA));
+      @*/
+    \abstract_statement A;
+} else {
+    /*@ assignable frameB;
+      @ accessible footprintB;
+      @ exceptional_behavior requires throwsExcB(\value(footprintB));
+      @ return_behavior requires returnsB(\value(footprintB));
+      @*/
+    \abstract_statement B;
+}</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(i, frameF) &amp;&amp;
+  @   \disjoint(i, footprintF) &amp;&amp;
+  @   \disjoint(i, frameQ) &amp;&amp;
+  @   \disjoint(i, footprintQ) &amp;&amp;
+  @   \disjoint(i, relevant) &amp;&amp;
+  @   \disjoint(i, footprintB) &amp;&amp;
+  @   \disjoint(frameF, relevant) &amp;&amp;
+  @   \disjoint(frameF, footprintB) &amp;&amp;
+  @   \disjoint(frameQ, footprintF) &amp;&amp;
+  @   \disjoint(frameQ, footprintA) &amp;&amp;
+  @   \disjoint(frameQ, footprintB);
+  @*/
+
+if ((/*@ assignable frameQ;
+    @ accessible footprintQ;
+    @ normal_behavior ensures (boolean) \result &lt;==&gt; pP(fVal(\value(footprintF)));
+    @ exceptional_behavior requires false;
+    @*/
+   \abstract_expression boolean q)) {
+    i = (/*@ assignable frameF;
+    @ accessible footprintF;
+    @ normal_behavior ensures \result == fVal(\value(footprintF));
+    @ exceptional_behavior requires throwsExcF(\value(footprintF));
+    @*/
+   \abstract_expression int f);
+    /*@ assignable frameA;
+      @ accessible i, footprintA;
+      @ exceptional_behavior requires throwsExcA(i, \value(footprintA));
+      @ return_behavior requires returnsA(i, \value(footprintA));
+      @*/
+    \abstract_statement A;
+} else {
+    /*@ assignable frameB;
+      @ accessible footprintB;
+      @ exceptional_behavior requires throwsExcB(\value(footprintB));
+      @ return_behavior requires returnsB(\value(footprintB));
+      @*/
+    \abstract_statement B;
+}</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameF"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintF"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameQ"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintQ"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameA"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintA"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameB"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintB"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+        <function funcName="fVal"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>int</resultSortName><argSort>any</argSort></function>
+    </functions>
+    <predicates>
+        <predicate predName="pP"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcF"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcA"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="returnsA"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcB"><argSort>any</argSort></predicate>
+        <predicate predName="returnsB"><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="i"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

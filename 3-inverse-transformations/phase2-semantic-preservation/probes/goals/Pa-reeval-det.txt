@@ -1,0 +1,113 @@
+---- open goal 1 ----
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_e(frameE:=
+                                                            value(footprintE))
+                                                || x:=(int)(resultObject_e(value(footprintE)))
+                                                || U_e(frameE:=
+                                                               value(footprintE))
+                                                || h:=(int)(resultObject_e(value(footprintE)))
+                                                || heap:={U_e(frameE:=
+                                                                      value(footprintE))
+                                                          || U_e(frameE:=
+                                                                         value(footprintE))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton((int)(resultObject_e(value(footprintE))))),
+              seqSingleton((int)(resultObject_e(value(footprintE)))))),
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_e(frameE:=
+                                                            value(footprintE))
+                                                || x:=(int)(resultObject_e(value(footprintE)))
+                                                || h:=(int)(resultObject_e(value(footprintE)))
+                                                || heap:={U_e(frameE:=
+                                                                      value(footprintE))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton((int)(resultObject_e(value(footprintE))))),
+              seqSingleton((int)(resultObject_e(value(footprintE)))))),
+ \forall Field f;
+   (    null.f@{U_e(frameE:=value(footprintE))
+                || U_e(frameE:=value(footprintE))}
+                 heap
+      = null.f@{U_e(frameE:=value(footprintE))}heap
+    | (null, f) \in frameE),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_e(frameE:=value(footprintE))}
+                         heap
+         = TRUE
+      |   o.f@{U_e(frameE:=value(footprintE))
+               || U_e(frameE:=value(footprintE))}
+                heap
+        = o.f@{U_e(frameE:=value(footprintE))}heap
+      | (o, f) \in frameE),
+ \forall Field f;
+   (    null.f@{U_e(frameE:=value(footprintE))}heap
+      = null.f
+    | (null, f) \in frameE),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_e(frameE:=value(footprintE))}heap = o.f
+      | (o, f) \in frameE),
+ normal_e(value(footprintE)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintE \cap frameE = {}
+==>
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_e(frameE:=
+                                                            value(footprintE))
+                                                || x:=(int)(resultObject_e(value(footprintE)))
+                                                || U_e(frameE:=
+                                                               value(footprintE))
+                                                || h:=(int)(resultObject_e(value(footprintE)))
+                                                || heap:={U_e(frameE:=
+                                                                      value(footprintE))
+                                                          || U_e(frameE:=
+                                                                         value(footprintE))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton((int)(resultObject_e(value(footprintE))))),
+              seqSingleton((int)(resultObject_e(value(footprintE)))))),
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_e(frameE:=
+                                                            value(footprintE))
+                                                || x:=(int)(resultObject_e(value(footprintE)))
+                                                || h:=(int)(resultObject_e(value(footprintE)))
+                                                || heap:={U_e(frameE:=
+                                                                      value(footprintE))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton((int)(resultObject_e(value(footprintE))))),
+              seqSingleton((int)(resultObject_e(value(footprintE)))))),
+ throwsExcE(value(footprintE)),
+ throwsExc_e(value(footprintE)) = TRUE,
+ pvElementOf(PV(x), footprintE),
+ pvElementOf(PV(h), footprintE),
+ pvElementOf(PV(x), frameE),
+ pvElementOf(PV(h), frameE),
+ pvElementOf(PV(h), footprintE),
+ pvElementOf(PV(x), frameE),
+ pvElementOf(PV(h), frameE),
+ pvElementOf(PV(x), footprintE),
+ pvElementOf(PV(x), footprintE),
+ pvElementOf(PV(h), footprintE),
+ pvElementOf(PV(x), frameE),
+ pvElementOf(PV(h), frameE),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameE),
+ pvElementOf(PV(exc), frameE),
+ pvElementOf(PV(result), footprintE),
+ pvElementOf(PV(exc), footprintE),
+ _objUnderTest = null
+ 
+

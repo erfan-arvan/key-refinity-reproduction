@@ -1,0 +1,82 @@
+[
+ {
+  "file": "C1-main.aer",
+  "cat": "C1",
+  "kind": "main",
+  "title": "C1: indexed loop vs. for-each loop with an independent counter (b[i] = f(a[i]) vs b[i++] = f(e))",
+  "why": "body may throw and have arbitrary effects on frameB; it does not assign the loop variables or the array variable a, and does not write a's elements; counter dead after the loop",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C1-counter-observed-normal.aer",
+  "cat": "C1",
+  "kind": "variant",
+  "title": "C1 with the counter i observed after the loop, body never throws",
+  "why": "after normal completion both versions leave i == a.length",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C1-N1-counter-observed-body-throws.aer",
+  "cat": "C1",
+  "kind": "neg",
+  "title": "counter i is used after the loop although the body may throw (i++ runs before the body in the for-each version)",
+  "why": "i observed, body may throw",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C1-N2-body-writes-array-variable.aer",
+  "cat": "C1",
+  "kind": "neg",
+  "title": "the body reassigns the array variable a (the for-each loop keeps traversing the old array)",
+  "why": "drops \\disjoint(frameB, a)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C1-N3-body-writes-counter.aer",
+  "cat": "C1",
+  "kind": "neg",
+  "title": "the body assigns the loop counter",
+  "why": "drops \\disjoint(frameB, i)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-main.aer",
+  "cat": "C2",
+  "kind": "main",
+  "title": "C2: direct index j over b (argument j << 1) vs stride-2 index i over length (index i >>> 1)",
+  "why": "length >= 0, length even, b.length == length / 2 (established by the method before the loop in Case 15); body does not assign i, j, b, length; Java int semantics",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C2-N1-length-odd.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "length may be odd",
+  "why": "drops length % 2 == 0",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-N2-size-mismatch.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "b.length is not length / 2",
+  "why": "drops b.length == length / 2",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-N3-length-negative.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "length may be negative",
+  "why": "drops length >= 0",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-N4-body-reassigns-b.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "the body reassigns the array variable b (the direct loop's bound changes)",
+  "why": "drops \\disjoint(frameB, b)",
+  "expect": "OPEN"
+ }
+]

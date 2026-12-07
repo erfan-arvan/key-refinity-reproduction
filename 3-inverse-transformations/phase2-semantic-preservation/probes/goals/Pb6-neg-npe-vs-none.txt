@@ -1,0 +1,106 @@
+---- open goal 1 ----
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(o_3)),
+              seqSingleton(_r))),
+   java.lang.NullPointerException::exactInstance(o_3)
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(_r))),
+ _a = null,
+ \forall Seq _res2;
+   (  !_Q(_res2)
+    | !(java.lang.Object)_res2[1] = o_3
+    | !_res2[0] = null
+    | !_res2[2] = _r),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      |   java.lang.ArrayIndexOutOfBoundsException::instance((java.lang.Object)_res1[1])
+        = TRUE
+      |   java.lang.NullPointerException::instance((java.lang.Object)_res1[1])
+        = TRUE
+      | !_Q(_res2)
+      | (java.lang.Object)_res2[1] = null
+      |   java.lang.ArrayIndexOutOfBoundsException::instance((java.lang.Object)_res2[1])
+        = TRUE
+      |   java.lang.NullPointerException::instance((java.lang.Object)_res2[1])
+        = TRUE
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res2;
+   (  !_Q(_res2)
+    | (java.lang.Object)_res2[1] = null
+    |   java.lang.ArrayIndexOutOfBoundsException::instance((java.lang.Object)_res2[1])
+      = TRUE
+    | !  java.lang.NullPointerException::instance((java.lang.Object)_res2[1])
+       = TRUE
+    | !_res2[0] = null
+    | !_res2[2] = _r),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      |   java.lang.ArrayIndexOutOfBoundsException::instance((java.lang.Object)_res1[1])
+        = TRUE
+      | !  java.lang.NullPointerException::instance((java.lang.Object)_res1[1])
+         = TRUE
+      | !_Q(_res2)
+      | (java.lang.Object)_res2[1] = null
+      |   java.lang.ArrayIndexOutOfBoundsException::instance((java.lang.Object)_res2[1])
+        = TRUE
+      | !  java.lang.NullPointerException::instance((java.lang.Object)_res2[1])
+         = TRUE
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      | !  java.lang.ArrayIndexOutOfBoundsException::instance((java.lang.Object)_res1[1])
+         = TRUE
+      |   java.lang.NullPointerException::instance((java.lang.Object)_res1[1])
+        = TRUE
+      | !_Q(_res2)
+      | (java.lang.Object)_res2[1] = null
+      | !  java.lang.ArrayIndexOutOfBoundsException::instance((java.lang.Object)_res2[1])
+         = TRUE
+      |   java.lang.NullPointerException::instance((java.lang.Object)_res2[1])
+        = TRUE
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      | !  java.lang.ArrayIndexOutOfBoundsException::instance((java.lang.Object)_res1[1])
+         = TRUE
+      | !  java.lang.NullPointerException::instance((java.lang.Object)_res1[1])
+         = TRUE
+      | !_Q(_res2)
+      | (java.lang.Object)_res2[1] = null
+      | !  java.lang.ArrayIndexOutOfBoundsException::instance((java.lang.Object)_res2[1])
+         = TRUE
+      | !  java.lang.NullPointerException::instance((java.lang.Object)_res2[1])
+         = TRUE
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ o_3.<created> = TRUE,
+ o_3 = null,
+ _objUnderTest = null
+ 
+

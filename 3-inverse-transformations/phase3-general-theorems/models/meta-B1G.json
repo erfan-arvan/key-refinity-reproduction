@@ -1,0 +1,82 @@
+[
+ {
+  "file": "B1G-eq-all-int.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "B1 general, ==: E1 == E2 vs d = E1 - E2; d == 0, arbitrary operand computations, all int values",
+  "why": "no condition beyond Java typing (operands may have any side effects and may throw)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1G-ne-all-int.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "B1 general, !=: E1 != E2 vs d = E1 - E2; d != 0, arbitrary operand computations, all int values",
+  "why": "no condition beyond Java typing (operands may have any side effects and may throw)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1G-lt-no-overflow.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "B1 general, <: E1 < E2 vs d = E1 - E2; d < 0, arbitrary operand computations, no overflow of the difference",
+  "why": "the mathematical difference of the operand values is an int",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1G-lt-unrestricted.aer",
+  "cat": "B1",
+  "kind": "neg",
+  "title": "B1 general, <, without the no-overflow hypothesis",
+  "why": "drops the no-overflow hypothesis",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B1G-le-no-overflow.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "B1 general, <=: E1 <= E2 vs d = E1 - E2; d <= 0, arbitrary operand computations, no overflow of the difference",
+  "why": "the mathematical difference of the operand values is an int",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1G-le-unrestricted.aer",
+  "cat": "B1",
+  "kind": "neg",
+  "title": "B1 general, <=, without the no-overflow hypothesis",
+  "why": "drops the no-overflow hypothesis",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B1G-gt-no-overflow.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "B1 general, >: E1 > E2 vs d = E1 - E2; d > 0, arbitrary operand computations, no overflow of the difference",
+  "why": "the mathematical difference of the operand values is an int",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1G-gt-unrestricted.aer",
+  "cat": "B1",
+  "kind": "neg",
+  "title": "B1 general, >, without the no-overflow hypothesis",
+  "why": "drops the no-overflow hypothesis",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B1G-ge-no-overflow.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "B1 general, >=: E1 >= E2 vs d = E1 - E2; d >= 0, arbitrary operand computations, no overflow of the difference",
+  "why": "the mathematical difference of the operand values is an int",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1G-ge-unrestricted.aer",
+  "cat": "B1",
+  "kind": "neg",
+  "title": "B1 general, >=, without the no-overflow hypothesis",
+  "why": "drops the no-overflow hypothesis",
+  "expect": "OPEN"
+ }
+]

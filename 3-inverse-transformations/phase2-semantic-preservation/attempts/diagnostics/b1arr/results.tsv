@@ -1,0 +1,2 @@
+B1-arrays-eq	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5302   OPEN GOALS 0   TIME 41.323s 
+B1-arrays-gt	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4705   OPEN GOALS 0   TIME 48.222s 

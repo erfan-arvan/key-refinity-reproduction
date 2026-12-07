@@ -1,0 +1,1640 @@
+---- open goal 1 ----
+ (-2147483647 + _i) / 4294967296 = -1,
+ _i <= 2147483645,
+ _a.length >= 2 + _i,
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         null,
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   null,
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton({i:=  -2147483648
+                                                   +   (  -2147483647
+                                                        + _i)
+                                                     % 4294967296
+                                                || U_Body(frameB:=
+                                                                  _i,
+                                                                  null,
+                                                                  {a:=_a}
+                                                                    value(footprintB))}
+                                                 i)),
+                        seqSingleton(TRUE)),
+              seqSingleton(_a))),
+ quotient_0 = quotient_2,
+     (  -2147483647
+      + {i:=_i
+         || U_Body(frameB:=
+                           _i,
+                           null,
+                           {a:=_a}value(footprintB))}
+          i)
+   / 4294967296
+ = quotient_2,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ >= 2147483647
+  + quotient_2 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ <= 6442450942
+  + quotient_2 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ <= 4294967294
+  + quotient_2 * 4294967296
+  + _a.length,
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         null,
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   null,
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton(  -4294967295
+                                               +   quotient_2
+                                                 * -4294967296
+                                               + {i:=_i
+                                                  || U_Body(frameB:=
+                                                                    _i,
+                                                                    null,
+                                                                    {a:=_a}
+                                                                      value(footprintB))}
+                                                   i)),
+                        seqSingleton(TRUE)),
+              seqSingleton(_a))),
+ _a[_i] = null,
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                               _i,
+                               null,
+                               {a:=_a}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !o_1.<created> = TRUE
+      |   o_1.f@{U_Body(frameB:=
+                                _i,
+                                null,
+                                {a:=_a}
+                                  value(footprintB))}
+                  heap
+        = o_1.f
+      | (o_1, f) \in frameB),
+ normal_Body(_i, null, {a:=_a}value(footprintB)) = TRUE,
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res2;
+   (  !_Q(_res2)
+    | !(java.lang.Object)_res2[1] = null
+    | !_res2[0] = null
+    | !  _res2[2]
+       = {U_Body(frameB:=
+                         _i,
+                         null,
+                         {a:=_a}value(footprintB))
+          || a:=_a
+          || heap:={U_Body(frameB:=
+                                   _i,
+                                   null,
+                                   {a:=_a}
+                                     value(footprintB))}
+                     heap}
+           value(relevant)
+    | !  _res2[3]
+       =   -4294967295
+         + quotient_2 * -4294967296
+         + {i:=_i
+            || U_Body(frameB:=
+                              _i,
+                              null,
+                              {a:=_a}value(footprintB))}
+             i
+    | !_res2[4] = TRUE
+    | !_res2[5] = _a),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]
+      | !_res2[3] = _res1[3]
+      | !_res2[4] = _res1[4]
+      | !_res2[5] = _res1[5]),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ _src = _a,
+ _q = _i,
+ quotient_1 = -1,
+ _i >= 0,
+ _a.length >= 0,
+ _a.length <= 2147483647,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 0,
+ a.length >= 1 + i,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 1 + i
+==>
+   {i:=-2147483648 + (-2147483647 + _i) % 4294967296
+    || U_Body(frameB:=
+                      _i,
+                      null,
+                      {a:=_a}value(footprintB))}
+     i
+ =   -4294967295
+   + quotient_2 * -4294967296
+   + {i:=_i
+      || U_Body(frameB:=
+                        _i,
+                        null,
+                        {a:=_a}value(footprintB))}
+       i,
+ throwsB(_i, null, {a:=_a}value(footprintB)),
+   throwsExc_Body(_i, null, {a:=_a}value(footprintB))
+ = TRUE,
+   returns_Body(_i, null, {a:=_a}value(footprintB))
+ = TRUE,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 2 ----
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ >= 4294967295
+  + quotient_2 * 4294967296
+  + _a.length,
+ (-2147483647 + _i) / 4294967296 = -1,
+ _i <= 2147483645,
+ _a.length >= 2 + _i,
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         null,
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   null,
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton({i:=  -2147483648
+                                                   +   (  -2147483647
+                                                        + _i)
+                                                     % 4294967296
+                                                || U_Body(frameB:=
+                                                                  _i,
+                                                                  null,
+                                                                  {a:=_a}
+                                                                    value(footprintB))}
+                                                 i)),
+                        seqSingleton(TRUE)),
+              seqSingleton(_a))),
+ quotient_0 = quotient_2,
+     (  -2147483647
+      + {i:=_i
+         || U_Body(frameB:=
+                           _i,
+                           null,
+                           {a:=_a}value(footprintB))}
+          i)
+   / 4294967296
+ = quotient_2,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ >= 2147483647
+  + quotient_2 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ <= 6442450942
+  + quotient_2 * 4294967296,
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         null,
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   null,
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton(  -4294967295
+                                               +   quotient_2
+                                                 * -4294967296
+                                               + {i:=_i
+                                                  || U_Body(frameB:=
+                                                                    _i,
+                                                                    null,
+                                                                    {a:=_a}
+                                                                      value(footprintB))}
+                                                   i)),
+                        seqSingleton(FALSE)),
+              seqSingleton(_a))),
+ _a[_i] = null,
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                               _i,
+                               null,
+                               {a:=_a}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !o_1.<created> = TRUE
+      |   o_1.f@{U_Body(frameB:=
+                                _i,
+                                null,
+                                {a:=_a}
+                                  value(footprintB))}
+                  heap
+        = o_1.f
+      | (o_1, f) \in frameB),
+ normal_Body(_i, null, {a:=_a}value(footprintB)) = TRUE,
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res2;
+   (  !_Q(_res2)
+    | !(java.lang.Object)_res2[1] = null
+    | !_res2[0] = null
+    | !  _res2[2]
+       = {U_Body(frameB:=
+                         _i,
+                         null,
+                         {a:=_a}value(footprintB))
+          || a:=_a
+          || heap:={U_Body(frameB:=
+                                   _i,
+                                   null,
+                                   {a:=_a}
+                                     value(footprintB))}
+                     heap}
+           value(relevant)
+    | !  _res2[3]
+       =   -4294967295
+         + quotient_2 * -4294967296
+         + {i:=_i
+            || U_Body(frameB:=
+                              _i,
+                              null,
+                              {a:=_a}value(footprintB))}
+             i
+    | !_res2[4] = FALSE
+    | !_res2[5] = _a),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]
+      | !_res2[3] = _res1[3]
+      | !_res2[4] = _res1[4]
+      | !_res2[5] = _res1[5]),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ _src = _a,
+ _q = _i,
+ quotient_1 = -1,
+ _i >= 0,
+ _a.length >= 0,
+ _a.length <= 2147483647,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 0,
+ a.length >= 1 + i,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 1 + i
+==>
+ throwsB(_i, null, {a:=_a}value(footprintB)),
+   throwsExc_Body(_i, null, {a:=_a}value(footprintB))
+ = TRUE,
+   returns_Body(_i, null, {a:=_a}value(footprintB))
+ = TRUE,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 3 ----
+ (-2147483647 + _i) / 4294967296 = -1,
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         null,
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   null,
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton({i:=  -2147483648
+                                                   +   (  -2147483647
+                                                        + _i)
+                                                     % 4294967296
+                                                || U_Body(frameB:=
+                                                                  _i,
+                                                                  null,
+                                                                  {a:=_a}
+                                                                    value(footprintB))}
+                                                 i)),
+                        seqSingleton(FALSE)),
+              seqSingleton(_a))),
+ quotient_0 = quotient_2,
+     (  -2147483647
+      + {i:=_i
+         || U_Body(frameB:=
+                           _i,
+                           null,
+                           {a:=_a}value(footprintB))}
+          i)
+   / 4294967296
+ = quotient_2,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ >= 2147483647
+  + quotient_2 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ <= 6442450942
+  + quotient_2 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ <= 4294967295
+  + quotient_2 * 4294967296
+  + _i,
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         null,
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   null,
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton(  -4294967295
+                                               +   quotient_2
+                                                 * -4294967296
+                                               + {i:=_i
+                                                  || U_Body(frameB:=
+                                                                    _i,
+                                                                    null,
+                                                                    {a:=_a}
+                                                                      value(footprintB))}
+                                                   i)),
+                        seqSingleton(TRUE)),
+              seqSingleton(_a))),
+ _a[_i] = null,
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                               _i,
+                               null,
+                               {a:=_a}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !o_1.<created> = TRUE
+      |   o_1.f@{U_Body(frameB:=
+                                _i,
+                                null,
+                                {a:=_a}
+                                  value(footprintB))}
+                  heap
+        = o_1.f
+      | (o_1, f) \in frameB),
+ normal_Body(_i, null, {a:=_a}value(footprintB)) = TRUE,
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res2;
+   (  !_Q(_res2)
+    | !(java.lang.Object)_res2[1] = null
+    | !_res2[0] = null
+    | !  _res2[2]
+       = {U_Body(frameB:=
+                         _i,
+                         null,
+                         {a:=_a}value(footprintB))
+          || a:=_a
+          || heap:={U_Body(frameB:=
+                                   _i,
+                                   null,
+                                   {a:=_a}
+                                     value(footprintB))}
+                     heap}
+           value(relevant)
+    | !  _res2[3]
+       =   -4294967295
+         + quotient_2 * -4294967296
+         + {i:=_i
+            || U_Body(frameB:=
+                              _i,
+                              null,
+                              {a:=_a}value(footprintB))}
+             i
+    | !_res2[4] = TRUE
+    | !_res2[5] = _a),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]
+      | !_res2[3] = _res1[3]
+      | !_res2[4] = _res1[4]
+      | !_res2[5] = _res1[5]),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ _src = _a,
+ _q = _i,
+ quotient_1 = -1,
+ _i >= 0,
+ _i <= 2147483646,
+ _a.length = 1 + _i,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 0,
+ a.length >= 1 + i,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 1 + i
+==>
+ throwsB(_i, null, {a:=_a}value(footprintB)),
+   throwsExc_Body(_i, null, {a:=_a}value(footprintB))
+ = TRUE,
+   returns_Body(_i, null, {a:=_a}value(footprintB))
+ = TRUE,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 4 ----
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ >= 4294967296
+  + quotient_2 * 4294967296
+  + _i,
+ (-2147483647 + _i) / 4294967296 = -1,
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         null,
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   null,
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton({i:=  -2147483648
+                                                   +   (  -2147483647
+                                                        + _i)
+                                                     % 4294967296
+                                                || U_Body(frameB:=
+                                                                  _i,
+                                                                  null,
+                                                                  {a:=_a}
+                                                                    value(footprintB))}
+                                                 i)),
+                        seqSingleton(FALSE)),
+              seqSingleton(_a))),
+ quotient_0 = quotient_2,
+     (  -2147483647
+      + {i:=_i
+         || U_Body(frameB:=
+                           _i,
+                           null,
+                           {a:=_a}value(footprintB))}
+          i)
+   / 4294967296
+ = quotient_2,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ >= 2147483647
+  + quotient_2 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       null,
+                       {a:=_a}value(footprintB))}
+      i
+ <= 6442450942
+  + quotient_2 * 4294967296,
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         null,
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   null,
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton(  -4294967295
+                                               +   quotient_2
+                                                 * -4294967296
+                                               + {i:=_i
+                                                  || U_Body(frameB:=
+                                                                    _i,
+                                                                    null,
+                                                                    {a:=_a}
+                                                                      value(footprintB))}
+                                                   i)),
+                        seqSingleton(FALSE)),
+              seqSingleton(_a))),
+ _a[_i] = null,
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                               _i,
+                               null,
+                               {a:=_a}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !o_1.<created> = TRUE
+      |   o_1.f@{U_Body(frameB:=
+                                _i,
+                                null,
+                                {a:=_a}
+                                  value(footprintB))}
+                  heap
+        = o_1.f
+      | (o_1, f) \in frameB),
+ normal_Body(_i, null, {a:=_a}value(footprintB)) = TRUE,
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res2;
+   (  !_Q(_res2)
+    | !(java.lang.Object)_res2[1] = null
+    | !_res2[0] = null
+    | !  _res2[2]
+       = {U_Body(frameB:=
+                         _i,
+                         null,
+                         {a:=_a}value(footprintB))
+          || a:=_a
+          || heap:={U_Body(frameB:=
+                                   _i,
+                                   null,
+                                   {a:=_a}
+                                     value(footprintB))}
+                     heap}
+           value(relevant)
+    | !  _res2[3]
+       =   -4294967295
+         + quotient_2 * -4294967296
+         + {i:=_i
+            || U_Body(frameB:=
+                              _i,
+                              null,
+                              {a:=_a}value(footprintB))}
+             i
+    | !_res2[4] = FALSE
+    | !_res2[5] = _a),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]
+      | !_res2[3] = _res1[3]
+      | !_res2[4] = _res1[4]
+      | !_res2[5] = _res1[5]),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ _src = _a,
+ _q = _i,
+ quotient_1 = -1,
+ _i >= 0,
+ _i <= 2147483646,
+ _a.length = 1 + _i,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 0,
+ a.length >= 1 + i,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 1 + i
+==>
+   {i:=-2147483648 + (-2147483647 + _i) % 4294967296
+    || U_Body(frameB:=
+                      _i,
+                      null,
+                      {a:=_a}value(footprintB))}
+     i
+ =   -4294967295
+   + quotient_2 * -4294967296
+   + {i:=_i
+      || U_Body(frameB:=
+                        _i,
+                        null,
+                        {a:=_a}value(footprintB))}
+       i,
+ throwsB(_i, null, {a:=_a}value(footprintB)),
+   throwsExc_Body(_i, null, {a:=_a}value(footprintB))
+ = TRUE,
+   returns_Body(_i, null, {a:=_a}value(footprintB))
+ = TRUE,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 5 ----
+ (-2147483647 + _i) / 4294967296 = -1,
+ _i <= 2147483645,
+ _a.length >= 2 + _i,
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         _a[_i],
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   _a[_i],
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton({i:=  -2147483648
+                                                   +   (  -2147483647
+                                                        + _i)
+                                                     % 4294967296
+                                                || U_Body(frameB:=
+                                                                  _i,
+                                                                  _a[_i],
+                                                                  {a:=_a}
+                                                                    value(footprintB))}
+                                                 i)),
+                        seqSingleton(TRUE)),
+              seqSingleton(_a))),
+     (  -2147483647
+      + {i:=_i
+         || U_Body(frameB:=
+                           _i,
+                           _a[_i],
+                           {a:=_a}value(footprintB))}
+          i)
+   / 4294967296
+ = quotient_0,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       _a[_i],
+                       {a:=_a}value(footprintB))}
+      i
+ >= 2147483647
+  + quotient_0 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       _a[_i],
+                       {a:=_a}value(footprintB))}
+      i
+ <= 6442450942
+  + quotient_0 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       _a[_i],
+                       {a:=_a}value(footprintB))}
+      i
+ <= 4294967294
+  + quotient_0 * 4294967296
+  + _a.length,
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         _a[_i],
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   _a[_i],
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton(  -4294967295
+                                               +   quotient_0
+                                                 * -4294967296
+                                               + {i:=_i
+                                                  || U_Body(frameB:=
+                                                                    _i,
+                                                                    _a[_i],
+                                                                    {a:=_a}
+                                                                      value(footprintB))}
+                                                   i)),
+                        seqSingleton(TRUE)),
+              seqSingleton(_a))),
+ _a[_i].<created> = TRUE,
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                               _i,
+                               _a[_i],
+                               {a:=_a}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !o_1.<created> = TRUE
+      |   o_1.f@{U_Body(frameB:=
+                                _i,
+                                _a[_i],
+                                {a:=_a}
+                                  value(footprintB))}
+                  heap
+        = o_1.f
+      | (o_1, f) \in frameB),
+   normal_Body(_i, _a[_i], {a:=_a}value(footprintB))
+ = TRUE,
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res2;
+   (  !_Q(_res2)
+    | !(java.lang.Object)_res2[1] = null
+    | !_res2[0] = null
+    | !  _res2[2]
+       = {U_Body(frameB:=
+                         _i,
+                         _a[_i],
+                         {a:=_a}value(footprintB))
+          || a:=_a
+          || heap:={U_Body(frameB:=
+                                   _i,
+                                   _a[_i],
+                                   {a:=_a}
+                                     value(footprintB))}
+                     heap}
+           value(relevant)
+    | !  _res2[3]
+       =   -4294967295
+         + quotient_0 * -4294967296
+         + {i:=_i
+            || U_Body(frameB:=
+                              _i,
+                              _a[_i],
+                              {a:=_a}value(footprintB))}
+             i
+    | !_res2[4] = TRUE
+    | !_res2[5] = _a),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]
+      | !_res2[3] = _res1[3]
+      | !_res2[4] = _res1[4]
+      | !_res2[5] = _res1[5]),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ _src = _a,
+ _q = _i,
+ quotient_1 = -1,
+ _i >= 0,
+ _a.length >= 0,
+ _a.length <= 2147483647,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 0,
+ a.length >= 1 + i,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 1 + i
+==>
+   {i:=-2147483648 + (-2147483647 + _i) % 4294967296
+    || U_Body(frameB:=
+                      _i,
+                      _a[_i],
+                      {a:=_a}value(footprintB))}
+     i
+ =   -4294967295
+   + quotient_0 * -4294967296
+   + {i:=_i
+      || U_Body(frameB:=
+                        _i,
+                        _a[_i],
+                        {a:=_a}value(footprintB))}
+       i,
+ _a[_i] = null,
+ throwsB(_i, _a[_i], {a:=_a}value(footprintB)),
+   throwsExc_Body(_i, _a[_i], {a:=_a}value(footprintB))
+ = TRUE,
+   returns_Body(_i, _a[_i], {a:=_a}value(footprintB))
+ = TRUE,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 6 ----
+ (-2147483647 + _i) / 4294967296 = -1,
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         _a[_i],
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   _a[_i],
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton({i:=  -2147483648
+                                                   +   (  -2147483647
+                                                        + _i)
+                                                     % 4294967296
+                                                || U_Body(frameB:=
+                                                                  _i,
+                                                                  _a[_i],
+                                                                  {a:=_a}
+                                                                    value(footprintB))}
+                                                 i)),
+                        seqSingleton(FALSE)),
+              seqSingleton(_a))),
+     (  -2147483647
+      + {i:=_i
+         || U_Body(frameB:=
+                           _i,
+                           _a[_i],
+                           {a:=_a}value(footprintB))}
+          i)
+   / 4294967296
+ = quotient_0,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       _a[_i],
+                       {a:=_a}value(footprintB))}
+      i
+ >= 2147483647
+  + quotient_0 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       _a[_i],
+                       {a:=_a}value(footprintB))}
+      i
+ <= 6442450942
+  + quotient_0 * 4294967296,
+    {i:=_i
+     || U_Body(frameB:=
+                       _i,
+                       _a[_i],
+                       {a:=_a}value(footprintB))}
+      i
+ <= 4294967295
+  + quotient_0 * 4294967296
+  + _i,
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                                      seqSingleton(null)),
+                                            seqSingleton({U_Body(frameB:=
+                                                                         _i,
+                                                                         _a[_i],
+                                                                         {a:=_a}
+                                                                           value(footprintB))
+                                                          || a:=_a
+                                                          || heap:={U_Body(frameB:=
+                                                                                   _i,
+                                                                                   _a[_i],
+                                                                                   {a:=_a}
+                                                                                     value(footprintB))}
+                                                                     heap}
+                                                           value(relevant))),
+                                  seqSingleton(  -4294967295
+                                               +   quotient_0
+                                                 * -4294967296
+                                               + {i:=_i
+                                                  || U_Body(frameB:=
+                                                                    _i,
+                                                                    _a[_i],
+                                                                    {a:=_a}
+                                                                      value(footprintB))}
+                                                   i)),
+                        seqSingleton(TRUE)),
+              seqSingleton(_a))),
+ _a[_i].<created> = TRUE,
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                               _i,
+                               _a[_i],
+                               {a:=_a}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !o_1.<created> = TRUE
+      |   o_1.f@{U_Body(frameB:=
+                                _i,
+                                _a[_i],
+                                {a:=_a}
+                                  value(footprintB))}
+                  heap
+        = o_1.f
+      | (o_1, f) \in frameB),
+   normal_Body(_i, _a[_i], {a:=_a}value(footprintB))
+ = TRUE,
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | (java.lang.Object)_res1[1] = null
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]),
+ \forall Seq _res2;
+   (  !_Q(_res2)
+    | !(java.lang.Object)_res2[1] = null
+    | !_res2[0] = null
+    | !  _res2[2]
+       = {U_Body(frameB:=
+                         _i,
+                         _a[_i],
+                         {a:=_a}value(footprintB))
+          || a:=_a
+          || heap:={U_Body(frameB:=
+                                   _i,
+                                   _a[_i],
+                                   {a:=_a}
+                                     value(footprintB))}
+                     heap}
+           value(relevant)
+    | !  _res2[3]
+       =   -4294967295
+         + quotient_0 * -4294967296
+         + {i:=_i
+            || U_Body(frameB:=
+                              _i,
+                              _a[_i],
+                              {a:=_a}value(footprintB))}
+             i
+    | !_res2[4] = TRUE
+    | !_res2[5] = _a),
+ \forall Seq _res1;
+   \forall Seq _res2;
+     (  !_P(_res1)
+      | !_Q(_res2)
+      | !  (java.lang.Object)_res2[1]
+         = (java.lang.Object)_res1[1]
+      | !_res2[0] = _res1[0]
+      | !_res2[2] = _res1[2]
+      | !_res2[3] = _res1[3]
+      | !_res2[4] = _res1[4]
+      | !_res2[5] = _res1[5]),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ _src = _a,
+ _q = _i,
+ quotient_1 = -1,
+ _i >= 0,
+ _i <= 2147483646,
+ _a.length = 1 + _i,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 0,
+ a.length >= 1 + i,
+ src = a,
+ q = i,
+ i >= 0,
+ a.length >= 0,
+ a.length <= 2147483647,
+ i <= 2147483646,
+ a.length >= 1 + i
+==>
+ _a[_i] = null,
+ throwsB(_i, _a[_i], {a:=_a}value(footprintB)),
+   throwsExc_Body(_i, _a[_i], {a:=_a}value(footprintB))
+ = TRUE,
+   returns_Body(_i, _a[_i], {a:=_a}value(footprintB))
+ = TRUE,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(q), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(al), frameB),
+ pvElementOf(PV(src), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(q), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(al), footprintB),
+ pvElementOf(PV(src), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(q), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(x), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(al), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(src), relevant),
+ pvElementOf(PV(a), frameB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+

@@ -1,0 +1,9 @@
+C2-step-N1-length-odd	INTRULES intRules:javaSemantics RESULT  OPEN NODES   4032   OPEN GOALS 3   TIME 33.538s 
+C2-step-N2-size-mismatch	INTRULES intRules:javaSemantics RESULT  OPEN NODES   3954   OPEN GOALS 3   TIME 29.209s 
+C2-step-N4-body-reassigns-b	INTRULES intRules:javaSemantics RESULT  OPEN NODES   4375   OPEN GOALS 7   TIME 28.691s 
+C2-step-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   3857   OPEN GOALS 3   TIME 21.949s 
+C2-step-arith-N1-length-odd	INTRULES intRules:arithmeticSemanticsIgnoringOF RESULT  OPEN NODES   3001   OPEN GOALS 1   TIME 21.041s 
+C2-step-arith-N2-size-mismatch	INTRULES intRules:arithmeticSemanticsIgnoringOF RESULT  OPEN NODES   2961   OPEN GOALS 1   TIME 17.617s 
+C2-step-arith-N4-body-reassigns-b	INTRULES intRules:arithmeticSemanticsIgnoringOF RESULT  OPEN NODES   3447   OPEN GOALS 4   TIME 17.824s 
+C2-step-arith-main	INTRULES intRules:arithmeticSemanticsIgnoringOF RESULT  CLOSED (proved) NODES   2756   OPEN GOALS 0   TIME 18.681s 
+C2-main	CRASH/TIMEOUT: (3600 s limit, MAXSTEPS 300000)

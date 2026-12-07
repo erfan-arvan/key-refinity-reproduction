@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>//@ ghost \seq oldB;
+
+/*@ ae_constraint
+  @   \disjoint(frameB, i) &amp;&amp;
+  @   \disjoint(frameB, j) &amp;&amp;
+  @   \disjoint(frameB, k) &amp;&amp;
+  @   \disjoint(frameB, m) &amp;&amp;
+  @   \disjoint(frameB, oldB) &amp;&amp;
+  @   \disjoint(frameB, len) &amp;&amp;
+  @   \disjoint(frameB, b) &amp;&amp;
+  @   \disjoint(frameB, footprintB) &amp;&amp;
+  @   \disjoint(footprintB, i) &amp;&amp;
+  @   \disjoint(footprintB, j) &amp;&amp;
+  @   \disjoint(footprintB, k) &amp;&amp;
+  @   \disjoint(footprintB, m) &amp;&amp;
+  @   \disjoint(footprintB, oldB) &amp;&amp;
+  @   \disjoint(frameB, nok) &amp;&amp;
+  @   \disjoint(footprintB, nok) &amp;&amp;
+  @   b != null &amp;&amp; st(0) == \value(frameB) &amp;&amp; ((\bigint)len == 2 * (\bigint)b.length || ((\bigint)len == 2 * (\bigint)b.length - 1 &amp;&amp; len &lt; 2147483647) || (len &lt; 0 &amp;&amp; b.length == 0)) &amp;&amp; 0 &lt;= nok &amp;&amp; nok &lt;= b.length &amp;&amp; (\forall int q; 0 &lt;= q &amp;&amp; q &lt; b.length ==&gt; st((\bigint)q + 1) == stepF(st(q), q, 2 * (\bigint)q)) &amp;&amp; (\forall int q; 0 &lt;= q &amp;&amp; q &lt; nok ==&gt; !throwsB(st(q), q, 2 * (\bigint)q)) &amp;&amp; (nok &lt; b.length ==&gt; throwsB(st(nok), nok, 2 * (\bigint)nok));
+  @*/
+
+/*@ loop_invariant 0 &lt;= j &amp;&amp; j &lt;= nok &amp;&amp; \value(frameB) == st(j);
+  @ assignable frameB, k, m, oldB;
+  @ decreases b.length - j;
+  @*/
+for (j = 0; j &lt; b.length; j++) {
+    k = j;
+    m = j &lt;&lt; 1;
+    /*@ assignable \hasTo(oldB);
+      @ accessible frameB;
+      @ normal_behavior ensures oldB == \value(frameB);
+      @ exceptional_behavior requires false;
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement GhostSetter;
+    /*@ assignable frameB;
+      @ accessible k, m, oldB, frameB, footprintB;
+      @ normal_behavior ensures \value(frameB) == stepF(oldB, k, m);
+      @ exceptional_behavior requires throwsB(oldB, k, m);
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement Body;
+}</programOne>
+    <programTwo>//@ ghost \seq oldB;
+
+/*@ ae_constraint
+  @   \disjoint(frameB, i) &amp;&amp;
+  @   \disjoint(frameB, j) &amp;&amp;
+  @   \disjoint(frameB, k) &amp;&amp;
+  @   \disjoint(frameB, m) &amp;&amp;
+  @   \disjoint(frameB, oldB) &amp;&amp;
+  @   \disjoint(frameB, len) &amp;&amp;
+  @   \disjoint(frameB, b) &amp;&amp;
+  @   \disjoint(frameB, footprintB) &amp;&amp;
+  @   \disjoint(footprintB, i) &amp;&amp;
+  @   \disjoint(footprintB, j) &amp;&amp;
+  @   \disjoint(footprintB, k) &amp;&amp;
+  @   \disjoint(footprintB, m) &amp;&amp;
+  @   \disjoint(footprintB, oldB) &amp;&amp;
+  @   \disjoint(frameB, nok) &amp;&amp;
+  @   \disjoint(footprintB, nok) &amp;&amp;
+  @   b != null &amp;&amp; st(0) == \value(frameB) &amp;&amp; ((\bigint)len == 2 * (\bigint)b.length || ((\bigint)len == 2 * (\bigint)b.length - 1 &amp;&amp; len &lt; 2147483647) || (len &lt; 0 &amp;&amp; b.length == 0)) &amp;&amp; 0 &lt;= nok &amp;&amp; nok &lt;= b.length &amp;&amp; (\forall int q; 0 &lt;= q &amp;&amp; q &lt; b.length ==&gt; st((\bigint)q + 1) == stepF(st(q), q, 2 * (\bigint)q)) &amp;&amp; (\forall int q; 0 &lt;= q &amp;&amp; q &lt; nok ==&gt; !throwsB(st(q), q, 2 * (\bigint)q)) &amp;&amp; (nok &lt; b.length ==&gt; throwsB(st(nok), nok, 2 * (\bigint)nok));
+  @*/
+
+/*@ loop_invariant 0 &lt;= i &amp;&amp; i % 2 == 0 &amp;&amp; i / 2 &lt;= nok &amp;&amp; \value(frameB) == st(i / 2)
+  @   &amp;&amp; ((\bigint)i &lt; 2 * (\bigint)b.length ==&gt; (\bigint)i &lt; (\bigint)len);
+  @ assignable frameB, k, m, oldB;
+  @ decreases 2 * (\bigint)b.length - (\bigint)i;
+  @*/
+for (i = 0; i &lt; len; i += 2) {
+    k = i &gt;&gt;&gt; 1;
+    m = i;
+    /*@ assignable \hasTo(oldB);
+      @ accessible frameB;
+      @ normal_behavior ensures oldB == \value(frameB);
+      @ exceptional_behavior requires false;
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement GhostSetter;
+    /*@ assignable frameB;
+      @ accessible k, m, oldB, frameB, footprintB;
+      @ normal_behavior ensures \value(frameB) == stepF(oldB, k, m);
+      @ exceptional_behavior requires throwsB(oldB, k, m);
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement Body;
+}</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="frameB"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintB"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+        <function funcName="st"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>Seq</resultSortName><argSort>int</argSort></function>
+        <function funcName="stepF"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>Seq</resultSortName><argSort>any</argSort><argSort>any</argSort><argSort>any</argSort></function>
+    </functions>
+    <predicates>
+        <predicate predName="throwsB"><argSort>any</argSort><argSort>any</argSort><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="byte[]" varName="b"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="len"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="i"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="j"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="k"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="m"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="nok"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

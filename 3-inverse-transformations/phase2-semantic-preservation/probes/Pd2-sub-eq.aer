@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="\dl_inInt(x) &amp;&amp; \dl_inInt(y)" postCondition="\result_1==\result_2">
+    <programOne>d = x - y;
+if (x == y) r = 1; else r = 2;</programOne>
+    <programTwo>d = x - y;
+if (d == 0) r = 1; else r = 2;</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="x"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="y"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="d"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="r"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

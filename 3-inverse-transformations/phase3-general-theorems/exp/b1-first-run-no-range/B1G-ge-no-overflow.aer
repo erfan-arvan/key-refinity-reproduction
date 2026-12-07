@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(d, relevant) &amp;&amp;
+  @   \disjoint(d, frame1) &amp;&amp;
+  @   \disjoint(d, footprint1) &amp;&amp;
+  @   \disjoint(d, frame2) &amp;&amp;
+  @   \disjoint(d, footprint2) &amp;&amp;
+  @   \disjoint(d, frameP) &amp;&amp;
+  @   \disjoint(d, footprintP) &amp;&amp;
+  @   \disjoint(d, frameQ) &amp;&amp;
+  @   \disjoint(d, footprintQ) &amp;&amp;
+  @   \disjoint(t1, relevant) &amp;&amp;
+  @   \disjoint(t1, frame1) &amp;&amp;
+  @   \disjoint(t1, footprint1) &amp;&amp;
+  @   \disjoint(t1, frame2) &amp;&amp;
+  @   \disjoint(t1, footprint2) &amp;&amp;
+  @   \disjoint(t1, frameP) &amp;&amp;
+  @   \disjoint(t1, footprintP) &amp;&amp;
+  @   \disjoint(t1, frameQ) &amp;&amp;
+  @   \disjoint(t1, footprintQ) &amp;&amp;
+  @   \disjoint(t2, relevant) &amp;&amp;
+  @   \disjoint(t2, frame1) &amp;&amp;
+  @   \disjoint(t2, footprint1) &amp;&amp;
+  @   \disjoint(t2, frame2) &amp;&amp;
+  @   \disjoint(t2, footprint2) &amp;&amp;
+  @   \disjoint(t2, frameP) &amp;&amp;
+  @   \disjoint(t2, footprintP) &amp;&amp;
+  @   \disjoint(t2, frameQ) &amp;&amp;
+  @   \disjoint(t2, footprintQ);
+  @*/
+
+/*@ assignable \hasTo(t1), frame1;
+  @ accessible footprint1;
+  @ exceptional_behavior requires throws1(\value(footprint1));
+  @ return_behavior requires false;
+  @*/
+\abstract_statement E1;
+/*@ assignable \hasTo(t2), frame2;
+  @ accessible footprint2;
+  @ normal_behavior ensures \dl_inInt((\bigint)t1 - (\bigint)t2);
+  @ exceptional_behavior requires throws2(\value(footprint2));
+  @ return_behavior requires false;
+  @*/
+\abstract_statement E2;
+if (t1 &gt;= t2) {
+    /*@ assignable frameP;
+      @ accessible footprintP;
+      @ exceptional_behavior requires throwsP(\value(footprintP));
+      @ return_behavior requires returnsP(\value(footprintP));
+      @*/
+    \abstract_statement P;
+} else {
+    /*@ assignable frameQ;
+      @ accessible footprintQ;
+      @ exceptional_behavior requires throwsQ(\value(footprintQ));
+      @ return_behavior requires returnsQ(\value(footprintQ));
+      @*/
+    \abstract_statement Q;
+}</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(d, relevant) &amp;&amp;
+  @   \disjoint(d, frame1) &amp;&amp;
+  @   \disjoint(d, footprint1) &amp;&amp;
+  @   \disjoint(d, frame2) &amp;&amp;
+  @   \disjoint(d, footprint2) &amp;&amp;
+  @   \disjoint(d, frameP) &amp;&amp;
+  @   \disjoint(d, footprintP) &amp;&amp;
+  @   \disjoint(d, frameQ) &amp;&amp;
+  @   \disjoint(d, footprintQ) &amp;&amp;
+  @   \disjoint(t1, relevant) &amp;&amp;
+  @   \disjoint(t1, frame1) &amp;&amp;
+  @   \disjoint(t1, footprint1) &amp;&amp;
+  @   \disjoint(t1, frame2) &amp;&amp;
+  @   \disjoint(t1, footprint2) &amp;&amp;
+  @   \disjoint(t1, frameP) &amp;&amp;
+  @   \disjoint(t1, footprintP) &amp;&amp;
+  @   \disjoint(t1, frameQ) &amp;&amp;
+  @   \disjoint(t1, footprintQ) &amp;&amp;
+  @   \disjoint(t2, relevant) &amp;&amp;
+  @   \disjoint(t2, frame1) &amp;&amp;
+  @   \disjoint(t2, footprint1) &amp;&amp;
+  @   \disjoint(t2, frame2) &amp;&amp;
+  @   \disjoint(t2, footprint2) &amp;&amp;
+  @   \disjoint(t2, frameP) &amp;&amp;
+  @   \disjoint(t2, footprintP) &amp;&amp;
+  @   \disjoint(t2, frameQ) &amp;&amp;
+  @   \disjoint(t2, footprintQ);
+  @*/
+
+/*@ assignable \hasTo(t1), frame1;
+  @ accessible footprint1;
+  @ exceptional_behavior requires throws1(\value(footprint1));
+  @ return_behavior requires false;
+  @*/
+\abstract_statement E1;
+/*@ assignable \hasTo(t2), frame2;
+  @ accessible footprint2;
+  @ normal_behavior ensures \dl_inInt((\bigint)t1 - (\bigint)t2);
+  @ exceptional_behavior requires throws2(\value(footprint2));
+  @ return_behavior requires false;
+  @*/
+\abstract_statement E2;
+d = t1 - t2;
+if (d &gt;= 0) {
+    /*@ assignable frameP;
+      @ accessible footprintP;
+      @ exceptional_behavior requires throwsP(\value(footprintP));
+      @ return_behavior requires returnsP(\value(footprintP));
+      @*/
+    \abstract_statement P;
+} else {
+    /*@ assignable frameQ;
+      @ accessible footprintQ;
+      @ exceptional_behavior requires throwsQ(\value(footprintQ));
+      @ return_behavior requires returnsQ(\value(footprintQ));
+      @*/
+    \abstract_statement Q;
+}</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frame1"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprint1"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frame2"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprint2"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameP"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintP"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameQ"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintQ"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throws1"><argSort>any</argSort></predicate>
+        <predicate predName="throws2"><argSort>any</argSort></predicate>
+        <predicate predName="throwsP"><argSort>any</argSort></predicate>
+        <predicate predName="returnsP"><argSort>any</argSort></predicate>
+        <predicate predName="throwsQ"><argSort>any</argSort></predicate>
+        <predicate predName="returnsQ"><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="t1"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="t2"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="d"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

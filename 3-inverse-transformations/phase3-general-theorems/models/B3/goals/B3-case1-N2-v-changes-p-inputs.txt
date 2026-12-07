@@ -1,0 +1,2343 @@
+---- open goal 1 ----
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(exceptionObject_p({U_v(frameV:=
+                                                                              value(footprintV))
+                                                                  || heap:={U_v(frameV:=
+                                                                                        value(footprintV))}
+                                                                             heap}
+                                                                   value(footprintP)))),
+                        seqSingleton({r:=_r
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(_r))),
+   throwsExc_p({U_v(frameV:=value(footprintV))
+                || heap:={U_v(frameV:=
+                                      value(footprintV))}
+                           heap}
+                 value(footprintP))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_p(frameP:=
+                               {U_v(frameV:=
+                                            value(footprintV))
+                                || heap:={U_v(frameV:=
+                                                      value(footprintV))}
+                                           heap}
+                                 value(footprintP))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_p(frameP:=
+                              {U_v(frameV:=
+                                           value(footprintV))
+                               || heap:={U_v(frameV:=
+                                                     value(footprintV))}
+                                          heap}
+                                value(footprintP))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameP),
+ throwsExcP({U_v(frameV:=value(footprintV))
+             || heap:={U_v(frameV:=value(footprintV))}
+                        heap}
+              value(footprintP)),
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=FALSE
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(FALSE))),
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))}heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))}heap
+      | (o, f) \in frameV),
+ normal_v(value(footprintV)) = TRUE,
+ (boolean)(resultObject_p(value(footprintP))) = TRUE,
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))}heap
+      = null.f
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_p(frameP:=value(footprintP))}heap = o.f
+      | (o, f) \in frameP),
+ normal_p(value(footprintP)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintP \cap frameP = {},
+ footprintV \cap frameV = {},
+ footprintV \cap frameP = {},
+ frameP \cap relevant = {},
+ frameV \cap relevant = {},
+ footprintR \cap frameP = {},
+ footprintR \cap frameV = {}
+==>
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(exceptionObject_p({U_v(frameV:=
+                                                                              value(footprintV))
+                                                                  || heap:={U_v(frameV:=
+                                                                                        value(footprintV))}
+                                                                             heap}
+                                                                   value(footprintP)))),
+                        seqSingleton({r:=_r
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(_r))),
+   normal_p({U_v(frameV:=value(footprintV))
+             || heap:={U_v(frameV:=value(footprintV))}
+                        heap}
+              value(footprintP))
+ = TRUE,
+ t = null,
+ continued#19 = TRUE,
+ broke#18 = TRUE,
+ returns = TRUE,
+   exceptionObject_p({U_v(frameV:=value(footprintV))
+                      || heap:={U_v(frameV:=
+                                            value(footprintV))}
+                                 heap}
+                       value(footprintP))
+ = null,
+ (boolean)(resultObject_v(value(footprintV))) = TRUE,
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=FALSE
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(FALSE))),
+ throwsExcV(value(footprintV)),
+ throwsExc_v(value(footprintV)) = TRUE,
+ throwsExcP(value(footprintP)),
+ throwsExc_p(value(footprintP)) = TRUE,
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameP),
+ pvElementOf(PV(exc), frameP),
+ pvElementOf(PV(result), footprintP),
+ pvElementOf(PV(exc), footprintP),
+ pvElementOf(PV(result), frameV),
+ pvElementOf(PV(exc), frameV),
+ pvElementOf(PV(result), footprintV),
+ pvElementOf(PV(exc), footprintV),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ _objUnderTest = null
+ 
+
+---- open goal 2 ----
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(resultObject_REST({r:=_r
+                                                                  || U_REST(frameR:=
+                                                                                    {r:=_r
+                                                                                     || heap:=heap}
+                                                                                      value(footprintR))
+                                                                  || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                                             value(footprintP))
+                                                                                                 || U_v(frameV:=
+                                                                                                                value(footprintV))}
+                                                                                                  heap
+                                                                                          || U_p(frameP:=
+                                                                                                         {U_v(frameV:=
+                                                                                                                      value(footprintV))
+                                                                                                          || heap:={U_v(frameV:=
+                                                                                                                                value(footprintV))}
+                                                                                                                     heap}
+                                                                                                           value(footprintP))}
+                                                                                           heap
+                                                                                   || U_v(frameV:=
+                                                                                                  value(footprintV))}
+                                                                                    heap
+                                                                            || U_REST(frameR:=
+                                                                                              {r:=_r
+                                                                                               || heap:=heap}
+                                                                                                value(footprintR))}
+                                                                             heap}
+                                                                   value(footprintR))),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                 value(footprintP))
+                                                                     || U_v(frameV:=
+                                                                                    value(footprintV))}
+                                                                      heap
+                                                              || U_p(frameP:=
+                                                                             {U_v(frameV:=
+                                                                                          value(footprintV))
+                                                                              || heap:={U_v(frameV:=
+                                                                                                    value(footprintV))}
+                                                                                         heap}
+                                                                               value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+   returns_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+   exceptionObject_REST({r:=_r
+                         || U_REST(frameR:=
+                                           {r:=_r
+                                            || heap:=heap}
+                                             value(footprintR))
+                         || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                    value(footprintP))
+                                                        || U_v(frameV:=
+                                                                       value(footprintV))}
+                                                         heap
+                                                 || U_p(frameP:=
+                                                                {U_v(frameV:=
+                                                                             value(footprintV))
+                                                                 || heap:={U_v(frameV:=
+                                                                                       value(footprintV))}
+                                                                            heap}
+                                                                  value(footprintP))}
+                                                  heap
+                                          || U_v(frameV:=
+                                                         value(footprintV))}
+                                           heap
+                                   || U_REST(frameR:=
+                                                     {r:=_r
+                                                      || heap:=heap}
+                                                       value(footprintR))}
+                                    heap}
+                          value(footprintR))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:={heap:={heap:={U_p(frameP:=
+                                                 value(footprintP))
+                                     || U_v(frameV:=
+                                                    value(footprintV))}
+                                      heap
+                              || U_p(frameP:=
+                                             {U_v(frameV:=
+                                                          value(footprintV))
+                                              || heap:={U_v(frameV:=
+                                                                    value(footprintV))}
+                                                         heap}
+                                               value(footprintP))}
+                               heap
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_REST(frameR:=
+                                  {r:=_r || heap:=heap}
+                                    value(footprintR))}
+                 heap
+      = null.f@{heap:={heap:={U_p(frameP:=
+                                          value(footprintP))
+                              || U_v(frameV:=
+                                             value(footprintV))}
+                               heap
+                       || U_p(frameP:=
+                                      {U_v(frameV:=
+                                                   value(footprintV))
+                                       || heap:={U_v(frameV:=
+                                                             value(footprintV))}
+                                                  heap}
+                                        value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{heap:={heap:={U_p(frameP:=
+                                                  value(footprintP))
+                                      || U_v(frameV:=
+                                                     value(footprintV))}
+                                       heap
+                               || U_p(frameP:=
+                                              {U_v(frameV:=
+                                                           value(footprintV))
+                                               || heap:={U_v(frameV:=
+                                                                     value(footprintV))}
+                                                          heap}
+                                                value(footprintP))}
+                                heap
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={heap:={heap:={U_p(frameP:=
+                                                value(footprintP))
+                                    || U_v(frameV:=
+                                                   value(footprintV))}
+                                     heap
+                             || U_p(frameP:=
+                                            {U_v(frameV:=
+                                                         value(footprintV))
+                                             || heap:={U_v(frameV:=
+                                                                   value(footprintV))}
+                                                        heap}
+                                              value(footprintP))}
+                              heap
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_REST(frameR:=
+                                 {r:=_r || heap:=heap}
+                                   value(footprintR))}
+                heap
+        = o.f@{heap:={heap:={U_p(frameP:=
+                                         value(footprintP))
+                             || U_v(frameV:=
+                                            value(footprintV))}
+                              heap
+                      || U_p(frameP:=
+                                     {U_v(frameV:=
+                                                  value(footprintV))
+                                      || heap:={U_v(frameV:=
+                                                            value(footprintV))}
+                                                 heap}
+                                       value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameR),
+ returnsR({r:=_r || heap:=heap}value(footprintR)),
+ \forall Field f;
+   (    null.f@{heap:={heap:={U_p(frameP:=
+                                          value(footprintP))
+                              || U_v(frameV:=
+                                             value(footprintV))}
+                               heap
+                       || U_p(frameP:=
+                                      {U_v(frameV:=
+                                                   value(footprintV))
+                                       || heap:={U_v(frameV:=
+                                                             value(footprintV))}
+                                                  heap}
+                                        value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_p(frameP:=
+                               {U_v(frameV:=
+                                            value(footprintV))
+                                || heap:={U_v(frameV:=
+                                                      value(footprintV))}
+                                           heap}
+                                 value(footprintP))}
+                 heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{heap:={U_p(frameP:=
+                                           value(footprintP))
+                               || U_v(frameV:=
+                                              value(footprintV))}
+                                heap
+                        || U_p(frameP:=
+                                       {U_v(frameV:=
+                                                    value(footprintV))
+                                        || heap:={U_v(frameV:=
+                                                              value(footprintV))}
+                                                   heap}
+                                         value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={heap:={U_p(frameP:=
+                                         value(footprintP))
+                             || U_v(frameV:=
+                                            value(footprintV))}
+                              heap
+                      || U_p(frameP:=
+                                     {U_v(frameV:=
+                                                  value(footprintV))
+                                      || heap:={U_v(frameV:=
+                                                            value(footprintV))}
+                                                 heap}
+                                       value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_p(frameP:=
+                              {U_v(frameV:=
+                                           value(footprintV))
+                               || heap:={U_v(frameV:=
+                                                     value(footprintV))}
+                                          heap}
+                                value(footprintP))}
+                heap
+      | (o, f) \in frameV),
+ \forall Field f;
+   (    null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_p(frameP:=
+                               {U_v(frameV:=
+                                            value(footprintV))
+                                || heap:={U_v(frameV:=
+                                                      value(footprintV))}
+                                           heap}
+                                 value(footprintP))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_p(frameP:=
+                              {U_v(frameV:=
+                                           value(footprintV))
+                               || heap:={U_v(frameV:=
+                                                     value(footprintV))}
+                                          heap}
+                                value(footprintP))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameP),
+   normal_p({U_v(frameV:=value(footprintV))
+             || heap:={U_v(frameV:=value(footprintV))}
+                        heap}
+              value(footprintP))
+ = TRUE,
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=FALSE
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(FALSE))),
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))}heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))}heap
+      | (o, f) \in frameV),
+ normal_v(value(footprintV)) = TRUE,
+ (boolean)(resultObject_p(value(footprintP))) = TRUE,
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))}heap
+      = null.f
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_p(frameP:=value(footprintP))}heap = o.f
+      | (o, f) \in frameP),
+ normal_p(value(footprintP)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintP \cap frameP = {},
+ footprintV \cap frameV = {},
+ footprintV \cap frameP = {},
+ frameP \cap relevant = {},
+ frameV \cap relevant = {},
+ footprintR \cap frameP = {},
+ footprintR \cap frameV = {}
+==>
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(resultObject_REST({r:=_r
+                                                                  || U_REST(frameR:=
+                                                                                    {r:=_r
+                                                                                     || heap:=heap}
+                                                                                      value(footprintR))
+                                                                  || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                                             value(footprintP))
+                                                                                                 || U_v(frameV:=
+                                                                                                                value(footprintV))}
+                                                                                                  heap
+                                                                                          || U_p(frameP:=
+                                                                                                         {U_v(frameV:=
+                                                                                                                      value(footprintV))
+                                                                                                          || heap:={U_v(frameV:=
+                                                                                                                                value(footprintV))}
+                                                                                                                     heap}
+                                                                                                           value(footprintP))}
+                                                                                           heap
+                                                                                   || U_v(frameV:=
+                                                                                                  value(footprintV))}
+                                                                                    heap
+                                                                            || U_REST(frameR:=
+                                                                                              {r:=_r
+                                                                                               || heap:=heap}
+                                                                                                value(footprintR))}
+                                                                             heap}
+                                                                   value(footprintR))),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                 value(footprintP))
+                                                                     || U_v(frameV:=
+                                                                                    value(footprintV))}
+                                                                      heap
+                                                              || U_p(frameP:=
+                                                                             {U_v(frameV:=
+                                                                                          value(footprintV))
+                                                                              || heap:={U_v(frameV:=
+                                                                                                    value(footprintV))}
+                                                                                         heap}
+                                                                               value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ throwsExcR({r:=_r || heap:=heap}value(footprintR)),
+   normal_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+ broke#62 = TRUE,
+ continued#63 = TRUE,
+   throwsExc_REST({r:=_r || heap:=heap}
+                    value(footprintR))
+ = TRUE,
+   (boolean)(resultObject_p({U_v(frameV:=
+                                         value(footprintV))
+                             || heap:={U_v(frameV:=
+                                                   value(footprintV))}
+                                        heap}
+                              value(footprintP)))
+ = TRUE,
+ throwsExcP({U_v(frameV:=value(footprintV))
+             || heap:={U_v(frameV:=value(footprintV))}
+                        heap}
+              value(footprintP)),
+   throwsExc_p({U_v(frameV:=value(footprintV))
+                || heap:={U_v(frameV:=
+                                      value(footprintV))}
+                           heap}
+                 value(footprintP))
+ = TRUE,
+ (boolean)(resultObject_v(value(footprintV))) = TRUE,
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=FALSE
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(FALSE))),
+ throwsExcV(value(footprintV)),
+ throwsExc_v(value(footprintV)) = TRUE,
+ throwsExcP(value(footprintP)),
+ throwsExc_p(value(footprintP)) = TRUE,
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameP),
+ pvElementOf(PV(exc), frameP),
+ pvElementOf(PV(result), footprintP),
+ pvElementOf(PV(exc), footprintP),
+ pvElementOf(PV(result), frameV),
+ pvElementOf(PV(exc), frameV),
+ pvElementOf(PV(result), footprintV),
+ pvElementOf(PV(exc), footprintV),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ _objUnderTest = null
+ 
+
+---- open goal 3 ----
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(exceptionObject_REST({r:=_r
+                                                                     || U_REST(frameR:=
+                                                                                       {r:=_r
+                                                                                        || heap:=heap}
+                                                                                         value(footprintR))
+                                                                     || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                                                value(footprintP))
+                                                                                                    || U_v(frameV:=
+                                                                                                                   value(footprintV))}
+                                                                                                     heap
+                                                                                             || U_p(frameP:=
+                                                                                                            {U_v(frameV:=
+                                                                                                                         value(footprintV))
+                                                                                                             || heap:={U_v(frameV:=
+                                                                                                                                   value(footprintV))}
+                                                                                                                        heap}
+                                                                                                              value(footprintP))}
+                                                                                              heap
+                                                                                      || U_v(frameV:=
+                                                                                                     value(footprintV))}
+                                                                                       heap
+                                                                               || U_REST(frameR:=
+                                                                                                 {r:=_r
+                                                                                                  || heap:=heap}
+                                                                                                   value(footprintR))}
+                                                                                heap}
+                                                                      value(footprintR)))),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                 value(footprintP))
+                                                                     || U_v(frameV:=
+                                                                                    value(footprintV))}
+                                                                      heap
+                                                              || U_p(frameP:=
+                                                                             {U_v(frameV:=
+                                                                                          value(footprintV))
+                                                                              || heap:={U_v(frameV:=
+                                                                                                    value(footprintV))}
+                                                                                         heap}
+                                                                               value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+   throwsExc_REST({r:=_r || heap:=heap}
+                    value(footprintR))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:={heap:={heap:={U_p(frameP:=
+                                                 value(footprintP))
+                                     || U_v(frameV:=
+                                                    value(footprintV))}
+                                      heap
+                              || U_p(frameP:=
+                                             {U_v(frameV:=
+                                                          value(footprintV))
+                                              || heap:={U_v(frameV:=
+                                                                    value(footprintV))}
+                                                         heap}
+                                               value(footprintP))}
+                               heap
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_REST(frameR:=
+                                  {r:=_r || heap:=heap}
+                                    value(footprintR))}
+                 heap
+      = null.f@{heap:={heap:={U_p(frameP:=
+                                          value(footprintP))
+                              || U_v(frameV:=
+                                             value(footprintV))}
+                               heap
+                       || U_p(frameP:=
+                                      {U_v(frameV:=
+                                                   value(footprintV))
+                                       || heap:={U_v(frameV:=
+                                                             value(footprintV))}
+                                                  heap}
+                                        value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{heap:={heap:={U_p(frameP:=
+                                                  value(footprintP))
+                                      || U_v(frameV:=
+                                                     value(footprintV))}
+                                       heap
+                               || U_p(frameP:=
+                                              {U_v(frameV:=
+                                                           value(footprintV))
+                                               || heap:={U_v(frameV:=
+                                                                     value(footprintV))}
+                                                          heap}
+                                                value(footprintP))}
+                                heap
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={heap:={heap:={U_p(frameP:=
+                                                value(footprintP))
+                                    || U_v(frameV:=
+                                                   value(footprintV))}
+                                     heap
+                             || U_p(frameP:=
+                                            {U_v(frameV:=
+                                                         value(footprintV))
+                                             || heap:={U_v(frameV:=
+                                                                   value(footprintV))}
+                                                        heap}
+                                              value(footprintP))}
+                              heap
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_REST(frameR:=
+                                 {r:=_r || heap:=heap}
+                                   value(footprintR))}
+                heap
+        = o.f@{heap:={heap:={U_p(frameP:=
+                                         value(footprintP))
+                             || U_v(frameV:=
+                                            value(footprintV))}
+                              heap
+                      || U_p(frameP:=
+                                     {U_v(frameV:=
+                                                  value(footprintV))
+                                      || heap:={U_v(frameV:=
+                                                            value(footprintV))}
+                                                 heap}
+                                       value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameR),
+ throwsExcR({r:=_r || heap:=heap}value(footprintR)),
+ \forall Field f;
+   (    null.f@{heap:={heap:={U_p(frameP:=
+                                          value(footprintP))
+                              || U_v(frameV:=
+                                             value(footprintV))}
+                               heap
+                       || U_p(frameP:=
+                                      {U_v(frameV:=
+                                                   value(footprintV))
+                                       || heap:={U_v(frameV:=
+                                                             value(footprintV))}
+                                                  heap}
+                                        value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_p(frameP:=
+                               {U_v(frameV:=
+                                            value(footprintV))
+                                || heap:={U_v(frameV:=
+                                                      value(footprintV))}
+                                           heap}
+                                 value(footprintP))}
+                 heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{heap:={U_p(frameP:=
+                                           value(footprintP))
+                               || U_v(frameV:=
+                                              value(footprintV))}
+                                heap
+                        || U_p(frameP:=
+                                       {U_v(frameV:=
+                                                    value(footprintV))
+                                        || heap:={U_v(frameV:=
+                                                              value(footprintV))}
+                                                   heap}
+                                         value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={heap:={U_p(frameP:=
+                                         value(footprintP))
+                             || U_v(frameV:=
+                                            value(footprintV))}
+                              heap
+                      || U_p(frameP:=
+                                     {U_v(frameV:=
+                                                  value(footprintV))
+                                      || heap:={U_v(frameV:=
+                                                            value(footprintV))}
+                                                 heap}
+                                       value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_p(frameP:=
+                              {U_v(frameV:=
+                                           value(footprintV))
+                               || heap:={U_v(frameV:=
+                                                     value(footprintV))}
+                                          heap}
+                                value(footprintP))}
+                heap
+      | (o, f) \in frameV),
+ \forall Field f;
+   (    null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_p(frameP:=
+                               {U_v(frameV:=
+                                            value(footprintV))
+                                || heap:={U_v(frameV:=
+                                                      value(footprintV))}
+                                           heap}
+                                 value(footprintP))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_p(frameP:=
+                              {U_v(frameV:=
+                                           value(footprintV))
+                               || heap:={U_v(frameV:=
+                                                     value(footprintV))}
+                                          heap}
+                                value(footprintP))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameP),
+   normal_p({U_v(frameV:=value(footprintV))
+             || heap:={U_v(frameV:=value(footprintV))}
+                        heap}
+              value(footprintP))
+ = TRUE,
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=FALSE
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(FALSE))),
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))}heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))}heap
+      | (o, f) \in frameV),
+ normal_v(value(footprintV)) = TRUE,
+ (boolean)(resultObject_p(value(footprintP))) = TRUE,
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))}heap
+      = null.f
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_p(frameP:=value(footprintP))}heap = o.f
+      | (o, f) \in frameP),
+ normal_p(value(footprintP)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintP \cap frameP = {},
+ footprintV \cap frameV = {},
+ footprintV \cap frameP = {},
+ frameP \cap relevant = {},
+ frameV \cap relevant = {},
+ footprintR \cap frameP = {},
+ footprintR \cap frameV = {}
+==>
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(exceptionObject_REST({r:=_r
+                                                                     || U_REST(frameR:=
+                                                                                       {r:=_r
+                                                                                        || heap:=heap}
+                                                                                         value(footprintR))
+                                                                     || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                                                value(footprintP))
+                                                                                                    || U_v(frameV:=
+                                                                                                                   value(footprintV))}
+                                                                                                     heap
+                                                                                             || U_p(frameP:=
+                                                                                                            {U_v(frameV:=
+                                                                                                                         value(footprintV))
+                                                                                                             || heap:={U_v(frameV:=
+                                                                                                                                   value(footprintV))}
+                                                                                                                        heap}
+                                                                                                              value(footprintP))}
+                                                                                              heap
+                                                                                      || U_v(frameV:=
+                                                                                                     value(footprintV))}
+                                                                                       heap
+                                                                               || U_REST(frameR:=
+                                                                                                 {r:=_r
+                                                                                                  || heap:=heap}
+                                                                                                   value(footprintR))}
+                                                                                heap}
+                                                                      value(footprintR)))),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                 value(footprintP))
+                                                                     || U_v(frameV:=
+                                                                                    value(footprintV))}
+                                                                      heap
+                                                              || U_p(frameP:=
+                                                                             {U_v(frameV:=
+                                                                                          value(footprintV))
+                                                                              || heap:={U_v(frameV:=
+                                                                                                    value(footprintV))}
+                                                                                         heap}
+                                                                               value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ broke#67 = TRUE,
+ continued#68 = TRUE,
+   exceptionObject_REST({r:=_r
+                         || U_REST(frameR:=
+                                           {r:=_r
+                                            || heap:=heap}
+                                             value(footprintR))
+                         || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                    value(footprintP))
+                                                        || U_v(frameV:=
+                                                                       value(footprintV))}
+                                                         heap
+                                                 || U_p(frameP:=
+                                                                {U_v(frameV:=
+                                                                             value(footprintV))
+                                                                 || heap:={U_v(frameV:=
+                                                                                       value(footprintV))}
+                                                                            heap}
+                                                                  value(footprintP))}
+                                                  heap
+                                          || U_v(frameV:=
+                                                         value(footprintV))}
+                                           heap
+                                   || U_REST(frameR:=
+                                                     {r:=_r
+                                                      || heap:=heap}
+                                                       value(footprintR))}
+                                    heap}
+                          value(footprintR))
+ = null,
+   normal_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+ returnsR({r:=_r || heap:=heap}value(footprintR)),
+   returns_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+   (boolean)(resultObject_p({U_v(frameV:=
+                                         value(footprintV))
+                             || heap:={U_v(frameV:=
+                                                   value(footprintV))}
+                                        heap}
+                              value(footprintP)))
+ = TRUE,
+ throwsExcP({U_v(frameV:=value(footprintV))
+             || heap:={U_v(frameV:=value(footprintV))}
+                        heap}
+              value(footprintP)),
+   throwsExc_p({U_v(frameV:=value(footprintV))
+                || heap:={U_v(frameV:=
+                                      value(footprintV))}
+                           heap}
+                 value(footprintP))
+ = TRUE,
+ (boolean)(resultObject_v(value(footprintV))) = TRUE,
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=FALSE
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(FALSE))),
+ throwsExcV(value(footprintV)),
+ throwsExc_v(value(footprintV)) = TRUE,
+ throwsExcP(value(footprintP)),
+ throwsExc_p(value(footprintP)) = TRUE,
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameP),
+ pvElementOf(PV(exc), frameP),
+ pvElementOf(PV(result), footprintP),
+ pvElementOf(PV(exc), footprintP),
+ pvElementOf(PV(result), frameV),
+ pvElementOf(PV(exc), frameV),
+ pvElementOf(PV(result), footprintV),
+ pvElementOf(PV(exc), footprintV),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ _objUnderTest = null
+ 
+
+---- open goal 4 ----
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                 value(footprintP))
+                                                                     || U_v(frameV:=
+                                                                                    value(footprintV))}
+                                                                      heap
+                                                              || U_p(frameP:=
+                                                                             {U_v(frameV:=
+                                                                                          value(footprintV))
+                                                                              || heap:={U_v(frameV:=
+                                                                                                    value(footprintV))}
+                                                                                         heap}
+                                                                               value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ \forall Field f;
+   (    null.f@{heap:={heap:={heap:={U_p(frameP:=
+                                                 value(footprintP))
+                                     || U_v(frameV:=
+                                                    value(footprintV))}
+                                      heap
+                              || U_p(frameP:=
+                                             {U_v(frameV:=
+                                                          value(footprintV))
+                                              || heap:={U_v(frameV:=
+                                                                    value(footprintV))}
+                                                         heap}
+                                               value(footprintP))}
+                               heap
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_REST(frameR:=
+                                  {r:=_r || heap:=heap}
+                                    value(footprintR))}
+                 heap
+      = null.f@{heap:={heap:={U_p(frameP:=
+                                          value(footprintP))
+                              || U_v(frameV:=
+                                             value(footprintV))}
+                               heap
+                       || U_p(frameP:=
+                                      {U_v(frameV:=
+                                                   value(footprintV))
+                                       || heap:={U_v(frameV:=
+                                                             value(footprintV))}
+                                                  heap}
+                                        value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{heap:={heap:={U_p(frameP:=
+                                                  value(footprintP))
+                                      || U_v(frameV:=
+                                                     value(footprintV))}
+                                       heap
+                               || U_p(frameP:=
+                                              {U_v(frameV:=
+                                                           value(footprintV))
+                                               || heap:={U_v(frameV:=
+                                                                     value(footprintV))}
+                                                          heap}
+                                                value(footprintP))}
+                                heap
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={heap:={heap:={U_p(frameP:=
+                                                value(footprintP))
+                                    || U_v(frameV:=
+                                                   value(footprintV))}
+                                     heap
+                             || U_p(frameP:=
+                                            {U_v(frameV:=
+                                                         value(footprintV))
+                                             || heap:={U_v(frameV:=
+                                                                   value(footprintV))}
+                                                        heap}
+                                              value(footprintP))}
+                              heap
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_REST(frameR:=
+                                 {r:=_r || heap:=heap}
+                                   value(footprintR))}
+                heap
+        = o.f@{heap:={heap:={U_p(frameP:=
+                                         value(footprintP))
+                             || U_v(frameV:=
+                                            value(footprintV))}
+                              heap
+                      || U_p(frameP:=
+                                     {U_v(frameV:=
+                                                  value(footprintV))
+                                      || heap:={U_v(frameV:=
+                                                            value(footprintV))}
+                                                 heap}
+                                       value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameR),
+   normal_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:={heap:={U_p(frameP:=
+                                          value(footprintP))
+                              || U_v(frameV:=
+                                             value(footprintV))}
+                               heap
+                       || U_p(frameP:=
+                                      {U_v(frameV:=
+                                                   value(footprintV))
+                                       || heap:={U_v(frameV:=
+                                                             value(footprintV))}
+                                                  heap}
+                                        value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_p(frameP:=
+                               {U_v(frameV:=
+                                            value(footprintV))
+                                || heap:={U_v(frameV:=
+                                                      value(footprintV))}
+                                           heap}
+                                 value(footprintP))}
+                 heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{heap:={U_p(frameP:=
+                                           value(footprintP))
+                               || U_v(frameV:=
+                                              value(footprintV))}
+                                heap
+                        || U_p(frameP:=
+                                       {U_v(frameV:=
+                                                    value(footprintV))
+                                        || heap:={U_v(frameV:=
+                                                              value(footprintV))}
+                                                   heap}
+                                         value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={heap:={U_p(frameP:=
+                                         value(footprintP))
+                             || U_v(frameV:=
+                                            value(footprintV))}
+                              heap
+                      || U_p(frameP:=
+                                     {U_v(frameV:=
+                                                  value(footprintV))
+                                      || heap:={U_v(frameV:=
+                                                            value(footprintV))}
+                                                 heap}
+                                       value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_p(frameP:=
+                              {U_v(frameV:=
+                                           value(footprintV))
+                               || heap:={U_v(frameV:=
+                                                     value(footprintV))}
+                                          heap}
+                                value(footprintP))}
+                heap
+      | (o, f) \in frameV),
+ \forall Field f;
+   (    null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_p(frameP:=
+                               {U_v(frameV:=
+                                            value(footprintV))
+                                || heap:={U_v(frameV:=
+                                                      value(footprintV))}
+                                           heap}
+                                 value(footprintP))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_p(frameP:=
+                              {U_v(frameV:=
+                                           value(footprintV))
+                               || heap:={U_v(frameV:=
+                                                     value(footprintV))}
+                                          heap}
+                                value(footprintP))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameP),
+   normal_p({U_v(frameV:=value(footprintV))
+             || heap:={U_v(frameV:=value(footprintV))}
+                        heap}
+              value(footprintP))
+ = TRUE,
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=FALSE
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(FALSE))),
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))}heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))}heap
+      | (o, f) \in frameV),
+ normal_v(value(footprintV)) = TRUE,
+ (boolean)(resultObject_p(value(footprintP))) = TRUE,
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))}heap
+      = null.f
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_p(frameP:=value(footprintP))}heap = o.f
+      | (o, f) \in frameP),
+ normal_p(value(footprintP)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintP \cap frameP = {},
+ footprintV \cap frameV = {},
+ footprintV \cap frameP = {},
+ frameP \cap relevant = {},
+ frameV \cap relevant = {},
+ footprintR \cap frameP = {},
+ footprintR \cap frameV = {}
+==>
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={heap:={U_p(frameP:=
+                                                                                 value(footprintP))
+                                                                     || U_v(frameV:=
+                                                                                    value(footprintV))}
+                                                                      heap
+                                                              || U_p(frameP:=
+                                                                             {U_v(frameV:=
+                                                                                          value(footprintV))
+                                                                              || heap:={U_v(frameV:=
+                                                                                                    value(footprintV))}
+                                                                                         heap}
+                                                                               value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ throwsExcR({r:=_r || heap:=heap}value(footprintR)),
+   throwsExc_REST({r:=_r || heap:=heap}
+                    value(footprintR))
+ = TRUE,
+ returnsR({r:=_r || heap:=heap}value(footprintR)),
+   returns_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+   (boolean)(resultObject_p({U_v(frameV:=
+                                         value(footprintV))
+                             || heap:={U_v(frameV:=
+                                                   value(footprintV))}
+                                        heap}
+                              value(footprintP)))
+ = TRUE,
+ throwsExcP({U_v(frameV:=value(footprintV))
+             || heap:={U_v(frameV:=value(footprintV))}
+                        heap}
+              value(footprintP)),
+   throwsExc_p({U_v(frameV:=value(footprintV))
+                || heap:={U_v(frameV:=
+                                      value(footprintV))}
+                           heap}
+                 value(footprintP))
+ = TRUE,
+ (boolean)(resultObject_v(value(footprintV))) = TRUE,
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=FALSE
+                                      || heap:=heap}
+                                       value(relevant))),
+              seqSingleton(FALSE))),
+ throwsExcV(value(footprintV)),
+ throwsExc_v(value(footprintV)) = TRUE,
+ throwsExcP(value(footprintP)),
+ throwsExc_p(value(footprintP)) = TRUE,
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameP),
+ pvElementOf(PV(exc), frameP),
+ pvElementOf(PV(result), footprintP),
+ pvElementOf(PV(exc), footprintP),
+ pvElementOf(PV(result), frameV),
+ pvElementOf(PV(exc), frameV),
+ pvElementOf(PV(result), footprintV),
+ pvElementOf(PV(exc), footprintV),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ _objUnderTest = null
+ 
+
+---- open goal 5 ----
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(resultObject_REST({r:=_r
+                                                                  || U_REST(frameR:=
+                                                                                    {r:=_r
+                                                                                     || heap:=heap}
+                                                                                      value(footprintR))
+                                                                  || heap:={heap:={heap:={U_p(frameP:=
+                                                                                                      value(footprintP))
+                                                                                          || U_p(frameP:=
+                                                                                                         value(footprintP))}
+                                                                                           heap
+                                                                                   || U_v(frameV:=
+                                                                                                  value(footprintV))}
+                                                                                    heap
+                                                                            || U_REST(frameR:=
+                                                                                              {r:=_r
+                                                                                               || heap:=heap}
+                                                                                                value(footprintR))}
+                                                                             heap}
+                                                                   value(footprintR))),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={U_p(frameP:=
+                                                                          value(footprintP))
+                                                              || U_p(frameP:=
+                                                                             value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+   exceptionObject_REST({r:=_r
+                         || U_REST(frameR:=
+                                           {r:=_r
+                                            || heap:=heap}
+                                             value(footprintR))
+                         || heap:={heap:={heap:={U_p(frameP:=
+                                                             value(footprintP))
+                                                 || U_p(frameP:=
+                                                                value(footprintP))}
+                                                  heap
+                                          || U_v(frameV:=
+                                                         value(footprintV))}
+                                           heap
+                                   || U_REST(frameR:=
+                                                     {r:=_r
+                                                      || heap:=heap}
+                                                       value(footprintR))}
+                                    heap}
+                          value(footprintR))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:={heap:={U_p(frameP:=
+                                          value(footprintP))
+                              || U_p(frameP:=
+                                             value(footprintP))}
+                               heap
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_REST(frameR:=
+                                  {r:=_r || heap:=heap}
+                                    value(footprintR))}
+                 heap
+      = null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_p(frameP:=
+                                      value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{heap:={U_p(frameP:=
+                                           value(footprintP))
+                               || U_p(frameP:=
+                                              value(footprintP))}
+                                heap
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={heap:={U_p(frameP:=
+                                         value(footprintP))
+                             || U_p(frameP:=
+                                            value(footprintP))}
+                              heap
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_REST(frameR:=
+                                 {r:=_r || heap:=heap}
+                                   value(footprintR))}
+                heap
+        = o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_p(frameP:=value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameR),
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(resultObject_REST({r:=_r
+                                                                  || U_REST(frameR:=
+                                                                                    {r:=_r
+                                                                                     || heap:=heap}
+                                                                                      value(footprintR))
+                                                                  || heap:={heap:={U_p(frameP:=
+                                                                                               value(footprintP))
+                                                                                   || U_v(frameV:=
+                                                                                                  value(footprintV))}
+                                                                                    heap
+                                                                            || U_REST(frameR:=
+                                                                                              {r:=_r
+                                                                                               || heap:=heap}
+                                                                                                value(footprintR))}
+                                                                             heap}
+                                                                   value(footprintR))),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={U_p(frameP:=
+                                                                   value(footprintP))
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+   returns_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_p(frameP:=
+                                      value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))
+                || U_p(frameP:=value(footprintP))}
+                 heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))
+                        || U_p(frameP:=
+                                       value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_p(frameP:=value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))
+               || U_p(frameP:=value(footprintP))}
+                heap
+      | (o, f) \in frameV),
+   exceptionObject_REST({r:=_r
+                         || U_REST(frameR:=
+                                           {r:=_r
+                                            || heap:=heap}
+                                             value(footprintR))
+                         || heap:={heap:={U_p(frameP:=
+                                                      value(footprintP))
+                                          || U_v(frameV:=
+                                                         value(footprintV))}
+                                           heap
+                                   || U_REST(frameR:=
+                                                     {r:=_r
+                                                      || heap:=heap}
+                                                       value(footprintR))}
+                                    heap}
+                          value(footprintR))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_REST(frameR:=
+                                  {r:=_r || heap:=heap}
+                                    value(footprintR))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_REST(frameR:=
+                                 {r:=_r || heap:=heap}
+                                   value(footprintR))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameR),
+ returnsR({r:=_r || heap:=heap}value(footprintR)),
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))
+                || U_p(frameP:=value(footprintP))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))}heap
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{U_p(frameP:=value(footprintP))
+               || U_p(frameP:=value(footprintP))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))}heap
+      | (o, f) \in frameP),
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))}heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))}heap
+      | (o, f) \in frameV),
+ normal_v(value(footprintV)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))}heap
+      = null.f
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_p(frameP:=value(footprintP))}heap = o.f
+      | (o, f) \in frameP),
+ normal_p(value(footprintP)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintP \cap frameP = {},
+ footprintV \cap frameV = {},
+ footprintV \cap frameP = {},
+ frameP \cap relevant = {},
+ frameV \cap relevant = {},
+ footprintR \cap frameP = {},
+ footprintR \cap frameV = {}
+==>
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(resultObject_REST({r:=_r
+                                                                  || U_REST(frameR:=
+                                                                                    {r:=_r
+                                                                                     || heap:=heap}
+                                                                                      value(footprintR))
+                                                                  || heap:={heap:={heap:={U_p(frameP:=
+                                                                                                      value(footprintP))
+                                                                                          || U_p(frameP:=
+                                                                                                         value(footprintP))}
+                                                                                           heap
+                                                                                   || U_v(frameV:=
+                                                                                                  value(footprintV))}
+                                                                                    heap
+                                                                            || U_REST(frameR:=
+                                                                                              {r:=_r
+                                                                                               || heap:=heap}
+                                                                                                value(footprintR))}
+                                                                             heap}
+                                                                   value(footprintR))),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={U_p(frameP:=
+                                                                          value(footprintP))
+                                                              || U_p(frameP:=
+                                                                             value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ continued#63 = TRUE,
+ broke#62 = TRUE,
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(resultObject_REST({r:=_r
+                                                                  || U_REST(frameR:=
+                                                                                    {r:=_r
+                                                                                     || heap:=heap}
+                                                                                      value(footprintR))
+                                                                  || heap:={heap:={U_p(frameP:=
+                                                                                               value(footprintP))
+                                                                                   || U_v(frameV:=
+                                                                                                  value(footprintV))}
+                                                                                    heap
+                                                                            || U_REST(frameR:=
+                                                                                              {r:=_r
+                                                                                               || heap:=heap}
+                                                                                                value(footprintR))}
+                                                                             heap}
+                                                                   value(footprintR))),
+                                  seqSingleton(null)),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={U_p(frameP:=
+                                                                   value(footprintP))
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ throwsExcR({r:=_r || heap:=heap}value(footprintR)),
+   normal_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+ broke#3 = TRUE,
+ continued#4 = TRUE,
+   throwsExc_REST({r:=_r || heap:=heap}
+                    value(footprintR))
+ = TRUE,
+ (boolean)(resultObject_v(value(footprintV))) = TRUE,
+ throwsExcV(value(footprintV)),
+ throwsExc_v(value(footprintV)) = TRUE,
+ (boolean)(resultObject_p(value(footprintP))) = TRUE,
+ throwsExcP(value(footprintP)),
+ throwsExc_p(value(footprintP)) = TRUE,
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameP),
+ pvElementOf(PV(exc), frameP),
+ pvElementOf(PV(result), footprintP),
+ pvElementOf(PV(exc), footprintP),
+ pvElementOf(PV(result), frameV),
+ pvElementOf(PV(exc), frameV),
+ pvElementOf(PV(result), footprintV),
+ pvElementOf(PV(exc), footprintV),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ _objUnderTest = null
+ 
+
+---- open goal 6 ----
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(exceptionObject_REST({r:=_r
+                                                                     || U_REST(frameR:=
+                                                                                       {r:=_r
+                                                                                        || heap:=heap}
+                                                                                         value(footprintR))
+                                                                     || heap:={heap:={heap:={U_p(frameP:=
+                                                                                                         value(footprintP))
+                                                                                             || U_p(frameP:=
+                                                                                                            value(footprintP))}
+                                                                                              heap
+                                                                                      || U_v(frameV:=
+                                                                                                     value(footprintV))}
+                                                                                       heap
+                                                                               || U_REST(frameR:=
+                                                                                                 {r:=_r
+                                                                                                  || heap:=heap}
+                                                                                                   value(footprintR))}
+                                                                                heap}
+                                                                      value(footprintR)))),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={U_p(frameP:=
+                                                                          value(footprintP))
+                                                              || U_p(frameP:=
+                                                                             value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(exceptionObject_REST({r:=_r
+                                                                     || U_REST(frameR:=
+                                                                                       {r:=_r
+                                                                                        || heap:=heap}
+                                                                                         value(footprintR))
+                                                                     || heap:={heap:={U_p(frameP:=
+                                                                                                  value(footprintP))
+                                                                                      || U_v(frameV:=
+                                                                                                     value(footprintV))}
+                                                                                       heap
+                                                                               || U_REST(frameR:=
+                                                                                                 {r:=_r
+                                                                                                  || heap:=heap}
+                                                                                                   value(footprintR))}
+                                                                                heap}
+                                                                      value(footprintR)))),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={U_p(frameP:=
+                                                                   value(footprintP))
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ \forall Field f;
+   (    null.f@{heap:={heap:={U_p(frameP:=
+                                          value(footprintP))
+                              || U_p(frameP:=
+                                             value(footprintP))}
+                               heap
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_REST(frameR:=
+                                  {r:=_r || heap:=heap}
+                                    value(footprintR))}
+                 heap
+      = null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_p(frameP:=
+                                      value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{heap:={U_p(frameP:=
+                                           value(footprintP))
+                               || U_p(frameP:=
+                                              value(footprintP))}
+                                heap
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={heap:={U_p(frameP:=
+                                         value(footprintP))
+                             || U_p(frameP:=
+                                            value(footprintP))}
+                              heap
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_REST(frameR:=
+                                 {r:=_r || heap:=heap}
+                                   value(footprintR))}
+                heap
+        = o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_p(frameP:=value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameR),
+   throwsExc_REST({r:=_r || heap:=heap}
+                    value(footprintR))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_p(frameP:=
+                                      value(footprintP))}
+                        heap
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))
+                || U_p(frameP:=value(footprintP))}
+                 heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))
+                        || U_p(frameP:=
+                                       value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_p(frameP:=value(footprintP))}
+                       heap
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))
+               || U_p(frameP:=value(footprintP))}
+                heap
+      | (o, f) \in frameV),
+ \forall Field f;
+   (    null.f@{heap:={U_p(frameP:=value(footprintP))
+                       || U_v(frameV:=
+                                      value(footprintV))}
+                        heap
+                || U_REST(frameR:=
+                                  {r:=_r || heap:=heap}
+                                    value(footprintR))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))
+                        || U_v(frameV:=
+                                       value(footprintV))}
+                         heap
+         = TRUE
+      |   o.f@{heap:={U_p(frameP:=value(footprintP))
+                      || U_v(frameV:=value(footprintV))}
+                       heap
+               || U_REST(frameR:=
+                                 {r:=_r || heap:=heap}
+                                   value(footprintR))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+      | (o, f) \in frameR),
+ throwsExcR({r:=_r || heap:=heap}value(footprintR)),
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))
+                || U_p(frameP:=value(footprintP))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))}heap
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{U_p(frameP:=value(footprintP))
+               || U_p(frameP:=value(footprintP))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))}heap
+      | (o, f) \in frameP),
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))
+                || U_v(frameV:=value(footprintV))}
+                 heap
+      = null.f@{U_p(frameP:=value(footprintP))}heap
+    | (null, f) \in frameV),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_p(frameP:=value(footprintP))}
+                         heap
+         = TRUE
+      |   o.f@{U_p(frameP:=value(footprintP))
+               || U_v(frameV:=value(footprintV))}
+                heap
+        = o.f@{U_p(frameP:=value(footprintP))}heap
+      | (o, f) \in frameV),
+ normal_v(value(footprintV)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_p(frameP:=value(footprintP))}heap
+      = null.f
+    | (null, f) \in frameP),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_p(frameP:=value(footprintP))}heap = o.f
+      | (o, f) \in frameP),
+ normal_p(value(footprintP)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintP \cap frameP = {},
+ footprintV \cap frameV = {},
+ footprintV \cap frameP = {},
+ frameP \cap relevant = {},
+ frameV \cap relevant = {},
+ footprintR \cap frameP = {},
+ footprintR \cap frameV = {}
+==>
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(exceptionObject_REST({r:=_r
+                                                                     || U_REST(frameR:=
+                                                                                       {r:=_r
+                                                                                        || heap:=heap}
+                                                                                         value(footprintR))
+                                                                     || heap:={heap:={heap:={U_p(frameP:=
+                                                                                                         value(footprintP))
+                                                                                             || U_p(frameP:=
+                                                                                                            value(footprintP))}
+                                                                                              heap
+                                                                                      || U_v(frameV:=
+                                                                                                     value(footprintV))}
+                                                                                       heap
+                                                                               || U_REST(frameR:=
+                                                                                                 {r:=_r
+                                                                                                  || heap:=heap}
+                                                                                                   value(footprintR))}
+                                                                                heap}
+                                                                      value(footprintR)))),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={heap:={U_p(frameP:=
+                                                                          value(footprintP))
+                                                              || U_p(frameP:=
+                                                                             value(footprintP))}
+                                                               heap
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(exceptionObject_REST({r:=_r
+                                                                     || U_REST(frameR:=
+                                                                                       {r:=_r
+                                                                                        || heap:=heap}
+                                                                                         value(footprintR))
+                                                                     || heap:={heap:={U_p(frameP:=
+                                                                                                  value(footprintP))
+                                                                                      || U_v(frameV:=
+                                                                                                     value(footprintV))}
+                                                                                       heap
+                                                                               || U_REST(frameR:=
+                                                                                                 {r:=_r
+                                                                                                  || heap:=heap}
+                                                                                                   value(footprintR))}
+                                                                                heap}
+                                                                      value(footprintR)))),
+                        seqSingleton({r:=_r
+                                      || U_REST(frameR:=
+                                                        {r:=_r
+                                                         || heap:=heap}
+                                                          value(footprintR))
+                                      || heap:={heap:={U_p(frameP:=
+                                                                   value(footprintP))
+                                                       || U_v(frameV:=
+                                                                      value(footprintV))}
+                                                        heap
+                                                || U_REST(frameR:=
+                                                                  {r:=_r
+                                                                   || heap:=heap}
+                                                                    value(footprintR))}
+                                                 heap}
+                                       value(relevant))),
+              seqSingleton({r:=_r
+                            || U_REST(frameR:=
+                                              {r:=_r
+                                               || heap:=heap}
+                                                value(footprintR))}
+                             r))),
+ broke#67 = TRUE,
+ continued#68 = TRUE,
+   exceptionObject_REST({r:=_r
+                         || U_REST(frameR:=
+                                           {r:=_r
+                                            || heap:=heap}
+                                             value(footprintR))
+                         || heap:={heap:={heap:={U_p(frameP:=
+                                                             value(footprintP))
+                                                 || U_p(frameP:=
+                                                                value(footprintP))}
+                                                  heap
+                                          || U_v(frameV:=
+                                                         value(footprintV))}
+                                           heap
+                                   || U_REST(frameR:=
+                                                     {r:=_r
+                                                      || heap:=heap}
+                                                       value(footprintR))}
+                                    heap}
+                          value(footprintR))
+ = null,
+ broke#8 = TRUE,
+ continued#9 = TRUE,
+   exceptionObject_REST({r:=_r
+                         || U_REST(frameR:=
+                                           {r:=_r
+                                            || heap:=heap}
+                                             value(footprintR))
+                         || heap:={heap:={U_p(frameP:=
+                                                      value(footprintP))
+                                          || U_v(frameV:=
+                                                         value(footprintV))}
+                                           heap
+                                   || U_REST(frameR:=
+                                                     {r:=_r
+                                                      || heap:=heap}
+                                                       value(footprintR))}
+                                    heap}
+                          value(footprintR))
+ = null,
+   normal_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+ returnsR({r:=_r || heap:=heap}value(footprintR)),
+   returns_REST({r:=_r || heap:=heap}value(footprintR))
+ = TRUE,
+ (boolean)(resultObject_v(value(footprintV))) = TRUE,
+ throwsExcV(value(footprintV)),
+ throwsExc_v(value(footprintV)) = TRUE,
+ (boolean)(resultObject_p(value(footprintP))) = TRUE,
+ throwsExcP(value(footprintP)),
+ throwsExc_p(value(footprintP)) = TRUE,
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameP),
+ pvElementOf(PV(r), frameV),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintP),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(r), footprintV),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameP),
+ pvElementOf(PV(exc), frameP),
+ pvElementOf(PV(result), footprintP),
+ pvElementOf(PV(exc), footprintP),
+ pvElementOf(PV(result), frameV),
+ pvElementOf(PV(exc), frameV),
+ pvElementOf(PV(result), footprintV),
+ pvElementOf(PV(exc), footprintV),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ _objUnderTest = null
+ 
+

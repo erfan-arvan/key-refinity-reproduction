@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(rv, frameR) &amp;&amp;
+  @   \disjoint(rv, frameS) &amp;&amp;
+  @   \disjoint(rv, footprintS) &amp;&amp;
+  @   \disjoint(rv, frameTA) &amp;&amp;
+  @   \disjoint(rv, relevant) &amp;&amp;
+  @   \disjoint(n, frameR) &amp;&amp;
+  @   \disjoint(n, footprintR) &amp;&amp;
+  @   \disjoint(n, frameS) &amp;&amp;
+  @   \disjoint(n, frameTA) &amp;&amp;
+  @   \disjoint(a, frameR) &amp;&amp;
+  @   \disjoint(a, footprintR) &amp;&amp;
+  @   \disjoint(a, frameS) &amp;&amp;
+  @   \disjoint(a, frameTA) &amp;&amp;
+  @   \disjoint(r, frameR) &amp;&amp;
+  @   \disjoint(r, frameS) &amp;&amp;
+  @   \disjoint(r, frameTA) &amp;&amp;
+  @   \disjoint(frameR, footprintS) &amp;&amp;
+  @   \disjoint(frameS, footprintR) &amp;&amp;
+  @   \disjoint(frameR, frameS) &amp;&amp;
+  @   \mutex(throwsExcR(\value(footprintR)), throwsExcS(\value(footprintS)));
+  @*/
+
+rv = (/*@ assignable frameR;
+    @ accessible footprintR;
+    @ exceptional_behavior requires throwsExcR(\value(footprintR));
+    @*/
+   \abstract_expression java.lang.Object recv);
+n = (/*@ assignable frameS;
+    @ accessible footprintS;
+    @ normal_behavior ensures \result &gt;= 0;
+    @ exceptional_behavior requires throwsExcS(\value(footprintS));
+    @*/
+   \abstract_expression int size);
+a = new Object[n];
+r = (/*@ assignable frameTA, a[*];
+    @ accessible rv, a, footprintTA;
+    @ exceptional_behavior requires throwsExcTA(\value(footprintTA));
+    @*/
+   \abstract_expression java.lang.Object toArray);</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(rv, frameR) &amp;&amp;
+  @   \disjoint(rv, frameS) &amp;&amp;
+  @   \disjoint(rv, footprintS) &amp;&amp;
+  @   \disjoint(rv, frameTA) &amp;&amp;
+  @   \disjoint(rv, relevant) &amp;&amp;
+  @   \disjoint(n, frameR) &amp;&amp;
+  @   \disjoint(n, footprintR) &amp;&amp;
+  @   \disjoint(n, frameS) &amp;&amp;
+  @   \disjoint(n, frameTA) &amp;&amp;
+  @   \disjoint(a, frameR) &amp;&amp;
+  @   \disjoint(a, footprintR) &amp;&amp;
+  @   \disjoint(a, frameS) &amp;&amp;
+  @   \disjoint(a, frameTA) &amp;&amp;
+  @   \disjoint(r, frameR) &amp;&amp;
+  @   \disjoint(r, frameS) &amp;&amp;
+  @   \disjoint(r, frameTA) &amp;&amp;
+  @   \disjoint(frameR, footprintS) &amp;&amp;
+  @   \disjoint(frameS, footprintR) &amp;&amp;
+  @   \disjoint(frameR, frameS) &amp;&amp;
+  @   \mutex(throwsExcR(\value(footprintR)), throwsExcS(\value(footprintS)));
+  @*/
+
+n = (/*@ assignable frameS;
+    @ accessible footprintS;
+    @ normal_behavior ensures \result &gt;= 0;
+    @ exceptional_behavior requires throwsExcS(\value(footprintS));
+    @*/
+   \abstract_expression int size);
+a = new Object[n];
+rv = (/*@ assignable frameR;
+    @ accessible footprintR;
+    @ exceptional_behavior requires throwsExcR(\value(footprintR));
+    @*/
+   \abstract_expression java.lang.Object recv);
+r = (/*@ assignable frameTA, a[*];
+    @ accessible rv, a, footprintTA;
+    @ exceptional_behavior requires throwsExcTA(\value(footprintTA));
+    @*/
+   \abstract_expression java.lang.Object toArray);</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameR"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintR"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameS"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintS"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameTA"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintTA"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throwsExcR"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcS"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcTA"><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="java.lang.Object" varName="rv"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="n"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object[]" varName="a"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object" varName="r"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

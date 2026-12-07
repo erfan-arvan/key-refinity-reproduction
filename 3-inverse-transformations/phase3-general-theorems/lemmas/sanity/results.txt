@@ -1,0 +1,2 @@
+CONTRACT Sanity[Sanity::incPositive(int)].JML normal_behavior operation contract.0	INTRULES intRules:javaSemantics	RESULT OPEN	NODES 286	OPEN GOALS 1	TIME 1.618s
+CONTRACT Sanity[Sanity::ltAlways(int,int)].JML normal_behavior operation contract.0	INTRULES intRules:javaSemantics	RESULT OPEN	NODES 579	OPEN GOALS 2	TIME 1.712s

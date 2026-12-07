@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>s = 0; for (int i = 0; i &lt; a.length; i++) { s = s + a[i]; }</programOne>
+    <programTwo>s = 0; for (int v : a) { s = s + v; }</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int[]" varName="a"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="s"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

@@ -1,0 +1,50 @@
+A1-N1-e-writes-own-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8561   OPEN GOALS 12   TIME 457.073s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-N2-A-writes-e-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8118   OPEN GOALS 12   TIME 256.169s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-N3-e-effects-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7822   OPEN GOALS 9   TIME 152.643s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-N4-v-still-read-later	CRASH/TIMEOUT: Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.AbstractExpression@473c491 <de.uka.ilkd.key.java.recoderext.AbstractExpression> Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.Abstra	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   6431   OPEN GOALS 0   TIME 68.984s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-W-idempotent-effects	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7845   OPEN GOALS 9   TIME 156.667s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7424   OPEN GOALS 3   TIME 137.726s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-N1-e-writes-own-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8322   OPEN GOALS 12   TIME 441.524s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-N2-A-writes-e-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7830   OPEN GOALS 12   TIME 278.925s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-N3-guard-writes-e-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8324   OPEN GOALS 12   TIME 220.628s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-N4-e-effects-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7177   OPEN GOALS 9   TIME 136.258s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-N5-A-reassigns-v	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7701   OPEN GOALS 9   TIME 171.128s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   6192   OPEN GOALS 0   TIME 66.642s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-W-idempotent-effects	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7652   OPEN GOALS 9   TIME 151.657s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6555   OPEN GOALS 3   TIME 108.821s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-N1-Mid-reassigns-x	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5037   OPEN GOALS 9   TIME 72.25s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-N2-Mid-writes-e-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5765   OPEN GOALS 12   TIME 94.737s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-N3-e-writes-own-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5753   OPEN GOALS 12   TIME 144.131s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-N4-e-effects-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5814   OPEN GOALS 9   TIME 65.332s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4831   OPEN GOALS 0   TIME 32.116s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-W-idempotent-effects	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5874   OPEN GOALS 9   TIME 61.749s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-fresh-local-at-use	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   2257   OPEN GOALS 0   TIME 13.309s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   4568   OPEN GOALS 3   TIME 43.467s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B2-N1-helper-body-differs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   11718   OPEN GOALS 49   TIME 58.667s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B2-N2-helper-extra-side-effect	INTRULES intRules:javaSemantics RESULT  OPEN NODES   11315   OPEN GOALS 36   TIME 101.227s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B2-N3-helper-swallows-exception	INTRULES intRules:javaSemantics RESULT  OPEN NODES   4787   OPEN GOALS 3   TIME 21.72s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B2-case11-isNotEmpty-concrete	INTRULES intRules:javaSemantics RESULT  OPEN NODES   1902   OPEN GOALS 1   TIME 7.036s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B2-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4150   OPEN GOALS 0   TIME 19.896s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-N1-contract-broken	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8716   OPEN GOALS 21   TIME 30.686s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-N2-f-throws-on-else-path	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5336   OPEN GOALS 3   TIME 18.662s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-N3-f-effects-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5425   OPEN GOALS 9   TIME 20.308s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-N4-Q-effect-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6143   OPEN GOALS 7   TIME 26.447s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-N5-Q-changes-f-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   12071   OPEN GOALS 40   TIME 59.56s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-N6-i-used-on-else-path	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5705   OPEN GOALS 9   TIME 23.282s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-W-Q-effects-unobservable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5636   OPEN GOALS 3   TIME 24.866s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-case1-N1-p-effect-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6380   OPEN GOALS 6   TIME 28.592s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-case1-N2-v-changes-p-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7512   OPEN GOALS 7   TIME 32.313s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-case1-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4623   OPEN GOALS 0   TIME 16.768s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-case1-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6399   OPEN GOALS 3   TIME 29.491s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+B3-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4508   OPEN GOALS 0   TIME 16.963s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-case3-N1-no-toArray-contract	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5485   OPEN GOALS 1   TIME 109.921s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-case3-N2-collection-grows	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5696   OPEN GOALS 1   TIME 146.716s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-case3-N3-size-changes-collection	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5676   OPEN GOALS 1   TIME 156.245s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-case3-W-may-shrink	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5739   OPEN GOALS 0   TIME 129.587s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-case3-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5747   OPEN GOALS 0   TIME 125.512s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-order-N1-R-changes-size-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5149   OPEN GOALS 4   TIME 33.284s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-order-N2-both-may-throw	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6618   OPEN GOALS 2   TIME 39.817s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-order-N3-size-throws-after-R-effect	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6429   OPEN GOALS 1   TIME 42.927s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-order-N4-size-effect-R-throws	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6258   OPEN GOALS 1   TIME 43.803s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+D1-order-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5646   OPEN GOALS 0   TIME 36.599s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none

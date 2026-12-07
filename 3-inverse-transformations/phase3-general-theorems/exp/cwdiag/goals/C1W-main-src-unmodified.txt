@@ -1,0 +1,3190 @@
+---- open goal 1 ----
+   _a[5]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[5].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+     _a[6 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[6 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+ a.length >= 7 + i_1,
+ i_1 <= 2147483640,
+ a.length >= 7 + i_1,
+ a.length >= 7,
+ a.length >= 8 + i_0,
+ i_0 >= 7,
+ i_0 <= 2147483632,
+ i_1 >= 8 + i_0,
+ a.length >= 7,
+ i_1 >= 7,
+ a.length >= 8 + i_0,
+   _a[5]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[5].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[4]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+     _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[5 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[4]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+     _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[4 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[2].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[3 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[2].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[2 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ st(1 + i_0).length >= 0,
+    stepF(st(i_0),
+          i_0,
+          _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ >= 0,
+   _a[1].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ (2147483647 + i_0 * -1 + i_1) / 4294967296 = 0,
+ (-2147483647 + i_0) / 4294967296 = -1,
+ (2147483648 + i_0 * -1 + i_1) / 4294967296 = 0,
+ i_1 <= 2147483647 + i_0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      i_0,
+                      _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                      st(i_0),
+                      st(i_0),
+                      {a:=_a || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_0<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                i_0,
+                                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                st(i_0),
+                                st(i_0),
+                                {a:=_a || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   exceptionObject_Body(i_0,
+                        _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                        st(i_0),
+                        stepF(st(i_0),
+                              i_0,
+                              _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+                        {a:=_a || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  i_0,
+                                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                  st(i_0),
+                                  st(i_0),
+                                  {a:=_a || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !o_4.<created> = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !  o_4.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+   normal_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ exceptionObject_GhostSetter(st(i_0)) = null,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_0),
+ normal_GhostSetter(st(i_0)) = TRUE,
+ _a[i_0].<created> = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+ quotient_0 = 0,
+ quotient_2 = 0,
+ idx_0 = i_1,
+ _a.length = i_1,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_1),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_1<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_1 = -1,
+ f_U_GhostSetter_0(st(i_0)) = st(i_0),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_0<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintB \cap frameB = {},
+ _a.* \cap frameB = {},
+ stepF(st(i_0), i_0, _a[i_0]) = st(1 + i_0),
+ _a[0].<created> = TRUE,
+ stepF(st(0), 0, _a[0]) = st(1),
+ _a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, _a[1 + i_0]) = st(2 + i_0),
+ _a[1].<created> = TRUE,
+ stepF(st(1), 1, _a[1]) = st(2),
+ _a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, _a[2 + i_0]) = st(3 + i_0),
+ _a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, _a[3 + i_0]) = st(4 + i_0),
+ _a[2].<created> = TRUE,
+ stepF(st(2), 2, _a[2]) = st(3),
+ _a[3].<created> = TRUE,
+ stepF(st(3), 3, _a[3]) = st(4),
+ _a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, _a[4 + i_0]) = st(5 + i_0),
+ _a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, _a[5 + i_0]) = st(6 + i_0),
+ _a[4].<created> = TRUE,
+ stepF(st(4), 4, _a[4]) = st(5),
+ _a[5] = null | _a[5].<created> = TRUE,
+ stepF(st(5), 5, _a[5]) = st(6),
+ _a[6 + i_0] = null | _a[6 + i_0].<created> = TRUE,
+ stepF(st(6 + i_0), 6 + i_0, _a[6 + i_0]) = st(7 + i_0),
+ stepF(st(7 + i_0), 7 + i_0, _a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, _a[6]) = st(7),
+ \forall int q;
+   (  stepF(st(q), q, _a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ a.* \cap frameB = {},
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ a[6 + i_0] = null | a[6 + i_0].<created> = TRUE,
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ a[5] = null | a[5].<created> = TRUE,
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+ stepF(st(6 + i_1), 6 + i_1, a[6 + i_1]) = st(7 + i_1),
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length),
+ a.* \cap frameB = {},
+ value(frameB) = st(0),
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+ stepF(st(6 + i_1), 6 + i_1, a[6 + i_1]) = st(7 + i_1),
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length)
+==>
+ _a[3]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(7 + i_0),
+         7 + i_0,
+         _a[7 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[4 + i_1] = null,
+ a[4 + i_1] = null,
+ a[4] = null,
+ a[4] = null,
+ a[5 + i_0] = null,
+ a[5 + i_0] = null,
+ _a[5 + i_0] = null,
+ _a[4] = null,
+ _a[2]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(6 + i_0),
+         6 + i_0,
+         _a[6 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+   _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[2]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[3 + i_1] = null,
+ a[3 + i_1] = null,
+ a[3] = null,
+ a[3] = null,
+ a[4 + i_0] = null,
+ _a[4 + i_0] = null,
+ _a[3] = null,
+ a[4 + i_0] = null,
+   _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[1]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ _a[1]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5 + i_0),
+         5 + i_0,
+         _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[2 + i_1] = null,
+ a[2 + i_1] = null,
+ a[3 + i_0] = null,
+ a[3 + i_0] = null,
+ _a[2] = null,
+ a[2] = null,
+ _a[3 + i_0] = null,
+ a[2] = null,
+ _a[0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(4 + i_0),
+         4 + i_0,
+         _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+   _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ _a[2 + i_0] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ _a[1] = null,
+ a[1] = null,
+ a[1] = null,
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3 + i_0),
+         3 + i_0,
+         _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ a[1 + i_0] = null,
+ a[i_0] = null,
+ a[1 + i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ a[i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ _a[0] = null,
+ _a[1 + i_0] = null,
+ throwsB(st(2 + i_0),
+         2 + i_0,
+         _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1 + i_0),
+         1 + i_0,
+         _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ _a[i_0] = null,
+ _a.<created> = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   throwsExc_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(i_0,
+                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                st(i_0),
+                st(i_0),
+                {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   breaks_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   continues_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ returns_GhostSetter(st(i_0)) = TRUE,
+ throwsExc_GhostSetter(st(i_0)) = TRUE,
+ breaks_GhostSetter(st(i_0)) = TRUE,
+ continues_GhostSetter(st(i_0)) = TRUE,
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ = st(1 + i_0).length
+ 
+
+---- open goal 2 ----
+   _a[5]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[5].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+     _a[6 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[6 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+ a.length >= 7 + i_1,
+ i_1 <= 2147483640,
+ a.length >= 7 + i_1,
+ a.length >= 7,
+ a.length >= 8 + i_0,
+ i_0 >= 7,
+ i_0 <= 2147483632,
+ i_1 >= 8 + i_0,
+ a.length >= 7,
+ i_1 >= 7,
+ a.length >= 8 + i_0,
+   _a[5]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[5].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[4]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+     _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[5 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[4]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+     _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[4 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+ _a[3]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+   true
+ |   _a[3].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+   _a[2].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[3 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[2].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[2 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ st(1 + i_0).length >= 0,
+    stepF(st(i_0),
+          i_0,
+          _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ >= 0,
+   _a[1].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ (2147483647 + i_0 * -1 + i_1) / 4294967296 = 0,
+ (-2147483647 + i_0) / 4294967296 = -1,
+ (2147483648 + i_0 * -1 + i_1) / 4294967296 = 0,
+ i_1 <= 2147483647 + i_0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      i_0,
+                      _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                      st(i_0),
+                      st(i_0),
+                      {a:=_a || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_0<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                i_0,
+                                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                st(i_0),
+                                st(i_0),
+                                {a:=_a || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   exceptionObject_Body(i_0,
+                        _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                        st(i_0),
+                        stepF(st(i_0),
+                              i_0,
+                              _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+                        {a:=_a || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  i_0,
+                                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                  st(i_0),
+                                  st(i_0),
+                                  {a:=_a || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !o_4.<created> = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !  o_4.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+   normal_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ exceptionObject_GhostSetter(st(i_0)) = null,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_0),
+ normal_GhostSetter(st(i_0)) = TRUE,
+ _a[i_0].<created> = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+ quotient_0 = 0,
+ quotient_2 = 0,
+ idx_0 = i_1,
+ _a.length = i_1,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_1),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_1<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_1 = -1,
+ f_U_GhostSetter_0(st(i_0)) = st(i_0),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_0<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintB \cap frameB = {},
+ _a.* \cap frameB = {},
+ stepF(st(i_0), i_0, _a[i_0]) = st(1 + i_0),
+ _a[0].<created> = TRUE,
+ stepF(st(0), 0, _a[0]) = st(1),
+ _a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, _a[1 + i_0]) = st(2 + i_0),
+ _a[1].<created> = TRUE,
+ stepF(st(1), 1, _a[1]) = st(2),
+ _a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, _a[2 + i_0]) = st(3 + i_0),
+ _a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, _a[3 + i_0]) = st(4 + i_0),
+ _a[2].<created> = TRUE,
+ stepF(st(2), 2, _a[2]) = st(3),
+ _a[3].<created> = TRUE,
+ stepF(st(3), 3, _a[3]) = st(4),
+ _a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, _a[4 + i_0]) = st(5 + i_0),
+ _a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, _a[5 + i_0]) = st(6 + i_0),
+ _a[4].<created> = TRUE,
+ stepF(st(4), 4, _a[4]) = st(5),
+ _a[5] = null | _a[5].<created> = TRUE,
+ stepF(st(5), 5, _a[5]) = st(6),
+ _a[6 + i_0] = null | _a[6 + i_0].<created> = TRUE,
+ stepF(st(6 + i_0), 6 + i_0, _a[6 + i_0]) = st(7 + i_0),
+ stepF(st(7 + i_0), 7 + i_0, _a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, _a[6]) = st(7),
+ \forall int q;
+   (  stepF(st(q), q, _a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ a.* \cap frameB = {},
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ a[6 + i_0] = null | a[6 + i_0].<created> = TRUE,
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+ stepF(st(6 + i_1), 6 + i_1, a[6 + i_1]) = st(7 + i_1),
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length),
+ a.* \cap frameB = {},
+ value(frameB) = st(0),
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+ stepF(st(6 + i_1), 6 + i_1, a[6 + i_1]) = st(7 + i_1),
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length)
+==>
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(7 + i_0),
+         7 + i_0,
+         _a[7 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[4 + i_1] = null,
+ a[4 + i_1] = null,
+ a[4] = null,
+ a[4] = null,
+ a[5 + i_0] = null,
+ a[5 + i_0] = null,
+ _a[5 + i_0] = null,
+ _a[4] = null,
+ _a[2]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(6 + i_0),
+         6 + i_0,
+         _a[6 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+   _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[2]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[3 + i_1] = null,
+ a[3 + i_1] = null,
+ a[3] = null,
+ a[3] = null,
+ a[4 + i_0] = null,
+ _a[4 + i_0] = null,
+ _a[3] = null,
+ a[4 + i_0] = null,
+   _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[1]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ _a[1]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5 + i_0),
+         5 + i_0,
+         _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[2 + i_1] = null,
+ a[2 + i_1] = null,
+ a[3 + i_0] = null,
+ a[3 + i_0] = null,
+ _a[2] = null,
+ a[2] = null,
+ _a[3 + i_0] = null,
+ a[2] = null,
+ _a[0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(4 + i_0),
+         4 + i_0,
+         _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+   _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ _a[2 + i_0] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ _a[1] = null,
+ a[1] = null,
+ a[1] = null,
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3 + i_0),
+         3 + i_0,
+         _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ a[1 + i_0] = null,
+ a[i_0] = null,
+ a[1 + i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ a[i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ _a[0] = null,
+ _a[1 + i_0] = null,
+ throwsB(st(2 + i_0),
+         2 + i_0,
+         _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1 + i_0),
+         1 + i_0,
+         _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ _a[i_0] = null,
+ _a.<created> = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   throwsExc_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(i_0,
+                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                st(i_0),
+                st(i_0),
+                {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   breaks_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   continues_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ returns_GhostSetter(st(i_0)) = TRUE,
+ throwsExc_GhostSetter(st(i_0)) = TRUE,
+ breaks_GhostSetter(st(i_0)) = TRUE,
+ continues_GhostSetter(st(i_0)) = TRUE,
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ = st(1 + i_0).length
+ 
+
+---- open goal 3 ----
+ i_1 <= 2147483640,
+ a.length >= 7 + i_1,
+ a.length >= 7,
+ a.length >= 8 + i_0,
+ i_0 >= 7,
+ i_0 <= 2147483632,
+ i_1 >= 8 + i_0,
+ a.length >= 7,
+ i_1 >= 7,
+ a.length >= 8 + i_0,
+   _a[5]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[5].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[4]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+     _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[5 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+ a.length >= 6 + i_1,
+   _a[4]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+     _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[4 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+   _a[2].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[3 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[2].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[2 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ st(1 + i_0).length >= 0,
+    stepF(st(i_0),
+          i_0,
+          _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ >= 0,
+   _a[1].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ (2147483647 + i_0 * -1 + i_1) / 4294967296 = 0,
+ (-2147483647 + i_0) / 4294967296 = -1,
+ (2147483648 + i_0 * -1 + i_1) / 4294967296 = 0,
+ i_1 <= 2147483647 + i_0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      i_0,
+                      _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                      st(i_0),
+                      st(i_0),
+                      {a:=_a || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_0<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                i_0,
+                                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                st(i_0),
+                                st(i_0),
+                                {a:=_a || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   exceptionObject_Body(i_0,
+                        _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                        st(i_0),
+                        stepF(st(i_0),
+                              i_0,
+                              _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+                        {a:=_a || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  i_0,
+                                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                  st(i_0),
+                                  st(i_0),
+                                  {a:=_a || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !o_4.<created> = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !  o_4.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+   normal_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ exceptionObject_GhostSetter(st(i_0)) = null,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_0),
+ normal_GhostSetter(st(i_0)) = TRUE,
+ _a[i_0].<created> = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+ quotient_0 = 0,
+ quotient_2 = 0,
+ idx_0 = i_1,
+ _a.length = i_1,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_1),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_1<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_1 = -1,
+ f_U_GhostSetter_0(st(i_0)) = st(i_0),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_0<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintB \cap frameB = {},
+ _a.* \cap frameB = {},
+ stepF(st(i_0), i_0, _a[i_0]) = st(1 + i_0),
+ _a[0].<created> = TRUE,
+ stepF(st(0), 0, _a[0]) = st(1),
+ _a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, _a[1 + i_0]) = st(2 + i_0),
+ _a[1].<created> = TRUE,
+ stepF(st(1), 1, _a[1]) = st(2),
+ _a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, _a[2 + i_0]) = st(3 + i_0),
+ _a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, _a[3 + i_0]) = st(4 + i_0),
+ _a[2].<created> = TRUE,
+ stepF(st(2), 2, _a[2]) = st(3),
+ _a[3].<created> = TRUE,
+ stepF(st(3), 3, _a[3]) = st(4),
+ _a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, _a[4 + i_0]) = st(5 + i_0),
+ _a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, _a[5 + i_0]) = st(6 + i_0),
+ _a[4].<created> = TRUE,
+ stepF(st(4), 4, _a[4]) = st(5),
+ _a[5] = null | _a[5].<created> = TRUE,
+ stepF(st(5), 5, _a[5]) = st(6),
+ stepF(st(6 + i_0), 6 + i_0, _a[6 + i_0]) = st(7 + i_0),
+ stepF(st(7 + i_0), 7 + i_0, _a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, _a[6]) = st(7),
+ \forall int q;
+   (  stepF(st(q), q, _a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ a.* \cap frameB = {},
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+ stepF(st(6 + i_1), 6 + i_1, a[6 + i_1]) = st(7 + i_1),
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length),
+ a.* \cap frameB = {},
+ value(frameB) = st(0),
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+ a.length <= 6 + i_1,
+     stepF(st(6 + i_1), 6 + i_1, a[6 + i_1])
+   = st(7 + i_1)
+ | true,
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length)
+==>
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(7 + i_0),
+         7 + i_0,
+         _a[7 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[4 + i_1] = null,
+ a[4 + i_1] = null,
+ a[4] = null,
+ a[4] = null,
+ a[5 + i_0] = null,
+ a[5 + i_0] = null,
+ _a[5 + i_0] = null,
+ _a[4] = null,
+ _a[2]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(6 + i_0),
+         6 + i_0,
+         _a[6 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+   _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[2]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[3 + i_1] = null,
+ a[3 + i_1] = null,
+ a[3] = null,
+ a[3] = null,
+ a[4 + i_0] = null,
+ _a[4 + i_0] = null,
+ _a[3] = null,
+ a[4 + i_0] = null,
+   _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[1]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ _a[1]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5 + i_0),
+         5 + i_0,
+         _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[2 + i_1] = null,
+ a[2 + i_1] = null,
+ a[3 + i_0] = null,
+ a[3 + i_0] = null,
+ _a[2] = null,
+ a[2] = null,
+ _a[3 + i_0] = null,
+ a[2] = null,
+ _a[0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(4 + i_0),
+         4 + i_0,
+         _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+   _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ _a[2 + i_0] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ _a[1] = null,
+ a[1] = null,
+ a[1] = null,
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3 + i_0),
+         3 + i_0,
+         _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ a[1 + i_0] = null,
+ a[i_0] = null,
+ a[1 + i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ a[i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ _a[0] = null,
+ _a[1 + i_0] = null,
+ throwsB(st(2 + i_0),
+         2 + i_0,
+         _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1 + i_0),
+         1 + i_0,
+         _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ _a[i_0] = null,
+ _a.<created> = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   throwsExc_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(i_0,
+                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                st(i_0),
+                st(i_0),
+                {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   breaks_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   continues_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ returns_GhostSetter(st(i_0)) = TRUE,
+ throwsExc_GhostSetter(st(i_0)) = TRUE,
+ breaks_GhostSetter(st(i_0)) = TRUE,
+ continues_GhostSetter(st(i_0)) = TRUE,
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ = st(1 + i_0).length
+ 
+
+---- open goal 4 ----
+ a.length >= 7,
+ a.length >= 8 + i_0,
+ i_0 >= 7,
+ i_0 <= 2147483633,
+ i_1 >= 8 + i_0,
+ a.length >= 7,
+ i_1 >= 7,
+ a.length >= 8 + i_0,
+   _a[5]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[5].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[4]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+     _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[5 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+ a.length >= 6 + i_1,
+ i_1 <= 2147483641,
+ a.length >= 6 + i_1,
+   _a[4]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+     _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[4 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+   _a[2].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[3 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[2].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[2 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ st(1 + i_0).length >= 0,
+    stepF(st(i_0),
+          i_0,
+          _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ >= 0,
+   _a[1].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ (2147483647 + i_0 * -1 + i_1) / 4294967296 = 0,
+ (-2147483647 + i_0) / 4294967296 = -1,
+ (2147483648 + i_0 * -1 + i_1) / 4294967296 = 0,
+ i_1 <= 2147483647 + i_0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      i_0,
+                      _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                      st(i_0),
+                      st(i_0),
+                      {a:=_a || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_0<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                i_0,
+                                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                st(i_0),
+                                st(i_0),
+                                {a:=_a || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   exceptionObject_Body(i_0,
+                        _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                        st(i_0),
+                        stepF(st(i_0),
+                              i_0,
+                              _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+                        {a:=_a || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  i_0,
+                                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                  st(i_0),
+                                  st(i_0),
+                                  {a:=_a || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !o_4.<created> = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !  o_4.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+   normal_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ exceptionObject_GhostSetter(st(i_0)) = null,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_0),
+ normal_GhostSetter(st(i_0)) = TRUE,
+ _a[i_0].<created> = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+ quotient_0 = 0,
+ quotient_2 = 0,
+ idx_0 = i_1,
+ _a.length = i_1,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_1),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_1<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_1 = -1,
+ f_U_GhostSetter_0(st(i_0)) = st(i_0),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_0<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintB \cap frameB = {},
+ _a.* \cap frameB = {},
+ stepF(st(i_0), i_0, _a[i_0]) = st(1 + i_0),
+ _a[0].<created> = TRUE,
+ stepF(st(0), 0, _a[0]) = st(1),
+ _a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, _a[1 + i_0]) = st(2 + i_0),
+ _a[1].<created> = TRUE,
+ stepF(st(1), 1, _a[1]) = st(2),
+ _a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, _a[2 + i_0]) = st(3 + i_0),
+ _a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, _a[3 + i_0]) = st(4 + i_0),
+ _a[2].<created> = TRUE,
+ stepF(st(2), 2, _a[2]) = st(3),
+ _a[3].<created> = TRUE,
+ stepF(st(3), 3, _a[3]) = st(4),
+ _a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, _a[4 + i_0]) = st(5 + i_0),
+ _a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, _a[5 + i_0]) = st(6 + i_0),
+ _a[4].<created> = TRUE,
+ stepF(st(4), 4, _a[4]) = st(5),
+ _a[5] = null | _a[5].<created> = TRUE,
+ stepF(st(5), 5, _a[5]) = st(6),
+ stepF(st(6 + i_0), 6 + i_0, _a[6 + i_0]) = st(7 + i_0),
+ stepF(st(7 + i_0), 7 + i_0, _a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, _a[6]) = st(7),
+ \forall int q;
+   (  stepF(st(q), q, _a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ a.* \cap frameB = {},
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+ a.length <= 6 + i_1,
+     stepF(st(6 + i_1), 6 + i_1, a[6 + i_1])
+   = st(7 + i_1)
+ | true,
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length),
+ a.* \cap frameB = {},
+ value(frameB) = st(0),
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+     stepF(st(6 + i_1), 6 + i_1, a[6 + i_1])
+   = st(7 + i_1)
+ | a.length <= 6 + i_1,
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length)
+==>
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(7 + i_0),
+         7 + i_0,
+         _a[7 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[4 + i_1] = null,
+ a[4 + i_1] = null,
+ a[4] = null,
+ a[4] = null,
+ a[5 + i_0] = null,
+ a[5 + i_0] = null,
+ _a[5 + i_0] = null,
+ _a[4] = null,
+ _a[2]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(6 + i_0),
+         6 + i_0,
+         _a[6 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+   _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[2]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[3 + i_1] = null,
+ a[3 + i_1] = null,
+ a[3] = null,
+ a[3] = null,
+ a[4 + i_0] = null,
+ _a[4 + i_0] = null,
+ _a[3] = null,
+ a[4 + i_0] = null,
+   _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[1]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ _a[1]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5 + i_0),
+         5 + i_0,
+         _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[2 + i_1] = null,
+ a[2 + i_1] = null,
+ a[3 + i_0] = null,
+ a[3 + i_0] = null,
+ _a[2] = null,
+ a[2] = null,
+ _a[3 + i_0] = null,
+ a[2] = null,
+ _a[0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(4 + i_0),
+         4 + i_0,
+         _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+   _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ _a[2 + i_0] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ _a[1] = null,
+ a[1] = null,
+ a[1] = null,
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3 + i_0),
+         3 + i_0,
+         _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ a[1 + i_0] = null,
+ a[i_0] = null,
+ a[1 + i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ a[i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ _a[0] = null,
+ _a[1 + i_0] = null,
+ throwsB(st(2 + i_0),
+         2 + i_0,
+         _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1 + i_0),
+         1 + i_0,
+         _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ _a[i_0] = null,
+ _a.<created> = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   throwsExc_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(i_0,
+                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                st(i_0),
+                st(i_0),
+                {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   breaks_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   continues_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ returns_GhostSetter(st(i_0)) = TRUE,
+ throwsExc_GhostSetter(st(i_0)) = TRUE,
+ breaks_GhostSetter(st(i_0)) = TRUE,
+ continues_GhostSetter(st(i_0)) = TRUE,
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ = st(1 + i_0).length
+ 
+
+---- open goal 5 ----
+ a.length >= 8 + i_0,
+ i_0 >= 7,
+ i_0 <= 2147483633,
+ i_1 >= 8 + i_0,
+ a.length >= 7,
+ i_1 >= 7,
+ a.length >= 8 + i_0,
+   _a[5]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[5].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[4]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+     _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[5 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+ a.length >= 6 + i_1,
+ i_1 <= 2147483641,
+ a.length >= 6 + i_1,
+ a.length >= 6,
+   _a[4]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+     _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[4 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+   _a[2].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[3 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[2].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[2 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ st(1 + i_0).length >= 0,
+    stepF(st(i_0),
+          i_0,
+          _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ >= 0,
+   _a[1].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ (2147483647 + i_0 * -1 + i_1) / 4294967296 = 0,
+ (-2147483647 + i_0) / 4294967296 = -1,
+ (2147483648 + i_0 * -1 + i_1) / 4294967296 = 0,
+ i_1 <= 2147483647 + i_0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      i_0,
+                      _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                      st(i_0),
+                      st(i_0),
+                      {a:=_a || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_0<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                i_0,
+                                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                st(i_0),
+                                st(i_0),
+                                {a:=_a || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   exceptionObject_Body(i_0,
+                        _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                        st(i_0),
+                        stepF(st(i_0),
+                              i_0,
+                              _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+                        {a:=_a || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  i_0,
+                                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                  st(i_0),
+                                  st(i_0),
+                                  {a:=_a || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !o_4.<created> = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !  o_4.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+   normal_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ exceptionObject_GhostSetter(st(i_0)) = null,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_0),
+ normal_GhostSetter(st(i_0)) = TRUE,
+ _a[i_0].<created> = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+ quotient_0 = 0,
+ quotient_2 = 0,
+ idx_0 = i_1,
+ _a.length = i_1,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_1),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_1<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_1 = -1,
+ f_U_GhostSetter_0(st(i_0)) = st(i_0),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_0<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintB \cap frameB = {},
+ _a.* \cap frameB = {},
+ stepF(st(i_0), i_0, _a[i_0]) = st(1 + i_0),
+ _a[0].<created> = TRUE,
+ stepF(st(0), 0, _a[0]) = st(1),
+ _a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, _a[1 + i_0]) = st(2 + i_0),
+ _a[1].<created> = TRUE,
+ stepF(st(1), 1, _a[1]) = st(2),
+ _a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, _a[2 + i_0]) = st(3 + i_0),
+ _a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, _a[3 + i_0]) = st(4 + i_0),
+ _a[2].<created> = TRUE,
+ stepF(st(2), 2, _a[2]) = st(3),
+ _a[3].<created> = TRUE,
+ stepF(st(3), 3, _a[3]) = st(4),
+ _a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, _a[4 + i_0]) = st(5 + i_0),
+ _a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, _a[5 + i_0]) = st(6 + i_0),
+ _a[4].<created> = TRUE,
+ stepF(st(4), 4, _a[4]) = st(5),
+ _a[5] = null | _a[5].<created> = TRUE,
+ stepF(st(5), 5, _a[5]) = st(6),
+ stepF(st(6 + i_0), 6 + i_0, _a[6 + i_0]) = st(7 + i_0),
+ stepF(st(7 + i_0), 7 + i_0, _a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, _a[6]) = st(7),
+ \forall int q;
+   (  stepF(st(q), q, _a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ a.* \cap frameB = {},
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+     stepF(st(6 + i_1), 6 + i_1, a[6 + i_1])
+   = st(7 + i_1)
+ | a.length <= 6 + i_1,
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length),
+ a.* \cap frameB = {},
+ value(frameB) = st(0),
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ a.length <= 6,
+ stepF(st(6), 6, a[6]) = st(7) | true,
+     stepF(st(6 + i_1), 6 + i_1, a[6 + i_1])
+   = st(7 + i_1)
+ | a.length <= 6 + i_1,
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length)
+==>
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(7 + i_0),
+         7 + i_0,
+         _a[7 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[4 + i_1] = null,
+ a[4 + i_1] = null,
+ a[4] = null,
+ a[4] = null,
+ a[5 + i_0] = null,
+ a[5 + i_0] = null,
+ _a[5 + i_0] = null,
+ _a[4] = null,
+ _a[2]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(6 + i_0),
+         6 + i_0,
+         _a[6 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+   _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[2]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[3 + i_1] = null,
+ a[3 + i_1] = null,
+ a[3] = null,
+ a[3] = null,
+ a[4 + i_0] = null,
+ _a[4 + i_0] = null,
+ _a[3] = null,
+ a[4 + i_0] = null,
+   _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[1]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ _a[1]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5 + i_0),
+         5 + i_0,
+         _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[2 + i_1] = null,
+ a[2 + i_1] = null,
+ a[3 + i_0] = null,
+ a[3 + i_0] = null,
+ _a[2] = null,
+ a[2] = null,
+ _a[3 + i_0] = null,
+ a[2] = null,
+ _a[0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(4 + i_0),
+         4 + i_0,
+         _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+   _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ _a[2 + i_0] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ _a[1] = null,
+ a[1] = null,
+ a[1] = null,
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3 + i_0),
+         3 + i_0,
+         _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ a[1 + i_0] = null,
+ a[i_0] = null,
+ a[1 + i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ a[i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ _a[0] = null,
+ _a[1 + i_0] = null,
+ throwsB(st(2 + i_0),
+         2 + i_0,
+         _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1 + i_0),
+         1 + i_0,
+         _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ _a[i_0] = null,
+ _a.<created> = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   throwsExc_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(i_0,
+                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                st(i_0),
+                st(i_0),
+                {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   breaks_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   continues_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ returns_GhostSetter(st(i_0)) = TRUE,
+ throwsExc_GhostSetter(st(i_0)) = TRUE,
+ breaks_GhostSetter(st(i_0)) = TRUE,
+ continues_GhostSetter(st(i_0)) = TRUE,
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ = st(1 + i_0).length
+ 
+
+---- open goal 6 ----
+ i_0 >= 7,
+ i_0 <= 2147483633,
+ i_1 >= 8 + i_0,
+ a.length >= 7,
+ i_1 >= 7,
+ a.length >= 8 + i_0,
+   _a[5]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[5].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[4]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+     _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[5 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+ a.length >= 6 + i_1,
+ i_1 <= 2147483641,
+ a.length >= 6 + i_1,
+ a.length >= 6,
+ a.length >= 7 + i_0,
+   _a[4]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[4].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+     _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+   = null
+ |   _a[4 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_1<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+   = TRUE,
+   _a[3]@anon_heap_LOOP_0<<anonHeapFunction>> = null
+ |   _a[3].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+   = TRUE,
+   _a[2].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[3 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[2].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[2 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ st(1 + i_0).length >= 0,
+    stepF(st(i_0),
+          i_0,
+          _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ >= 0,
+   _a[1].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+   _a[0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+   _a[1 + i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ (2147483647 + i_0 * -1 + i_1) / 4294967296 = 0,
+ (-2147483647 + i_0) / 4294967296 = -1,
+ (2147483648 + i_0 * -1 + i_1) / 4294967296 = 0,
+ i_1 <= 2147483647 + i_0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      i_0,
+                      _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                      st(i_0),
+                      st(i_0),
+                      {a:=_a || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_0<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                i_0,
+                                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                st(i_0),
+                                st(i_0),
+                                {a:=_a || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   exceptionObject_Body(i_0,
+                        _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                        st(i_0),
+                        stepF(st(i_0),
+                              i_0,
+                              _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+                        {a:=_a || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  i_0,
+                                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                  st(i_0),
+                                  st(i_0),
+                                  {a:=_a || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !o_4.<created> = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_4;
+     (  !  o_4.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_4.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   i_0,
+                                   _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                                   st(i_0),
+                                   st(i_0),
+                                   {a:=_a || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_4.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_4, f) \in frameB),
+   normal_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ exceptionObject_GhostSetter(st(i_0)) = null,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_0),
+ normal_GhostSetter(st(i_0)) = TRUE,
+ _a[i_0].<created> = TRUE,
+   _a[i_0].<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+ = TRUE,
+ quotient_0 = 0,
+ quotient_2 = 0,
+ idx_0 = i_1,
+ _a.length = i_1,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(i_1),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_1<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_1 = -1,
+ f_U_GhostSetter_0(st(i_0)) = st(i_0),
+ \forall int q;
+   (  !throwsB(st(q),
+               q,
+               _a[q]@heap[anon(frameB,
+                               anon_heap_LOOP_0<<anonHeapFunction>>)])
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ footprintB \cap frameB = {},
+ _a.* \cap frameB = {},
+ stepF(st(i_0), i_0, _a[i_0]) = st(1 + i_0),
+ _a[0].<created> = TRUE,
+ stepF(st(0), 0, _a[0]) = st(1),
+ _a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, _a[1 + i_0]) = st(2 + i_0),
+ _a[1].<created> = TRUE,
+ stepF(st(1), 1, _a[1]) = st(2),
+ _a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, _a[2 + i_0]) = st(3 + i_0),
+ _a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, _a[3 + i_0]) = st(4 + i_0),
+ _a[2].<created> = TRUE,
+ stepF(st(2), 2, _a[2]) = st(3),
+ _a[3].<created> = TRUE,
+ stepF(st(3), 3, _a[3]) = st(4),
+ _a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, _a[4 + i_0]) = st(5 + i_0),
+ _a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, _a[5 + i_0]) = st(6 + i_0),
+ _a[4].<created> = TRUE,
+ stepF(st(4), 4, _a[4]) = st(5),
+ _a[5] = null | _a[5].<created> = TRUE,
+ stepF(st(5), 5, _a[5]) = st(6),
+ stepF(st(6 + i_0), 6 + i_0, _a[6 + i_0]) = st(7 + i_0),
+ stepF(st(7 + i_0), 7 + i_0, _a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, _a[6]) = st(7),
+ \forall int q;
+   (  stepF(st(q), q, _a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= i_1),
+ a.* \cap frameB = {},
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ stepF(st(7 + i_0), 7 + i_0, a[7 + i_0]) = st(8 + i_0),
+ stepF(st(6), 6, a[6]) = st(7),
+     stepF(st(6 + i_1), 6 + i_1, a[6 + i_1])
+   = st(7 + i_1)
+ | a.length <= 6 + i_1,
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length),
+ a.* \cap frameB = {},
+ value(frameB) = st(0),
+ a.length <= 2147483647,
+ a[i_1].<created> = TRUE,
+ stepF(st(i_1), i_1, a[i_1]) = st(1 + i_1),
+ a[0].<created> = TRUE,
+ stepF(st(0), 0, a[0]) = st(1),
+ a[1 + i_0].<created> = TRUE,
+ stepF(st(1 + i_0), 1 + i_0, a[1 + i_0]) = st(2 + i_0),
+ a[i_0].<created> = TRUE,
+ stepF(st(i_0), i_0, a[i_0]) = st(1 + i_0),
+ a[1].<created> = TRUE,
+ stepF(st(1), 1, a[1]) = st(2),
+ a[1 + i_1].<created> = TRUE,
+ stepF(st(1 + i_1), 1 + i_1, a[1 + i_1]) = st(2 + i_1),
+ a[2 + i_0].<created> = TRUE,
+ stepF(st(2 + i_0), 2 + i_0, a[2 + i_0]) = st(3 + i_0),
+ a[2].<created> = TRUE,
+ stepF(st(2), 2, a[2]) = st(3),
+ a[3 + i_0].<created> = TRUE,
+ stepF(st(3 + i_0), 3 + i_0, a[3 + i_0]) = st(4 + i_0),
+ a[2 + i_1].<created> = TRUE,
+ stepF(st(2 + i_1), 2 + i_1, a[2 + i_1]) = st(3 + i_1),
+ a[4 + i_0].<created> = TRUE,
+ stepF(st(4 + i_0), 4 + i_0, a[4 + i_0]) = st(5 + i_0),
+ a[3].<created> = TRUE,
+ stepF(st(3), 3, a[3]) = st(4),
+ a[3 + i_1].<created> = TRUE,
+ stepF(st(3 + i_1), 3 + i_1, a[3 + i_1]) = st(4 + i_1),
+ a[5 + i_0].<created> = TRUE,
+ stepF(st(5 + i_0), 5 + i_0, a[5 + i_0]) = st(6 + i_0),
+ a[4].<created> = TRUE,
+ stepF(st(4), 4, a[4]) = st(5),
+ a[4 + i_1].<created> = TRUE,
+ stepF(st(4 + i_1), 4 + i_1, a[4 + i_1]) = st(5 + i_1),
+ stepF(st(6 + i_0), 6 + i_0, a[6 + i_0]) = st(7 + i_0),
+ stepF(st(5), 5, a[5]) = st(6),
+ stepF(st(5 + i_1), 5 + i_1, a[5 + i_1]) = st(6 + i_1),
+ a.length <= 7 + i_0,
+     stepF(st(7 + i_0), 7 + i_0, a[7 + i_0])
+   = st(8 + i_0)
+ | true,
+ stepF(st(6), 6, a[6]) = st(7) | a.length <= 6,
+     stepF(st(6 + i_1), 6 + i_1, a[6 + i_1])
+   = st(7 + i_1)
+ | a.length <= 6 + i_1,
+ \forall int q;
+   (  stepF(st(q), q, a[q]) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= a.length)
+==>
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(7 + i_0),
+         7 + i_0,
+         _a[7 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(6),
+         6,
+         _a[6]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[4 + i_1] = null,
+ a[4 + i_1] = null,
+ a[4] = null,
+ a[4] = null,
+ a[5 + i_0] = null,
+ a[5 + i_0] = null,
+ _a[5 + i_0] = null,
+ _a[4] = null,
+ _a[2]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(6 + i_0),
+         6 + i_0,
+         _a[6 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+   _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[2]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5),
+         5,
+         _a[5]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[3 + i_1] = null,
+ a[3 + i_1] = null,
+ a[3] = null,
+ a[3] = null,
+ a[4 + i_0] = null,
+ _a[4 + i_0] = null,
+ _a[3] = null,
+ a[4 + i_0] = null,
+   _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[1]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ _a[1]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(5 + i_0),
+         5 + i_0,
+         _a[5 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(4),
+         4,
+         _a[4]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ a[2 + i_1] = null,
+ a[2 + i_1] = null,
+ a[3 + i_0] = null,
+ a[3 + i_0] = null,
+ _a[2] = null,
+ a[2] = null,
+ _a[3 + i_0] = null,
+ a[2] = null,
+ _a[0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ throwsB(st(4 + i_0),
+         4 + i_0,
+         _a[4 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3),
+         3,
+         _a[3]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+   _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>
+ = null,
+ _a[2 + i_0] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ a[2 + i_0] = null,
+ a[1 + i_1] = null,
+ _a[1] = null,
+ a[1] = null,
+ a[1] = null,
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(3 + i_0),
+         3 + i_0,
+         _a[3 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(2),
+         2,
+         _a[2]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ a[1 + i_0] = null,
+ a[i_0] = null,
+ a[1 + i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ a[i_0] = null,
+ a[0] = null,
+ a[i_1] = null,
+ _a[0] = null,
+ _a[1 + i_0] = null,
+ throwsB(st(2 + i_0),
+         2 + i_0,
+         _a[2 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1),
+         1,
+         _a[1]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>> = null,
+ throwsB(st(0),
+         0,
+         _a[0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ throwsB(st(1 + i_0),
+         1 + i_0,
+         _a[1 + i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>> = null,
+ _a[i_0] = null,
+ _a.<created> = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>),
+   throwsExc_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(i_0,
+                _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                st(i_0),
+                st(i_0),
+                {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   breaks_Body(i_0,
+               _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+               st(i_0),
+               st(i_0),
+               {a:=_a || heap:=heap}value(footprintB))
+ = TRUE,
+   continues_Body(i_0,
+                  _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>,
+                  st(i_0),
+                  st(i_0),
+                  {a:=_a || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ throwsB(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_1<<anonHeapFunction>>),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton(st(i_1)))),
+ returns_GhostSetter(st(i_0)) = TRUE,
+ throwsExc_GhostSetter(st(i_0)) = TRUE,
+ breaks_GhostSetter(st(i_0)) = TRUE,
+ continues_GhostSetter(st(i_0)) = TRUE,
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(x), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(a), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(x), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ a = null,
+ _a = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(i_0),
+         i_0,
+         _a[i_0]@anon_heap_LOOP_0<<anonHeapFunction>>).length
+ = st(1 + i_0).length
+ 
+

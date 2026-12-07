@@ -1,0 +1,28 @@
+---- open goal 1 ----
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(0)),
+              seqSingleton(2))),
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(0)),
+              seqSingleton(1))),
+ _y = l_0 * -4294967296 + _x,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(0)),
+              seqSingleton(2))),
+ l_0 = 0,
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(0)),
+              seqSingleton(1))),
+ _objUnderTest = null
+ 
+

@@ -1,0 +1,3 @@
+C2W-main-weak	CRASH/TIMEOUT: 	TMO=3000 MAXSTEPS=400000 INTRULES=java POSTRULES=mod_axiom
+C1W-main-src-unmodified	CRASH/TIMEOUT: 	TMO=3000 MAXSTEPS=400000 INTRULES=java POSTRULES=mod_axiom
+C1W-main-src-written	CRASH/TIMEOUT: Exception in thread "main" Cannot create term elemF(value(frameB), q) (file: /tmp/claude-0/s/386389836444/scratchpad/phase3/exp/cw/C1/bundles/C1W-main-src-written.zproof; caused by: de.uka.ilkd.key.speclang.translation.SLTranslationException: Cannot create term elemF(value(frameB), q)) Caused by: de	TMO=3000 MAXSTEPS=400000 INTRULES=java POSTRULES=mod_axiom

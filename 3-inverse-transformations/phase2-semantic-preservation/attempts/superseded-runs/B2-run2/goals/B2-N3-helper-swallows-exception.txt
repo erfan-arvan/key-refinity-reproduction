@@ -1,0 +1,3289 @@
+---- open goal 1 ----
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_F({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || res:=FALSE
+                                                     || U_F(frameF:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || res:=FALSE
+                                                                     || b:=FALSE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintF))
+                                                     || b:=FALSE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_F(frameF:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || res:=FALSE
+                                                                               || b:=FALSE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintF))}
+                                                                heap}
+                                                      value(footprintF))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_F(frameF:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=FALSE
+                                            || b:=FALSE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintF))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_F(frameF:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=FALSE
+                                                      || b:=FALSE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintF))}
+                                       heap}
+                             value(relevant)))),
+   returns_F({U_E(irr(_E0), frameE:=
+                                    _s,
+                                    {s:=_s}
+                                      value(footprintE))
+              || s:=_s
+              || res:=FALSE
+              || b:=FALSE
+              || heap:={U_E(irr(_E0), frameE:=
+                                              _s,
+                                              {s:=_s}
+                                                value(footprintE))}
+                         heap}
+               value(footprintF))
+ = TRUE,
+   exceptionObject_F({U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || res:=FALSE
+                      || U_F(frameF:=
+                                     {U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || s:=_s
+                                      || res:=FALSE
+                                      || b:=FALSE
+                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))}
+                                                 heap}
+                                       value(footprintF))
+                      || b:=FALSE
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || U_F(frameF:=
+                                               {U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))
+                                                || s:=_s
+                                                || res:=FALSE
+                                                || b:=FALSE
+                                                || heap:={U_E(irr(_E0), frameE:=
+                                                                                _s,
+                                                                                {s:=_s}
+                                                                                  value(footprintE))}
+                                                           heap}
+                                                 value(footprintF))}
+                                 heap}
+                       value(footprintF))
+ = null,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || U_F(frameF:=
+                               {U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || s:=_s
+                                || res:=FALSE
+                                || b:=FALSE
+                                || heap:={U_E(irr(_E0), frameE:=
+                                                                _s,
+                                                                {s:=_s}
+                                                                  value(footprintE))}
+                                           heap}
+                                 value(footprintF))}
+                 heap
+      = null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+    | (null, f) \in frameF),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))
+                 || U_F(frameF:=
+                                {U_E(irr(_E0), frameE:=
+                                                       _s,
+                                                       {s:=_s}
+                                                         value(footprintE))
+                                 || s:=_s
+                                 || res:=FALSE
+                                 || b:=FALSE
+                                 || heap:={U_E(irr(_E0), frameE:=
+                                                                 _s,
+                                                                 {s:=_s}
+                                                                   value(footprintE))}
+                                            heap}
+                                  value(footprintF))}
+                  heap
+        = o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))}
+                  heap
+      | (o_1, f) \in frameF),
+ returnsF({U_E(irr(_E0), frameE:=
+                                 _s,
+                                 {s:=_s}
+                                   value(footprintE))
+           || s:=_s
+           || res:=FALSE
+           || b:=FALSE
+           || heap:={U_E(irr(_E0), frameE:=
+                                           _s,
+                                           {s:=_s}
+                                             value(footprintE))}
+                      heap}
+            value(footprintF)),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_E(_s,
+                                                       {U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))}
+                                                                   heap}
+                                                         value(footprintE)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))}
+                                       heap}
+                             value(relevant)))),
+ throwsExc_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+      = null.f
+    | (null, f) \in frameE),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_E(irr(_E0), frameE:=
+                                     _s,
+                                     {s:=_s}
+                                       value(footprintE))}
+                heap
+        = o.f
+      | (o, f) \in frameE),
+ throwsExcE(_s, {s:=_s}value(footprintE)),
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_F({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || res:=FALSE
+                                                     || U_F(frameF:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || res:=FALSE
+                                                                     || b:=FALSE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintF))
+                                                     || b:=FALSE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_F(frameF:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || res:=FALSE
+                                                                               || b:=FALSE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintF))}
+                                                                heap}
+                                                      value(footprintF))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_F(frameF:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=FALSE
+                                            || b:=FALSE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintF))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_F(frameF:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=FALSE
+                                                      || b:=FALSE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintF))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcF({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=FALSE
+             || b:=FALSE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintF)),
+   normal_F({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=FALSE
+             || b:=FALSE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintF))
+ = TRUE,
+ broke#65 = TRUE,
+ continued#66 = TRUE,
+   throwsExc_F({U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || s:=_s
+                || res:=FALSE
+                || b:=FALSE
+                || heap:={U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap}
+                 value(footprintF))
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_E(_s,
+                                                       {U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))}
+                                                                   heap}
+                                                         value(footprintE)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))}
+                                       heap}
+                             value(relevant)))),
+ broke#87 = TRUE,
+ continued#88 = TRUE,
+ broke#8 = TRUE,
+ continued#9 = TRUE,
+   exceptionObject_E(_s,
+                     {U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))}
+                                 heap}
+                       value(footprintE))
+ = null,
+ normal_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ returns_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameE),
+ pvElementOf(PV(exc), frameE),
+ pvElementOf(PV(result), footprintE),
+ pvElementOf(PV(exc), footprintE),
+ pvElementOf(PV(result), frameT),
+ pvElementOf(PV(exc), frameT),
+ pvElementOf(PV(result), footprintT),
+ pvElementOf(PV(exc), footprintT),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ _objUnderTest = null
+ 
+
+---- open goal 2 ----
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_F({U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || res:=FALSE
+                                                        || U_F(frameF:=
+                                                                       {U_E(irr(_E0), frameE:=
+                                                                                              _s,
+                                                                                              {s:=_s}
+                                                                                                value(footprintE))
+                                                                        || s:=_s
+                                                                        || res:=FALSE
+                                                                        || b:=FALSE
+                                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                                        _s,
+                                                                                                        {s:=_s}
+                                                                                                          value(footprintE))}
+                                                                                   heap}
+                                                                         value(footprintF))
+                                                        || b:=FALSE
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))
+                                                                  || U_F(frameF:=
+                                                                                 {U_E(irr(_E0), frameE:=
+                                                                                                        _s,
+                                                                                                        {s:=_s}
+                                                                                                          value(footprintE))
+                                                                                  || s:=_s
+                                                                                  || res:=FALSE
+                                                                                  || b:=FALSE
+                                                                                  || heap:={U_E(irr(_E0), frameE:=
+                                                                                                                  _s,
+                                                                                                                  {s:=_s}
+                                                                                                                    value(footprintE))}
+                                                                                             heap}
+                                                                                   value(footprintF))}
+                                                                   heap}
+                                                         value(footprintF)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_F(frameF:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=FALSE
+                                            || b:=FALSE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintF))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_F(frameF:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=FALSE
+                                                      || b:=FALSE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintF))}
+                                       heap}
+                             value(relevant)))),
+   throwsExc_F({U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || s:=_s
+                || res:=FALSE
+                || b:=FALSE
+                || heap:={U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap}
+                 value(footprintF))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || U_F(frameF:=
+                               {U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || s:=_s
+                                || res:=FALSE
+                                || b:=FALSE
+                                || heap:={U_E(irr(_E0), frameE:=
+                                                                _s,
+                                                                {s:=_s}
+                                                                  value(footprintE))}
+                                           heap}
+                                 value(footprintF))}
+                 heap
+      = null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+    | (null, f) \in frameF),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))
+                 || U_F(frameF:=
+                                {U_E(irr(_E0), frameE:=
+                                                       _s,
+                                                       {s:=_s}
+                                                         value(footprintE))
+                                 || s:=_s
+                                 || res:=FALSE
+                                 || b:=FALSE
+                                 || heap:={U_E(irr(_E0), frameE:=
+                                                                 _s,
+                                                                 {s:=_s}
+                                                                   value(footprintE))}
+                                            heap}
+                                  value(footprintF))}
+                  heap
+        = o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))}
+                  heap
+      | (o_1, f) \in frameF),
+ throwsExcF({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=FALSE
+             || b:=FALSE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintF)),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_E(_s,
+                                                       {U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))}
+                                                                   heap}
+                                                         value(footprintE)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))}
+                                       heap}
+                             value(relevant)))),
+ throwsExc_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+      = null.f
+    | (null, f) \in frameE),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_E(irr(_E0), frameE:=
+                                     _s,
+                                     {s:=_s}
+                                       value(footprintE))}
+                heap
+        = o.f
+      | (o, f) \in frameE),
+ throwsExcE(_s, {s:=_s}value(footprintE)),
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_F({U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || res:=FALSE
+                                                        || U_F(frameF:=
+                                                                       {U_E(irr(_E0), frameE:=
+                                                                                              _s,
+                                                                                              {s:=_s}
+                                                                                                value(footprintE))
+                                                                        || s:=_s
+                                                                        || res:=FALSE
+                                                                        || b:=FALSE
+                                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                                        _s,
+                                                                                                        {s:=_s}
+                                                                                                          value(footprintE))}
+                                                                                   heap}
+                                                                         value(footprintF))
+                                                        || b:=FALSE
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))
+                                                                  || U_F(frameF:=
+                                                                                 {U_E(irr(_E0), frameE:=
+                                                                                                        _s,
+                                                                                                        {s:=_s}
+                                                                                                          value(footprintE))
+                                                                                  || s:=_s
+                                                                                  || res:=FALSE
+                                                                                  || b:=FALSE
+                                                                                  || heap:={U_E(irr(_E0), frameE:=
+                                                                                                                  _s,
+                                                                                                                  {s:=_s}
+                                                                                                                    value(footprintE))}
+                                                                                             heap}
+                                                                                   value(footprintF))}
+                                                                   heap}
+                                                         value(footprintF)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_F(frameF:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=FALSE
+                                            || b:=FALSE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintF))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_F(frameF:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=FALSE
+                                                      || b:=FALSE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintF))}
+                                       heap}
+                             value(relevant)))),
+   normal_F({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=FALSE
+             || b:=FALSE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintF))
+ = TRUE,
+ broke#70 = TRUE,
+ continued#71 = TRUE,
+   exceptionObject_F({U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || res:=FALSE
+                      || U_F(frameF:=
+                                     {U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || s:=_s
+                                      || res:=FALSE
+                                      || b:=FALSE
+                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))}
+                                                 heap}
+                                       value(footprintF))
+                      || b:=FALSE
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || U_F(frameF:=
+                                               {U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))
+                                                || s:=_s
+                                                || res:=FALSE
+                                                || b:=FALSE
+                                                || heap:={U_E(irr(_E0), frameE:=
+                                                                                _s,
+                                                                                {s:=_s}
+                                                                                  value(footprintE))}
+                                                           heap}
+                                                 value(footprintF))}
+                                 heap}
+                       value(footprintF))
+ = null,
+ returnsF({U_E(irr(_E0), frameE:=
+                                 _s,
+                                 {s:=_s}
+                                   value(footprintE))
+           || s:=_s
+           || res:=FALSE
+           || b:=FALSE
+           || heap:={U_E(irr(_E0), frameE:=
+                                           _s,
+                                           {s:=_s}
+                                             value(footprintE))}
+                      heap}
+            value(footprintF)),
+   returns_F({U_E(irr(_E0), frameE:=
+                                    _s,
+                                    {s:=_s}
+                                      value(footprintE))
+              || s:=_s
+              || res:=FALSE
+              || b:=FALSE
+              || heap:={U_E(irr(_E0), frameE:=
+                                              _s,
+                                              {s:=_s}
+                                                value(footprintE))}
+                         heap}
+               value(footprintF))
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_E(_s,
+                                                       {U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))}
+                                                                   heap}
+                                                         value(footprintE)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))}
+                                       heap}
+                             value(relevant)))),
+ broke#87 = TRUE,
+ continued#88 = TRUE,
+ broke#8 = TRUE,
+ continued#9 = TRUE,
+   exceptionObject_E(_s,
+                     {U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))}
+                                 heap}
+                       value(footprintE))
+ = null,
+ normal_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ returns_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameE),
+ pvElementOf(PV(exc), frameE),
+ pvElementOf(PV(result), footprintE),
+ pvElementOf(PV(exc), footprintE),
+ pvElementOf(PV(result), frameT),
+ pvElementOf(PV(exc), frameT),
+ pvElementOf(PV(result), footprintT),
+ pvElementOf(PV(exc), footprintT),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ _objUnderTest = null
+ 
+
+---- open goal 3 ----
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_F(frameF:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=FALSE
+                                            || b:=FALSE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintF))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_F(frameF:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=FALSE
+                                                      || b:=FALSE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintF))}
+                                       heap}
+                             value(relevant)))),
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || U_F(frameF:=
+                               {U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || s:=_s
+                                || res:=FALSE
+                                || b:=FALSE
+                                || heap:={U_E(irr(_E0), frameE:=
+                                                                _s,
+                                                                {s:=_s}
+                                                                  value(footprintE))}
+                                           heap}
+                                 value(footprintF))}
+                 heap
+      = null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+    | (null, f) \in frameF),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))
+                 || U_F(frameF:=
+                                {U_E(irr(_E0), frameE:=
+                                                       _s,
+                                                       {s:=_s}
+                                                         value(footprintE))
+                                 || s:=_s
+                                 || res:=FALSE
+                                 || b:=FALSE
+                                 || heap:={U_E(irr(_E0), frameE:=
+                                                                 _s,
+                                                                 {s:=_s}
+                                                                   value(footprintE))}
+                                            heap}
+                                  value(footprintF))}
+                  heap
+        = o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))}
+                  heap
+      | (o_1, f) \in frameF),
+   normal_F({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=FALSE
+             || b:=FALSE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintF))
+ = TRUE,
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_E(_s,
+                                                       {U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))}
+                                                                   heap}
+                                                         value(footprintE)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))}
+                                       heap}
+                             value(relevant)))),
+ throwsExc_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+      = null.f
+    | (null, f) \in frameE),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_E(irr(_E0), frameE:=
+                                     _s,
+                                     {s:=_s}
+                                       value(footprintE))}
+                heap
+        = o.f
+      | (o, f) \in frameE),
+ throwsExcE(_s, {s:=_s}value(footprintE)),
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_F(frameF:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=FALSE
+                                            || b:=FALSE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintF))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_F(frameF:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=FALSE
+                                                      || b:=FALSE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintF))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcF({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=FALSE
+             || b:=FALSE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintF)),
+   throwsExc_F({U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || s:=_s
+                || res:=FALSE
+                || b:=FALSE
+                || heap:={U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap}
+                 value(footprintF))
+ = TRUE,
+ returnsF({U_E(irr(_E0), frameE:=
+                                 _s,
+                                 {s:=_s}
+                                   value(footprintE))
+           || s:=_s
+           || res:=FALSE
+           || b:=FALSE
+           || heap:={U_E(irr(_E0), frameE:=
+                                           _s,
+                                           {s:=_s}
+                                             value(footprintE))}
+                      heap}
+            value(footprintF)),
+   returns_F({U_E(irr(_E0), frameE:=
+                                    _s,
+                                    {s:=_s}
+                                      value(footprintE))
+              || s:=_s
+              || res:=FALSE
+              || b:=FALSE
+              || heap:={U_E(irr(_E0), frameE:=
+                                              _s,
+                                              {s:=_s}
+                                                value(footprintE))}
+                         heap}
+               value(footprintF))
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_E(_s,
+                                                       {U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))}
+                                                                   heap}
+                                                         value(footprintE)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))}
+                                       heap}
+                             value(relevant)))),
+ broke#87 = TRUE,
+ continued#88 = TRUE,
+ broke#8 = TRUE,
+ continued#9 = TRUE,
+   exceptionObject_E(_s,
+                     {U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))}
+                                 heap}
+                       value(footprintE))
+ = null,
+ normal_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ returns_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameE),
+ pvElementOf(PV(exc), frameE),
+ pvElementOf(PV(result), footprintE),
+ pvElementOf(PV(exc), footprintE),
+ pvElementOf(PV(result), frameT),
+ pvElementOf(PV(exc), frameT),
+ pvElementOf(PV(result), footprintT),
+ pvElementOf(PV(exc), footprintT),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ _objUnderTest = null
+ 
+
+---- open goal 4 ----
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_T({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || res:=TRUE
+                                                     || U_T(frameT:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || res:=TRUE
+                                                                     || b:=TRUE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintT))
+                                                     || b:=TRUE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_T(frameT:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || res:=TRUE
+                                                                               || b:=TRUE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintT))}
+                                                                heap}
+                                                      value(footprintT))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=TRUE
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=TRUE
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+   returns_T({U_E(irr(_E0), frameE:=
+                                    _s,
+                                    {s:=_s}
+                                      value(footprintE))
+              || s:=_s
+              || res:=TRUE
+              || b:=TRUE
+              || heap:={U_E(irr(_E0), frameE:=
+                                              _s,
+                                              {s:=_s}
+                                                value(footprintE))}
+                         heap}
+               value(footprintT))
+ = TRUE,
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_T({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || U_T(frameT:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || b:=TRUE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintT))
+                                                     || b:=TRUE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_T(frameT:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || b:=TRUE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintT))}
+                                                                heap}
+                                                      value(footprintT))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+   returns_T({U_E(irr(_E0), frameE:=
+                                    _s,
+                                    {s:=_s}
+                                      value(footprintE))
+              || s:=_s
+              || b:=TRUE
+              || heap:={U_E(irr(_E0), frameE:=
+                                              _s,
+                                              {s:=_s}
+                                                value(footprintE))}
+                         heap}
+               value(footprintT))
+ = TRUE,
+   exceptionObject_T({U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || res:=TRUE
+                      || U_T(frameT:=
+                                     {U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || s:=_s
+                                      || res:=TRUE
+                                      || b:=TRUE
+                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))}
+                                                 heap}
+                                       value(footprintT))
+                      || b:=TRUE
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || U_T(frameT:=
+                                               {U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))
+                                                || s:=_s
+                                                || res:=TRUE
+                                                || b:=TRUE
+                                                || heap:={U_E(irr(_E0), frameE:=
+                                                                                _s,
+                                                                                {s:=_s}
+                                                                                  value(footprintE))}
+                                                           heap}
+                                                 value(footprintT))}
+                                 heap}
+                       value(footprintT))
+ = null,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || U_T(frameT:=
+                               {U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || s:=_s
+                                || res:=TRUE
+                                || b:=TRUE
+                                || heap:={U_E(irr(_E0), frameE:=
+                                                                _s,
+                                                                {s:=_s}
+                                                                  value(footprintE))}
+                                           heap}
+                                 value(footprintT))}
+                 heap
+      = null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+    | (null, f) \in frameT),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))
+                 || U_T(frameT:=
+                                {U_E(irr(_E0), frameE:=
+                                                       _s,
+                                                       {s:=_s}
+                                                         value(footprintE))
+                                 || s:=_s
+                                 || res:=TRUE
+                                 || b:=TRUE
+                                 || heap:={U_E(irr(_E0), frameE:=
+                                                                 _s,
+                                                                 {s:=_s}
+                                                                   value(footprintE))}
+                                            heap}
+                                  value(footprintT))}
+                  heap
+        = o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))}
+                  heap
+      | (o_1, f) \in frameT),
+ returnsT({U_E(irr(_E0), frameE:=
+                                 _s,
+                                 {s:=_s}
+                                   value(footprintE))
+           || s:=_s
+           || res:=TRUE
+           || b:=TRUE
+           || heap:={U_E(irr(_E0), frameE:=
+                                           _s,
+                                           {s:=_s}
+                                             value(footprintE))}
+                      heap}
+            value(footprintT)),
+   exceptionObject_T({U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || U_T(frameT:=
+                                     {U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || s:=_s
+                                      || b:=TRUE
+                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))}
+                                                 heap}
+                                       value(footprintT))
+                      || b:=TRUE
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || U_T(frameT:=
+                                               {U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))
+                                                || s:=_s
+                                                || b:=TRUE
+                                                || heap:={U_E(irr(_E0), frameE:=
+                                                                                _s,
+                                                                                {s:=_s}
+                                                                                  value(footprintE))}
+                                                           heap}
+                                                 value(footprintT))}
+                                 heap}
+                       value(footprintT))
+ = null,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || U_T(frameT:=
+                               {U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || s:=_s
+                                || b:=TRUE
+                                || heap:={U_E(irr(_E0), frameE:=
+                                                                _s,
+                                                                {s:=_s}
+                                                                  value(footprintE))}
+                                           heap}
+                                 value(footprintT))}
+                 heap
+      = null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+    | (null, f) \in frameT),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))
+                 || U_T(frameT:=
+                                {U_E(irr(_E0), frameE:=
+                                                       _s,
+                                                       {s:=_s}
+                                                         value(footprintE))
+                                 || s:=_s
+                                 || b:=TRUE
+                                 || heap:={U_E(irr(_E0), frameE:=
+                                                                 _s,
+                                                                 {s:=_s}
+                                                                   value(footprintE))}
+                                            heap}
+                                  value(footprintT))}
+                  heap
+        = o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))}
+                  heap
+      | (o_1, f) \in frameT),
+ returnsT({U_E(irr(_E0), frameE:=
+                                 _s,
+                                 {s:=_s}
+                                   value(footprintE))
+           || s:=_s
+           || b:=TRUE
+           || heap:={U_E(irr(_E0), frameE:=
+                                           _s,
+                                           {s:=_s}
+                                             value(footprintE))}
+                      heap}
+            value(footprintT)),
+ f_U_E_0(_s, {s:=_s}value(footprintE)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+      = null.f
+    | (null, f) \in frameE),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_E(irr(_E0), frameE:=
+                                     _s,
+                                     {s:=_s}
+                                       value(footprintE))}
+                heap
+        = o.f
+      | (o, f) \in frameE),
+ normal_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_T({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || res:=TRUE
+                                                     || U_T(frameT:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || res:=TRUE
+                                                                     || b:=TRUE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintT))
+                                                     || b:=TRUE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_T(frameT:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || res:=TRUE
+                                                                               || b:=TRUE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintT))}
+                                                                heap}
+                                                      value(footprintT))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=TRUE
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=TRUE
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcT({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=TRUE
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT)),
+   normal_T({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=TRUE
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT))
+ = TRUE,
+   throwsExc_T({U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || s:=_s
+                || res:=TRUE
+                || b:=TRUE
+                || heap:={U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap}
+                 value(footprintT))
+ = TRUE,
+ broke#50 = TRUE,
+ continued#51 = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_T({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || U_T(frameT:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || b:=TRUE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintT))
+                                                     || b:=TRUE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_T(frameT:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || b:=TRUE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintT))}
+                                                                heap}
+                                                      value(footprintT))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcT({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT)),
+   normal_T({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT))
+ = TRUE,
+   throwsExc_T({U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || s:=_s
+                || b:=TRUE
+                || heap:={U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap}
+                 value(footprintT))
+ = TRUE,
+ continued#19 = TRUE,
+ broke#18 = TRUE,
+ throwsExcE(_s, {s:=_s}value(footprintE)),
+ throwsExc_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ returns_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameE),
+ pvElementOf(PV(exc), frameE),
+ pvElementOf(PV(result), footprintE),
+ pvElementOf(PV(exc), footprintE),
+ pvElementOf(PV(result), frameT),
+ pvElementOf(PV(exc), frameT),
+ pvElementOf(PV(result), footprintT),
+ pvElementOf(PV(exc), footprintT),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ _objUnderTest = null
+ 
+
+---- open goal 5 ----
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_T({U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || res:=TRUE
+                                                        || U_T(frameT:=
+                                                                       {U_E(irr(_E0), frameE:=
+                                                                                              _s,
+                                                                                              {s:=_s}
+                                                                                                value(footprintE))
+                                                                        || s:=_s
+                                                                        || res:=TRUE
+                                                                        || b:=TRUE
+                                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                                        _s,
+                                                                                                        {s:=_s}
+                                                                                                          value(footprintE))}
+                                                                                   heap}
+                                                                         value(footprintT))
+                                                        || b:=TRUE
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))
+                                                                  || U_T(frameT:=
+                                                                                 {U_E(irr(_E0), frameE:=
+                                                                                                        _s,
+                                                                                                        {s:=_s}
+                                                                                                          value(footprintE))
+                                                                                  || s:=_s
+                                                                                  || res:=TRUE
+                                                                                  || b:=TRUE
+                                                                                  || heap:={U_E(irr(_E0), frameE:=
+                                                                                                                  _s,
+                                                                                                                  {s:=_s}
+                                                                                                                    value(footprintE))}
+                                                                                             heap}
+                                                                                   value(footprintT))}
+                                                                   heap}
+                                                         value(footprintT)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=TRUE
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=TRUE
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+   throwsExc_T({U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || s:=_s
+                || res:=TRUE
+                || b:=TRUE
+                || heap:={U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap}
+                 value(footprintT))
+ = TRUE,
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_T({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || U_T(frameT:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || b:=TRUE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintT))
+                                                     || b:=TRUE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_T(frameT:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || b:=TRUE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintT))}
+                                                                heap}
+                                                      value(footprintT))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+   returns_T({U_E(irr(_E0), frameE:=
+                                    _s,
+                                    {s:=_s}
+                                      value(footprintE))
+              || s:=_s
+              || b:=TRUE
+              || heap:={U_E(irr(_E0), frameE:=
+                                              _s,
+                                              {s:=_s}
+                                                value(footprintE))}
+                         heap}
+               value(footprintT))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || U_T(frameT:=
+                               {U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || s:=_s
+                                || res:=TRUE
+                                || b:=TRUE
+                                || heap:={U_E(irr(_E0), frameE:=
+                                                                _s,
+                                                                {s:=_s}
+                                                                  value(footprintE))}
+                                           heap}
+                                 value(footprintT))}
+                 heap
+      = null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+    | (null, f) \in frameT),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))
+                 || U_T(frameT:=
+                                {U_E(irr(_E0), frameE:=
+                                                       _s,
+                                                       {s:=_s}
+                                                         value(footprintE))
+                                 || s:=_s
+                                 || res:=TRUE
+                                 || b:=TRUE
+                                 || heap:={U_E(irr(_E0), frameE:=
+                                                                 _s,
+                                                                 {s:=_s}
+                                                                   value(footprintE))}
+                                            heap}
+                                  value(footprintT))}
+                  heap
+        = o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))}
+                  heap
+      | (o_1, f) \in frameT),
+ throwsExcT({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=TRUE
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT)),
+   exceptionObject_T({U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || U_T(frameT:=
+                                     {U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || s:=_s
+                                      || b:=TRUE
+                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))}
+                                                 heap}
+                                       value(footprintT))
+                      || b:=TRUE
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || U_T(frameT:=
+                                               {U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))
+                                                || s:=_s
+                                                || b:=TRUE
+                                                || heap:={U_E(irr(_E0), frameE:=
+                                                                                _s,
+                                                                                {s:=_s}
+                                                                                  value(footprintE))}
+                                                           heap}
+                                                 value(footprintT))}
+                                 heap}
+                       value(footprintT))
+ = null,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || U_T(frameT:=
+                               {U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || s:=_s
+                                || b:=TRUE
+                                || heap:={U_E(irr(_E0), frameE:=
+                                                                _s,
+                                                                {s:=_s}
+                                                                  value(footprintE))}
+                                           heap}
+                                 value(footprintT))}
+                 heap
+      = null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+    | (null, f) \in frameT),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))
+                 || U_T(frameT:=
+                                {U_E(irr(_E0), frameE:=
+                                                       _s,
+                                                       {s:=_s}
+                                                         value(footprintE))
+                                 || s:=_s
+                                 || b:=TRUE
+                                 || heap:={U_E(irr(_E0), frameE:=
+                                                                 _s,
+                                                                 {s:=_s}
+                                                                   value(footprintE))}
+                                            heap}
+                                  value(footprintT))}
+                  heap
+        = o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))}
+                  heap
+      | (o_1, f) \in frameT),
+ returnsT({U_E(irr(_E0), frameE:=
+                                 _s,
+                                 {s:=_s}
+                                   value(footprintE))
+           || s:=_s
+           || b:=TRUE
+           || heap:={U_E(irr(_E0), frameE:=
+                                           _s,
+                                           {s:=_s}
+                                             value(footprintE))}
+                      heap}
+            value(footprintT)),
+ f_U_E_0(_s, {s:=_s}value(footprintE)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+      = null.f
+    | (null, f) \in frameE),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_E(irr(_E0), frameE:=
+                                     _s,
+                                     {s:=_s}
+                                       value(footprintE))}
+                heap
+        = o.f
+      | (o, f) \in frameE),
+ normal_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_T({U_E(irr(_E0), frameE:=
+                                                                              _s,
+                                                                              {s:=_s}
+                                                                                value(footprintE))
+                                                        || s:=_s
+                                                        || res:=TRUE
+                                                        || U_T(frameT:=
+                                                                       {U_E(irr(_E0), frameE:=
+                                                                                              _s,
+                                                                                              {s:=_s}
+                                                                                                value(footprintE))
+                                                                        || s:=_s
+                                                                        || res:=TRUE
+                                                                        || b:=TRUE
+                                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                                        _s,
+                                                                                                        {s:=_s}
+                                                                                                          value(footprintE))}
+                                                                                   heap}
+                                                                         value(footprintT))
+                                                        || b:=TRUE
+                                                        || heap:={U_E(irr(_E0), frameE:=
+                                                                                        _s,
+                                                                                        {s:=_s}
+                                                                                          value(footprintE))
+                                                                  || U_T(frameT:=
+                                                                                 {U_E(irr(_E0), frameE:=
+                                                                                                        _s,
+                                                                                                        {s:=_s}
+                                                                                                          value(footprintE))
+                                                                                  || s:=_s
+                                                                                  || res:=TRUE
+                                                                                  || b:=TRUE
+                                                                                  || heap:={U_E(irr(_E0), frameE:=
+                                                                                                                  _s,
+                                                                                                                  {s:=_s}
+                                                                                                                    value(footprintE))}
+                                                                                             heap}
+                                                                                   value(footprintT))}
+                                                                   heap}
+                                                         value(footprintT)))),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=TRUE
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=TRUE
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+ continued#56 = TRUE,
+ broke#55 = TRUE,
+   exceptionObject_T({U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || res:=TRUE
+                      || U_T(frameT:=
+                                     {U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || s:=_s
+                                      || res:=TRUE
+                                      || b:=TRUE
+                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))}
+                                                 heap}
+                                       value(footprintT))
+                      || b:=TRUE
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || U_T(frameT:=
+                                               {U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))
+                                                || s:=_s
+                                                || res:=TRUE
+                                                || b:=TRUE
+                                                || heap:={U_E(irr(_E0), frameE:=
+                                                                                _s,
+                                                                                {s:=_s}
+                                                                                  value(footprintE))}
+                                                           heap}
+                                                 value(footprintT))}
+                                 heap}
+                       value(footprintT))
+ = null,
+   normal_T({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=TRUE
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT))
+ = TRUE,
+ returnsT({U_E(irr(_E0), frameE:=
+                                 _s,
+                                 {s:=_s}
+                                   value(footprintE))
+           || s:=_s
+           || res:=TRUE
+           || b:=TRUE
+           || heap:={U_E(irr(_E0), frameE:=
+                                           _s,
+                                           {s:=_s}
+                                             value(footprintE))}
+                      heap}
+            value(footprintT)),
+   returns_T({U_E(irr(_E0), frameE:=
+                                    _s,
+                                    {s:=_s}
+                                      value(footprintE))
+              || s:=_s
+              || res:=TRUE
+              || b:=TRUE
+              || heap:={U_E(irr(_E0), frameE:=
+                                              _s,
+                                              {s:=_s}
+                                                value(footprintE))}
+                         heap}
+               value(footprintT))
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_T({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || U_T(frameT:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || b:=TRUE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintT))
+                                                     || b:=TRUE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_T(frameT:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || b:=TRUE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintT))}
+                                                                heap}
+                                                      value(footprintT))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcT({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT)),
+   normal_T({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT))
+ = TRUE,
+   throwsExc_T({U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || s:=_s
+                || b:=TRUE
+                || heap:={U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap}
+                 value(footprintT))
+ = TRUE,
+ continued#19 = TRUE,
+ broke#18 = TRUE,
+ throwsExcE(_s, {s:=_s}value(footprintE)),
+ throwsExc_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ returns_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameE),
+ pvElementOf(PV(exc), frameE),
+ pvElementOf(PV(result), footprintE),
+ pvElementOf(PV(exc), footprintE),
+ pvElementOf(PV(result), frameT),
+ pvElementOf(PV(exc), frameT),
+ pvElementOf(PV(result), footprintT),
+ pvElementOf(PV(exc), footprintT),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ _objUnderTest = null
+ 
+
+---- open goal 6 ----
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=TRUE
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=TRUE
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_T({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || U_T(frameT:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || b:=TRUE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintT))
+                                                     || b:=TRUE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_T(frameT:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || b:=TRUE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintT))}
+                                                                heap}
+                                                      value(footprintT))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+   returns_T({U_E(irr(_E0), frameE:=
+                                    _s,
+                                    {s:=_s}
+                                      value(footprintE))
+              || s:=_s
+              || b:=TRUE
+              || heap:={U_E(irr(_E0), frameE:=
+                                              _s,
+                                              {s:=_s}
+                                                value(footprintE))}
+                         heap}
+               value(footprintT))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || U_T(frameT:=
+                               {U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || s:=_s
+                                || res:=TRUE
+                                || b:=TRUE
+                                || heap:={U_E(irr(_E0), frameE:=
+                                                                _s,
+                                                                {s:=_s}
+                                                                  value(footprintE))}
+                                           heap}
+                                 value(footprintT))}
+                 heap
+      = null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+    | (null, f) \in frameT),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))
+                 || U_T(frameT:=
+                                {U_E(irr(_E0), frameE:=
+                                                       _s,
+                                                       {s:=_s}
+                                                         value(footprintE))
+                                 || s:=_s
+                                 || res:=TRUE
+                                 || b:=TRUE
+                                 || heap:={U_E(irr(_E0), frameE:=
+                                                                 _s,
+                                                                 {s:=_s}
+                                                                   value(footprintE))}
+                                            heap}
+                                  value(footprintT))}
+                  heap
+        = o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))}
+                  heap
+      | (o_1, f) \in frameT),
+   normal_T({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=TRUE
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT))
+ = TRUE,
+   exceptionObject_T({U_E(irr(_E0), frameE:=
+                                            _s,
+                                            {s:=_s}
+                                              value(footprintE))
+                      || s:=_s
+                      || U_T(frameT:=
+                                     {U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || s:=_s
+                                      || b:=TRUE
+                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))}
+                                                 heap}
+                                       value(footprintT))
+                      || b:=TRUE
+                      || heap:={U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || U_T(frameT:=
+                                               {U_E(irr(_E0), frameE:=
+                                                                      _s,
+                                                                      {s:=_s}
+                                                                        value(footprintE))
+                                                || s:=_s
+                                                || b:=TRUE
+                                                || heap:={U_E(irr(_E0), frameE:=
+                                                                                _s,
+                                                                                {s:=_s}
+                                                                                  value(footprintE))}
+                                                           heap}
+                                                 value(footprintT))}
+                                 heap}
+                       value(footprintT))
+ = null,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || U_T(frameT:=
+                               {U_E(irr(_E0), frameE:=
+                                                      _s,
+                                                      {s:=_s}
+                                                        value(footprintE))
+                                || s:=_s
+                                || b:=TRUE
+                                || heap:={U_E(irr(_E0), frameE:=
+                                                                _s,
+                                                                {s:=_s}
+                                                                  value(footprintE))}
+                                           heap}
+                                 value(footprintT))}
+                 heap
+      = null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+    | (null, f) \in frameT),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))
+                 || U_T(frameT:=
+                                {U_E(irr(_E0), frameE:=
+                                                       _s,
+                                                       {s:=_s}
+                                                         value(footprintE))
+                                 || s:=_s
+                                 || b:=TRUE
+                                 || heap:={U_E(irr(_E0), frameE:=
+                                                                 _s,
+                                                                 {s:=_s}
+                                                                   value(footprintE))}
+                                            heap}
+                                  value(footprintT))}
+                  heap
+        = o_1.f@{U_E(irr(_E0), frameE:=
+                                       _s,
+                                       {s:=_s}
+                                         value(footprintE))}
+                  heap
+      | (o_1, f) \in frameT),
+ returnsT({U_E(irr(_E0), frameE:=
+                                 _s,
+                                 {s:=_s}
+                                   value(footprintE))
+           || s:=_s
+           || b:=TRUE
+           || heap:={U_E(irr(_E0), frameE:=
+                                           _s,
+                                           {s:=_s}
+                                             value(footprintE))}
+                      heap}
+            value(footprintT)),
+ f_U_E_0(_s, {s:=_s}value(footprintE)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))}
+                 heap
+      = null.f
+    | (null, f) \in frameE),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_E(irr(_E0), frameE:=
+                                     _s,
+                                     {s:=_s}
+                                       value(footprintE))}
+                heap
+        = o.f
+      | (o, f) \in frameE),
+ normal_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || res:=TRUE
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || res:=TRUE
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcT({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || res:=TRUE
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT)),
+   throwsExc_T({U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || s:=_s
+                || res:=TRUE
+                || b:=TRUE
+                || heap:={U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap}
+                 value(footprintT))
+ = TRUE,
+ returnsT({U_E(irr(_E0), frameE:=
+                                 _s,
+                                 {s:=_s}
+                                   value(footprintE))
+           || s:=_s
+           || res:=TRUE
+           || b:=TRUE
+           || heap:={U_E(irr(_E0), frameE:=
+                                           _s,
+                                           {s:=_s}
+                                             value(footprintE))}
+                      heap}
+            value(footprintT)),
+   returns_T({U_E(irr(_E0), frameE:=
+                                    _s,
+                                    {s:=_s}
+                                      value(footprintE))
+              || s:=_s
+              || res:=TRUE
+              || b:=TRUE
+              || heap:={U_E(irr(_E0), frameE:=
+                                              _s,
+                                              {s:=_s}
+                                                value(footprintE))}
+                         heap}
+               value(footprintT))
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_T({U_E(irr(_E0), frameE:=
+                                                                           _s,
+                                                                           {s:=_s}
+                                                                             value(footprintE))
+                                                     || s:=_s
+                                                     || U_T(frameT:=
+                                                                    {U_E(irr(_E0), frameE:=
+                                                                                           _s,
+                                                                                           {s:=_s}
+                                                                                             value(footprintE))
+                                                                     || s:=_s
+                                                                     || b:=TRUE
+                                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))}
+                                                                                heap}
+                                                                      value(footprintT))
+                                                     || b:=TRUE
+                                                     || heap:={U_E(irr(_E0), frameE:=
+                                                                                     _s,
+                                                                                     {s:=_s}
+                                                                                       value(footprintE))
+                                                               || U_T(frameT:=
+                                                                              {U_E(irr(_E0), frameE:=
+                                                                                                     _s,
+                                                                                                     {s:=_s}
+                                                                                                       value(footprintE))
+                                                                               || s:=_s
+                                                                               || b:=TRUE
+                                                                               || heap:={U_E(irr(_E0), frameE:=
+                                                                                                               _s,
+                                                                                                               {s:=_s}
+                                                                                                                 value(footprintE))}
+                                                                                          heap}
+                                                                                value(footprintT))}
+                                                                heap}
+                                                      value(footprintT))),
+                        seqSingleton(null)),
+              seqSingleton({U_E(irr(_E0), frameE:=
+                                                  _s,
+                                                  {s:=_s}
+                                                    value(footprintE))
+                            || s:=_s
+                            || U_T(frameT:=
+                                           {U_E(irr(_E0), frameE:=
+                                                                  _s,
+                                                                  {s:=_s}
+                                                                    value(footprintE))
+                                            || s:=_s
+                                            || b:=TRUE
+                                            || heap:={U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))}
+                                                       heap}
+                                             value(footprintT))
+                            || heap:={U_E(irr(_E0), frameE:=
+                                                            _s,
+                                                            {s:=_s}
+                                                              value(footprintE))
+                                      || U_T(frameT:=
+                                                     {U_E(irr(_E0), frameE:=
+                                                                            _s,
+                                                                            {s:=_s}
+                                                                              value(footprintE))
+                                                      || s:=_s
+                                                      || b:=TRUE
+                                                      || heap:={U_E(irr(_E0), frameE:=
+                                                                                      _s,
+                                                                                      {s:=_s}
+                                                                                        value(footprintE))}
+                                                                 heap}
+                                                       value(footprintT))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcT({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT)),
+   normal_T({U_E(irr(_E0), frameE:=
+                                   _s,
+                                   {s:=_s}
+                                     value(footprintE))
+             || s:=_s
+             || b:=TRUE
+             || heap:={U_E(irr(_E0), frameE:=
+                                             _s,
+                                             {s:=_s}
+                                               value(footprintE))}
+                        heap}
+              value(footprintT))
+ = TRUE,
+   throwsExc_T({U_E(irr(_E0), frameE:=
+                                      _s,
+                                      {s:=_s}
+                                        value(footprintE))
+                || s:=_s
+                || b:=TRUE
+                || heap:={U_E(irr(_E0), frameE:=
+                                                _s,
+                                                {s:=_s}
+                                                  value(footprintE))}
+                           heap}
+                 value(footprintT))
+ = TRUE,
+ continued#19 = TRUE,
+ broke#18 = TRUE,
+ throwsExcE(_s, {s:=_s}value(footprintE)),
+ throwsExc_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ pvElementOf(PV(res), footprintE),
+ pvElementOf(PV(res), relevant),
+ pvElementOf(PV(res), frameE),
+ returns_E(_s, {s:=_s}value(footprintE)) = TRUE,
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), relevant),
+ pvElementOf(PV(b), footprintE),
+ pvElementOf(PV(s), frameE),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameE),
+ pvElementOf(PV(exc), frameE),
+ pvElementOf(PV(result), footprintE),
+ pvElementOf(PV(exc), footprintE),
+ pvElementOf(PV(result), frameT),
+ pvElementOf(PV(exc), frameT),
+ pvElementOf(PV(result), footprintT),
+ pvElementOf(PV(exc), footprintT),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ _objUnderTest = null
+ 
+

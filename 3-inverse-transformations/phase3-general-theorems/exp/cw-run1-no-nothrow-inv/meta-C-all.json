@@ -1,0 +1,26 @@
+[
+ {
+  "file": "C1W-main-src-unmodified.aer",
+  "cat": "C1",
+  "kind": "main",
+  "title": "C1 whole loop: indexed loop vs for-each + counter; body does not write the array elements",
+  "why": "body may throw, may write anything except i, j, x, a and the elements of a; counter dead after the loop",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C1W-main-src-written.aer",
+  "cat": "C1",
+  "kind": "main",
+  "title": "C1 whole loop: indexed loop vs for-each + counter; body may also write the array elements",
+  "why": "body may throw, may write anything except the locals i, j, x, a; counter dead after the loop",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C2W-main-weak.aer",
+  "cat": "C2",
+  "kind": "main",
+  "title": "C2 whole loop under the weakest condition (same iteration count, no wrap of i += 2)",
+  "why": "len == 2*b.length, or len == 2*b.length - 1 < MAX_VALUE, or (len < 0 and b.length == 0); body does not assign i, j, k, m, len, b",
+  "expect": "CLOSED"
+ }
+]

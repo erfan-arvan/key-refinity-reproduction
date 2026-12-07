@@ -1,0 +1,1086 @@
+---- open goal 1 ----
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(exceptionObject_Body(l_3,
+                                                                                l_3
+                                                                              * 2,
+                                                                              {U_Body(frameB:=
+                                                                                              l_3,
+                                                                                                -2147483648
+                                                                                              +   (  2147483648
+                                                                                                   +   l_3
+                                                                                                     * 2)
+                                                                                                % 4294967296,
+                                                                                              {b:=_b
+                                                                                               || len:=  l_1
+                                                                                                       * 2}
+                                                                                                value(footprintB))
+                                                                               || b:=_b
+                                                                               || len:=  l_1
+                                                                                       * 2
+                                                                               || heap:={U_Body(frameB:=
+                                                                                                        l_3,
+                                                                                                          -2147483648
+                                                                                                        +   (  2147483648
+                                                                                                             +   l_3
+                                                                                                               * 2)
+                                                                                                          % 4294967296,
+                                                                                                        {b:=_b
+                                                                                                         || len:=  l_1
+                                                                                                                 * 2}
+                                                                                                          value(footprintB))}
+                                                                                          heap}
+                                                                                value(footprintB)))),
+                                  seqSingleton({U_Body(frameB:=
+                                                               l_3,
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    +   l_3
+                                                                      * 2)
+                                                                 % 4294967296,
+                                                               {b:=_b
+                                                                || len:=  l_1
+                                                                        * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                         l_3,
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              +   l_3
+                                                                                * 2)
+                                                                           % 4294967296,
+                                                                         {b:=_b
+                                                                          || len:=  l_1
+                                                                                  * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(_cnd)),
+              seqSingleton(_idx))),
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(exceptionObject_Body(l_3,
+                                                                                l_3
+                                                                              * 2,
+                                                                              {U_Body(frameB:=
+                                                                                                -2147483648
+                                                                                              +   (  2147483648
+                                                                                                   + l_3)
+                                                                                                % 4294967296,
+                                                                                                l_3
+                                                                                              * 2,
+                                                                                              {b:=_b
+                                                                                               || len:=  l_1
+                                                                                                       * 2}
+                                                                                                value(footprintB))
+                                                                               || b:=_b
+                                                                               || len:=  l_1
+                                                                                       * 2
+                                                                               || heap:={U_Body(frameB:=
+                                                                                                          -2147483648
+                                                                                                        +   (  2147483648
+                                                                                                             + l_3)
+                                                                                                          % 4294967296,
+                                                                                                          l_3
+                                                                                                        * 2,
+                                                                                                        {b:=_b
+                                                                                                         || len:=  l_1
+                                                                                                                 * 2}
+                                                                                                          value(footprintB))}
+                                                                                          heap}
+                                                                                value(footprintB)))),
+                                  seqSingleton({U_Body(frameB:=
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    + l_3)
+                                                                 % 4294967296,
+                                                                 l_3
+                                                               * 2,
+                                                               {b:=_b
+                                                                || len:=  l_1
+                                                                        * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              + l_3)
+                                                                           % 4294967296,
+                                                                           l_3
+                                                                         * 2,
+                                                                         {b:=_b
+                                                                          || len:=  l_1
+                                                                                  * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(_cnd)),
+              seqSingleton(_idx))),
+   throwsExc_Body(l_3,
+                  l_3 * 2,
+                  {b:=_b || len:=l_1 * 2}
+                    value(footprintB))
+ = TRUE,
+ (2147483648 + l_3 * 2) / 4294967296 = 0,
+ (2147483648 + l_3) / 4294967296 = 0,
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                               l_3,
+                                 -2147483648
+                               +   (  2147483648
+                                    + l_3 * 2)
+                                 % 4294967296,
+                               {b:=_b || len:=l_1 * 2}
+                                 value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_Body(frameB:=
+                              l_3,
+                                -2147483648
+                              +   (2147483648 + l_3 * 2)
+                                % 4294967296,
+                              {b:=_b || len:=l_1 * 2}
+                                value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                                 -2147483648
+                               +   (2147483648 + l_3)
+                                 % 4294967296,
+                               l_3 * 2,
+                               {b:=_b || len:=l_1 * 2}
+                                 value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_Body(frameB:=
+                                -2147483648
+                              +   (2147483648 + l_3)
+                                % 4294967296,
+                              l_3 * 2,
+                              {b:=_b || len:=l_1 * 2}
+                                value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ throwsB(l_3,
+         l_3 * 2,
+         {b:=_b || len:=l_1 * 2}value(footprintB)),
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ l_1 <= 1073741823,
+ _j = l_3,
+ _i = l_3 * 2,
+ quotient_0 = 0,
+ quotient_1 = 0,
+ l_3 >= 0,
+ l_3 <= 1073741822,
+ l_1 >= 1 + l_3,
+ l_1 >= 0,
+ _b.length = l_1,
+ _len = l_1 * 2,
+ len <= 2147483647,
+ len >= -2147483648,
+ j = l_2,
+ i = l_2 * 2,
+ l_0 >= 1,
+ j >= 0,
+ j <= -1 + l_0,
+ l_0 <= 2147483647,
+ b.length = l_0,
+ len = l_0 * 2,
+ len <= 2147483647,
+ len >= -2147483648,
+ j = l_5,
+ i = l_5 * 2,
+ l_4 >= 1,
+ j >= 0,
+ j <= -1 + l_4,
+ l_4 <= 2147483647,
+ b.length = l_4,
+ len = l_4 * 2
+==>
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(exceptionObject_Body(l_3,
+                                                                                l_3
+                                                                              * 2,
+                                                                              {U_Body(frameB:=
+                                                                                                -2147483648
+                                                                                              +   (  2147483648
+                                                                                                   + l_3)
+                                                                                                % 4294967296,
+                                                                                                l_3
+                                                                                              * 2,
+                                                                                              {b:=_b
+                                                                                               || len:=  l_1
+                                                                                                       * 2}
+                                                                                                value(footprintB))
+                                                                               || b:=_b
+                                                                               || len:=  l_1
+                                                                                       * 2
+                                                                               || heap:={U_Body(frameB:=
+                                                                                                          -2147483648
+                                                                                                        +   (  2147483648
+                                                                                                             + l_3)
+                                                                                                          % 4294967296,
+                                                                                                          l_3
+                                                                                                        * 2,
+                                                                                                        {b:=_b
+                                                                                                         || len:=  l_1
+                                                                                                                 * 2}
+                                                                                                          value(footprintB))}
+                                                                                          heap}
+                                                                                value(footprintB)))),
+                                  seqSingleton({U_Body(frameB:=
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    + l_3)
+                                                                 % 4294967296,
+                                                                 l_3
+                                                               * 2,
+                                                               {b:=_b
+                                                                || len:=  l_1
+                                                                        * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              + l_3)
+                                                                           % 4294967296,
+                                                                           l_3
+                                                                         * 2,
+                                                                         {b:=_b
+                                                                          || len:=  l_1
+                                                                                  * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(_cnd)),
+              seqSingleton(_idx))),
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(exceptionObject_Body(l_3,
+                                                                                l_3
+                                                                              * 2,
+                                                                              {U_Body(frameB:=
+                                                                                              l_3,
+                                                                                                -2147483648
+                                                                                              +   (  2147483648
+                                                                                                   +   l_3
+                                                                                                     * 2)
+                                                                                                % 4294967296,
+                                                                                              {b:=_b
+                                                                                               || len:=  l_1
+                                                                                                       * 2}
+                                                                                                value(footprintB))
+                                                                               || b:=_b
+                                                                               || len:=  l_1
+                                                                                       * 2
+                                                                               || heap:={U_Body(frameB:=
+                                                                                                        l_3,
+                                                                                                          -2147483648
+                                                                                                        +   (  2147483648
+                                                                                                             +   l_3
+                                                                                                               * 2)
+                                                                                                          % 4294967296,
+                                                                                                        {b:=_b
+                                                                                                         || len:=  l_1
+                                                                                                                 * 2}
+                                                                                                          value(footprintB))}
+                                                                                          heap}
+                                                                                value(footprintB)))),
+                                  seqSingleton({U_Body(frameB:=
+                                                               l_3,
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    +   l_3
+                                                                      * 2)
+                                                                 % 4294967296,
+                                                               {b:=_b
+                                                                || len:=  l_1
+                                                                        * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                         l_3,
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              +   l_3
+                                                                                * 2)
+                                                                           % 4294967296,
+                                                                         {b:=_b
+                                                                          || len:=  l_1
+                                                                                  * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(_cnd)),
+              seqSingleton(_idx))),
+ broke#18 = TRUE,
+ continued#19 = TRUE,
+   exceptionObject_Body(l_3,
+                        l_3 * 2,
+                        {U_Body(frameB:=
+                                        l_3,
+                                          -2147483648
+                                        +   (  2147483648
+                                             + l_3 * 2)
+                                          % 4294967296,
+                                        {b:=_b
+                                         || len:=  l_1
+                                                 * 2}
+                                          value(footprintB))
+                         || b:=_b
+                         || len:=l_1 * 2
+                         || heap:={U_Body(frameB:=
+                                                  l_3,
+                                                    -2147483648
+                                                  +   (  2147483648
+                                                       +   l_3
+                                                         * 2)
+                                                    % 4294967296,
+                                                  {b:=_b
+                                                   || len:=  l_1
+                                                           * 2}
+                                                    value(footprintB))}
+                                    heap}
+                          value(footprintB))
+ = null,
+   normal_Body(l_3,
+               l_3 * 2,
+               {b:=_b || len:=l_1 * 2}value(footprintB))
+ = TRUE,
+ broke#45 = TRUE,
+ continued#46 = TRUE,
+   exceptionObject_Body(l_3,
+                        l_3 * 2,
+                        {U_Body(frameB:=
+                                          -2147483648
+                                        +   (  2147483648
+                                             + l_3)
+                                          % 4294967296,
+                                        l_3 * 2,
+                                        {b:=_b
+                                         || len:=  l_1
+                                                 * 2}
+                                          value(footprintB))
+                         || b:=_b
+                         || len:=l_1 * 2
+                         || heap:={U_Body(frameB:=
+                                                    -2147483648
+                                                  +   (  2147483648
+                                                       + l_3)
+                                                    % 4294967296,
+                                                    l_3
+                                                  * 2,
+                                                  {b:=_b
+                                                   || len:=  l_1
+                                                           * 2}
+                                                    value(footprintB))}
+                                    heap}
+                          value(footprintB))
+ = null,
+   returns_Body(l_3,
+                l_3 * 2,
+                {b:=_b || len:=l_1 * 2}
+                  value(footprintB))
+ = TRUE,
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ b = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ b = null,
+ _b = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 2 ----
+ l_3 <= 1073741821,
+ l_1 >= 2 + l_3,
+ (-2147483647 + l_3) / 4294967296 = -1,
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_Body(frameB:=
+                                                               l_3,
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    +   l_3
+                                                                      * 2)
+                                                                 % 4294967296,
+                                                               {b:=_b
+                                                                || len:=  l_1
+                                                                        * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                         l_3,
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              +   l_3
+                                                                                * 2)
+                                                                           % 4294967296,
+                                                                         {b:=_b
+                                                                          || len:=  l_1
+                                                                                  * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(TRUE)),
+              seqSingleton(2 + l_3 * 2))),
+ (-2147483646 + l_3 * 2) / 4294967296 = -1,
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_Body(frameB:=
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    + l_3)
+                                                                 % 4294967296,
+                                                                 l_3
+                                                               * 2,
+                                                               {b:=_b
+                                                                || len:=  l_1
+                                                                        * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              + l_3)
+                                                                           % 4294967296,
+                                                                           l_3
+                                                                         * 2,
+                                                                         {b:=_b
+                                                                          || len:=  l_1
+                                                                                  * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(TRUE)),
+              seqSingleton(2 + l_3 * 2))),
+ (2147483648 + l_3 * 2) / 4294967296 = 0,
+ (2147483648 + l_3) / 4294967296 = 0,
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                               l_3,
+                                 -2147483648
+                               +   (  2147483648
+                                    + l_3 * 2)
+                                 % 4294967296,
+                               {b:=_b || len:=l_1 * 2}
+                                 value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_Body(frameB:=
+                              l_3,
+                                -2147483648
+                              +   (2147483648 + l_3 * 2)
+                                % 4294967296,
+                              {b:=_b || len:=l_1 * 2}
+                                value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                                 -2147483648
+                               +   (2147483648 + l_3)
+                                 % 4294967296,
+                               l_3 * 2,
+                               {b:=_b || len:=l_1 * 2}
+                                 value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_Body(frameB:=
+                                -2147483648
+                              +   (2147483648 + l_3)
+                                % 4294967296,
+                              l_3 * 2,
+                              {b:=_b || len:=l_1 * 2}
+                                value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+   normal_Body(l_3,
+               l_3 * 2,
+               {b:=_b || len:=l_1 * 2}value(footprintB))
+ = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ l_1 <= 1073741823,
+ _j = l_3,
+ _i = l_3 * 2,
+ quotient_0 = 0,
+ quotient_1 = 0,
+ quotient_2 = -1,
+ quotient_3 = -1,
+ l_3 >= 0,
+ l_1 >= 0,
+ _b.length = l_1,
+ _len = l_1 * 2,
+ len <= 2147483647,
+ len >= -2147483648,
+ j = l_2,
+ i = l_2 * 2,
+ l_0 >= 1,
+ j >= 0,
+ j <= -1 + l_0,
+ l_0 <= 2147483647,
+ b.length = l_0,
+ len = l_0 * 2,
+ len <= 2147483647,
+ len >= -2147483648,
+ j = l_5,
+ i = l_5 * 2,
+ l_4 >= 1,
+ j >= 0,
+ j <= -1 + l_4,
+ l_4 <= 2147483647,
+ b.length = l_4,
+ len = l_4 * 2
+==>
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_Body(frameB:=
+                                                               l_3,
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    +   l_3
+                                                                      * 2)
+                                                                 % 4294967296,
+                                                               {b:=_b
+                                                                || len:=  l_1
+                                                                        * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                         l_3,
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              +   l_3
+                                                                                * 2)
+                                                                           % 4294967296,
+                                                                         {b:=_b
+                                                                          || len:=  l_1
+                                                                                  * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(TRUE)),
+              seqSingleton(2 + l_3 * 2))),
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_Body(frameB:=
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    + l_3)
+                                                                 % 4294967296,
+                                                                 l_3
+                                                               * 2,
+                                                               {b:=_b
+                                                                || len:=  l_1
+                                                                        * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              + l_3)
+                                                                           % 4294967296,
+                                                                           l_3
+                                                                         * 2,
+                                                                         {b:=_b
+                                                                          || len:=  l_1
+                                                                                  * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(TRUE)),
+              seqSingleton(2 + l_3 * 2))),
+ throwsB(l_3,
+         l_3 * 2,
+         {b:=_b || len:=l_1 * 2}value(footprintB)),
+   throwsExc_Body(l_3,
+                  l_3 * 2,
+                  {b:=_b || len:=l_1 * 2}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(l_3,
+                l_3 * 2,
+                {b:=_b || len:=l_1 * 2}
+                  value(footprintB))
+ = TRUE,
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ b = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ b = null,
+ _b = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 3 ----
+ (-2147483647 + l_3) / 4294967296 = -1,
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_Body(frameB:=
+                                                               l_3,
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    +   l_3
+                                                                      * 2)
+                                                                 % 4294967296,
+                                                               {b:=_b
+                                                                || len:=  2
+                                                                        +   l_3
+                                                                          * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                         l_3,
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              +   l_3
+                                                                                * 2)
+                                                                           % 4294967296,
+                                                                         {b:=_b
+                                                                          || len:=  2
+                                                                                  +   l_3
+                                                                                    * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(FALSE)),
+              seqSingleton(2 + l_3 * 2))),
+ (-2147483646 + l_3 * 2) / 4294967296 = -1,
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_Body(frameB:=
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    + l_3)
+                                                                 % 4294967296,
+                                                                 l_3
+                                                               * 2,
+                                                               {b:=_b
+                                                                || len:=  2
+                                                                        +   l_3
+                                                                          * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              + l_3)
+                                                                           % 4294967296,
+                                                                           l_3
+                                                                         * 2,
+                                                                         {b:=_b
+                                                                          || len:=  2
+                                                                                  +   l_3
+                                                                                    * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(FALSE)),
+              seqSingleton(2 + l_3 * 2))),
+ (2147483648 + l_3 * 2) / 4294967296 = 0,
+ (2147483648 + l_3) / 4294967296 = 0,
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                               l_3,
+                                 -2147483648
+                               +   (  2147483648
+                                    + l_3 * 2)
+                                 % 4294967296,
+                               {b:=_b
+                                || len:=2 + l_3 * 2}
+                                 value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_Body(frameB:=
+                              l_3,
+                                -2147483648
+                              +   (2147483648 + l_3 * 2)
+                                % 4294967296,
+                              {b:=_b
+                               || len:=2 + l_3 * 2}
+                                value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ \forall Field f;
+   (    null.f@{U_Body(frameB:=
+                                 -2147483648
+                               +   (2147483648 + l_3)
+                                 % 4294967296,
+                               l_3 * 2,
+                               {b:=_b
+                                || len:=2 + l_3 * 2}
+                                 value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_Body(frameB:=
+                                -2147483648
+                              +   (2147483648 + l_3)
+                                % 4294967296,
+                              l_3 * 2,
+                              {b:=_b
+                               || len:=2 + l_3 * 2}
+                                value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+   normal_Body(l_3,
+               l_3 * 2,
+               {b:=_b || len:=2 + l_3 * 2}
+                 value(footprintB))
+ = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ _j = l_3,
+ _i = l_3 * 2,
+ quotient_0 = 0,
+ quotient_1 = 0,
+ quotient_2 = -1,
+ quotient_3 = -1,
+ l_3 >= 0,
+ l_3 <= 1073741822,
+ l_1 = 1 + l_3,
+ _b.length = 1 + l_3,
+ _len = 2 + l_3 * 2,
+ len <= 2147483647,
+ len >= -2147483648,
+ j = l_2,
+ i = l_2 * 2,
+ l_0 >= 1,
+ j >= 0,
+ j <= -1 + l_0,
+ l_0 <= 2147483647,
+ b.length = l_0,
+ len = l_0 * 2,
+ len <= 2147483647,
+ len >= -2147483648,
+ j = l_5,
+ i = l_5 * 2,
+ l_4 >= 1,
+ j >= 0,
+ j <= -1 + l_4,
+ l_4 <= 2147483647,
+ b.length = l_4,
+ len = l_4 * 2
+==>
+ _Q(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_Body(frameB:=
+                                                               l_3,
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    +   l_3
+                                                                      * 2)
+                                                                 % 4294967296,
+                                                               {b:=_b
+                                                                || len:=  2
+                                                                        +   l_3
+                                                                          * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                         l_3,
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              +   l_3
+                                                                                * 2)
+                                                                           % 4294967296,
+                                                                         {b:=_b
+                                                                          || len:=  2
+                                                                                  +   l_3
+                                                                                    * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(FALSE)),
+              seqSingleton(2 + l_3 * 2))),
+ _P(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                            seqSingleton(null)),
+                                  seqSingleton({U_Body(frameB:=
+                                                                 -2147483648
+                                                               +   (  2147483648
+                                                                    + l_3)
+                                                                 % 4294967296,
+                                                                 l_3
+                                                               * 2,
+                                                               {b:=_b
+                                                                || len:=  2
+                                                                        +   l_3
+                                                                          * 2}
+                                                                 value(footprintB))
+                                                || b:=_b
+                                                || heap:={U_Body(frameB:=
+                                                                           -2147483648
+                                                                         +   (  2147483648
+                                                                              + l_3)
+                                                                           % 4294967296,
+                                                                           l_3
+                                                                         * 2,
+                                                                         {b:=_b
+                                                                          || len:=  2
+                                                                                  +   l_3
+                                                                                    * 2}
+                                                                           value(footprintB))}
+                                                           heap}
+                                                 value(relevant))),
+                        seqSingleton(FALSE)),
+              seqSingleton(2 + l_3 * 2))),
+ throwsB(l_3,
+         l_3 * 2,
+         {b:=_b || len:=2 + l_3 * 2}value(footprintB)),
+   throwsExc_Body(l_3,
+                  l_3 * 2,
+                  {b:=_b || len:=2 + l_3 * 2}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(l_3,
+                l_3 * 2,
+                {b:=_b || len:=2 + l_3 * 2}
+                  value(footprintB))
+ = TRUE,
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ b = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ b = null,
+ _b = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+

@@ -1,0 +1,66 @@
+[
+ {
+  "file": "C2-main-even.aer",
+  "cat": "C2",
+  "kind": "variant",
+  "title": "C2 whole loops under the document's condition (len >= 0, even, b.length == len / 2)",
+  "why": "len == 2*b.length (the first disjunct of the weak condition)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C1-N1-counter-observed.aer",
+  "cat": "C1",
+  "kind": "neg",
+  "title": "C1 whole loops with the counter compared after the loop",
+  "why": "counter i observed: differs after an exception (i++ ran before the body)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C1-N2-body-reassigns-array.aer",
+  "cat": "C1",
+  "kind": "neg",
+  "title": "C1 whole loops; the body may reassign the array variable a",
+  "why": "drops \\disjoint(frameB, a)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C1-N3-body-writes-counter.aer",
+  "cat": "C1",
+  "kind": "neg",
+  "title": "C1 whole loops; the body may assign the counter i",
+  "why": "drops \\disjoint(frameB, i)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-N-floor-odd.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "C2 whole loops with len == 2*b.length + 1",
+  "why": "weak condition replaced by len == 2*b.length + 1",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-N-max-odd.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "C2 whole loops with len == 2*b.length - 1 without len < MAX_VALUE",
+  "why": "weak condition replaced by len == 2*b.length - 1 without len < MAX_VALUE",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-N-mismatch.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "C2 whole loops with len == 2*b.length + 2",
+  "why": "weak condition replaced by len == 2*b.length + 2",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-N4-body-reassigns-b.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "C2 whole loops; the body may reassign the array variable b",
+  "why": "drops \\disjoint(frameB, b)",
+  "expect": "OPEN"
+ }
+]

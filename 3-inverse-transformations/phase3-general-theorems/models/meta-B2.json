@@ -1,0 +1,42 @@
+[
+ {
+  "file": "B2-main.aer",
+  "cat": "B2",
+  "kind": "main",
+  "title": "B2 main theorem: inline computation vs call of a non-overridable helper with the same body",
+  "why": "helper is private/static (no dynamic dispatch); argument is a local (evaluated once in both); helper body = the inline computation, including side effects and exceptions",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B2-N1-helper-body-differs.aer",
+  "cat": "B2",
+  "kind": "neg",
+  "title": "the helper computes something else (e.g. isNotBlank instead of isNotEmpty)",
+  "why": "helper body uses a different abstract computation E2",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B2-N2-helper-extra-side-effect.aer",
+  "cat": "B2",
+  "kind": "neg",
+  "title": "the helper has an additional side effect (logging, caching, statistics)",
+  "why": "helper body = E; X with X writing frameX (observable)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B2-N3-helper-swallows-exception.aer",
+  "cat": "B2",
+  "kind": "neg",
+  "title": "the helper handles exceptions differently (e.g. null-safe helper vs. inline s.length())",
+  "why": "helper body = try { E } catch (Throwable t) { res = false; }",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B2-case11-isNotEmpty-concrete.aer",
+  "cat": "B2",
+  "kind": "main",
+  "title": "Concrete: s != null && !s.isEmpty()  vs  isNotEmpty(s) with Dubbo's StringUtils.isNotEmpty/isEmpty bodies",
+  "why": "concrete helper bodies (Dubbo StringUtils); String.isEmpty is a library call",
+  "expect": "CLOSED"
+ }
+]

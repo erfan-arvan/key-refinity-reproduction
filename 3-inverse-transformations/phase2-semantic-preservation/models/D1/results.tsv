@@ -1,0 +1,10 @@
+D1-case3-N1-no-toArray-contract	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5485   OPEN GOALS 1   TIME 96.391s 
+D1-case3-N2-collection-grows	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5696   OPEN GOALS 1   TIME 116.41s 
+D1-case3-N3-size-changes-collection	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5676   OPEN GOALS 1   TIME 126.5s 
+D1-case3-W-may-shrink	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5739   OPEN GOALS 0   TIME 117.12s 
+D1-case3-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5747   OPEN GOALS 0   TIME 99.178s 
+D1-order-N1-R-changes-size-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5149   OPEN GOALS 4   TIME 28.261s 
+D1-order-N2-both-may-throw	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6618   OPEN GOALS 2   TIME 31.362s 
+D1-order-N3-size-throws-after-R-effect	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6429   OPEN GOALS 1   TIME 42.202s 
+D1-order-N4-size-effect-R-throws	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6258   OPEN GOALS 1   TIME 50.721s 
+D1-order-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5646   OPEN GOALS 0   TIME 48.265s 

@@ -1,0 +1,10 @@
+B1G-eq-all-int	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5875   OPEN GOALS 0   TIME 54.659s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-ge-no-overflow	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   6032   OPEN GOALS 0   TIME 56.824s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-ge-unrestricted	INTRULES intRules:javaSemantics RESULT  OPEN NODES   9491   OPEN GOALS 18   TIME 83.314s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-gt-no-overflow	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5996   OPEN GOALS 0   TIME 55.655s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-gt-unrestricted	INTRULES intRules:javaSemantics RESULT  OPEN NODES   9528   OPEN GOALS 18   TIME 79.574s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-le-no-overflow	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   6040   OPEN GOALS 0   TIME 56.328s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-le-unrestricted	INTRULES intRules:javaSemantics RESULT  OPEN NODES   9516   OPEN GOALS 18   TIME 84.491s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-lt-no-overflow	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   6038   OPEN GOALS 0   TIME 46.806s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-lt-unrestricted	INTRULES intRules:javaSemantics RESULT  OPEN NODES   9511   OPEN GOALS 18   TIME 71.212s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-ne-all-int	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5899   OPEN GOALS 0   TIME 41.891s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none

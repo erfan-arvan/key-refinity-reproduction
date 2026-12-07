@@ -1,0 +1,31 @@
+---- open goal 1 ----
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(o_7)),
+              seqSingleton(_r))),
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(o_3)),
+              seqSingleton(_r))),
+   java.lang.NullPointerException::exactInstance(o_7)
+ = TRUE,
+   java.lang.NullPointerException::exactInstance(o_3)
+ = TRUE,
+ _a = null,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(o_7)),
+              seqSingleton(_r))),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(o_3)),
+              seqSingleton(_r))),
+ o_7.<created> = TRUE,
+ o_7 = null,
+ o_3.<created> = TRUE,
+ o_3 = null,
+ _objUnderTest = null
+ 
+

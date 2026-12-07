@@ -1,0 +1,9 @@
+D1-case3-N1-no-toArray-contract	CRASH/TIMEOUT: Exception in thread "main" java.lang.StackOverflowError 
+D1-case3-N2-collection-grows	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6051   OPEN GOALS 18   TIME 134.453s 
+D1-case3-N3-size-changes-collection	CRASH/TIMEOUT: Exception in thread "main" java.lang.StackOverflowError 
+D1-case3-W-may-shrink	CRASH/TIMEOUT: Exception in thread "main" java.lang.StackOverflowError 
+D1-case3-main	CRASH/TIMEOUT: Exception in thread "main" java.lang.StackOverflowError 
+D1-order-N1-R-changes-size-inputs	CRASH/TIMEOUT: Exception in thread "main" java.lang.StackOverflowError 
+D1-order-N1-R-changes-size-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   11249   OPEN GOALS 41   TIME 213.935s 
+D1-order-N2-both-may-throw	CRASH/TIMEOUT: Exception in thread "main" java.lang.StackOverflowError 
+D1-order-main	CRASH/TIMEOUT: Exception in thread "main" java.lang.StackOverflowError 

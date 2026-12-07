@@ -1,0 +1,5 @@
+B2-N1-helper-body-differs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   11608   OPEN GOALS 49   TIME 87.778s 
+B2-N2-helper-extra-side-effect	INTRULES intRules:javaSemantics RESULT  OPEN NODES   11247   OPEN GOALS 36   TIME 132.413s 
+B2-N3-helper-swallows-exception	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6133   OPEN GOALS 21   TIME 28.658s 
+B2-case11-isNotEmpty-concrete	INTRULES intRules:javaSemantics RESULT  OPEN NODES   1902   OPEN GOALS 1   TIME 14.654s 
+B2-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5488   OPEN GOALS 18   TIME 32.905s 

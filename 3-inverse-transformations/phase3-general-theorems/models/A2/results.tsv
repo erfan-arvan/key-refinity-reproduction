@@ -1,0 +1,8 @@
+A2-N1-e-writes-own-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8322   OPEN GOALS 12   TIME 441.524s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-N2-A-writes-e-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7830   OPEN GOALS 12   TIME 278.925s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-N3-guard-writes-e-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8324   OPEN GOALS 12   TIME 220.628s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-N4-e-effects-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7177   OPEN GOALS 9   TIME 136.258s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-N5-A-reassigns-v	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7701   OPEN GOALS 9   TIME 171.128s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   6192   OPEN GOALS 0   TIME 66.642s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-W-idempotent-effects	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7652   OPEN GOALS 9   TIME 151.657s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A2-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6555   OPEN GOALS 3   TIME 108.821s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none

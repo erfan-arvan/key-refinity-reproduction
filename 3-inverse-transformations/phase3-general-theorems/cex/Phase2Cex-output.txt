@@ -1,0 +1,190 @@
+A2-N1-e-writes-own-footprint               DIFFERENT
+    e = it.next(): v = it.next(); if (v != null) use(v)  ->  use(it.next())
+    before: returns 1
+    after : returns 2
+A2-N2-A-writes-e-footprint                 DIFFERENT
+    v = map.get(k); if (v != null) { <other thread removes k>; use(v) }  ->  use(map.get(k))
+    before: returns 8
+    after : throws NullPointerException
+A2-N3-guard-writes-e-footprint             DIFFERENT
+    v = list.size(); if (v > 0 && list.add("x")) use(v)  ->  use(list.size())
+    before: returns 1
+    after : returns 2
+A2-N4-e-effects-observable                 DIFFERENT
+    e = lookup() which records each call; observable: number of calls
+    before: returns 1
+    after : returns 2
+A2-N5-A-reassigns-v                        DIFFERENT
+    v = map.get(k); if (v != null) { v = 0; use(v) }  ->  ... use(map.get(k))
+    before: returns 0
+    after : returns 7
+A-fresh-object-mutated                     DIFFERENT
+    p = src.clone(); p[0] = 9; use(p[0])  ->  src.clone()[0] = 9; use(src.clone()[0])
+    before: returns 9
+    after : returns 1
+A-fresh-object-identity                    DIFFERENT
+    p = src.clone(); return p == p  ->  src.clone() == src.clone()
+    before: returns true
+    after : returns false
+A-fresh-object-content-only (Case 7)       same
+    p = src.clone(); p.length == 2 && p[0] == 1  ->  src.clone().length == 2 && src.clone()[0] == 1
+    before: returns true
+    after : returns true
+A1-N4-v-still-read-later                   DIFFERENT
+    String name = m.getName(); ... ; return name   (name also a field)  ->  return name resolves to the field
+    before: returns local
+    after : returns field
+A3-N1-Mid-reassigns-x                      DIFFERENT
+    int len = s.length(); len = 0; if (s.length() > 1) ...  ->  if (len > 1) ...
+    before: returns true
+    after : returns false
+A3-N2-Mid-writes-e-footprint               DIFFERENT
+    int len = sb.length(); sb.append("xy"); if (sb.length() > 1) ...  ->  if (len > 1)
+    before: returns true
+    after : returns false
+A3-N3-e-writes-own-footprint               DIFFERENT
+    x = it.next(); ...; g = it.next()  ->  g = x
+    before: returns 2
+    after : returns 1
+A3-N4-e-effects-observable                 DIFFERENT
+    x = e(); ...; g = e()  ->  g = x, with e() recording each call
+    before: returns 2
+    after : returns 1
+B1-lt-all-int x=-2147483648 y=1            DIFFERENT
+    x lt y  vs  (x - y) lt 0
+    before: returns true
+    after : returns false
+B1-lt-all-int x=2147483647 y=-1            DIFFERENT
+    x lt y  vs  (x - y) lt 0
+    before: returns false
+    after : returns true
+B1-le-all-int x=-2147483648 y=1            DIFFERENT
+    x le y  vs  (x - y) le 0
+    before: returns true
+    after : returns false
+B1-le-all-int x=2147483647 y=-1            DIFFERENT
+    x le y  vs  (x - y) le 0
+    before: returns false
+    after : returns true
+B1-gt-all-int x=-2147483648 y=1            DIFFERENT
+    x gt y  vs  (x - y) gt 0
+    before: returns false
+    after : returns true
+B1-gt-all-int x=2147483647 y=-1            DIFFERENT
+    x gt y  vs  (x - y) gt 0
+    before: returns true
+    after : returns false
+B1-ge-all-int x=-2147483648 y=1            DIFFERENT
+    x ge y  vs  (x - y) ge 0
+    before: returns false
+    after : returns true
+B1-ge-all-int x=2147483647 y=-1            DIFFERENT
+    x ge y  vs  (x - y) ge 0
+    before: returns true
+    after : returns false
+B2-N1-helper-body-differs                  DIFFERENT
+    s != null && !s.isEmpty()  ->  isNotBlank(s)   (s = "  ")
+    before: returns true
+    after : returns false
+B2-N2-helper-extra-side-effect             DIFFERENT
+    s != null && !s.isEmpty()  ->  isNotEmptyLogged(s); observable: call counter
+    before: returns true/0
+    after : returns true/1
+B2-N3-helper-swallows-exception            DIFFERENT
+    s.length() == 0  ->  nullSafeLength(s) == 0   (s = null)
+    before: throws NullPointerException
+    after : returns true
+B2-dispatch-overridden-helper              DIFFERENT
+    inline s != null && !s.isEmpty()  ->  util.nonEmpty(s), util is a subclass overriding nonEmpty (s = "a")
+    before: returns true
+    after : returns false
+B2-argument-evaluated-twice                DIFFERENT
+    next() != null && !next().isEmpty()  ->  isNotEmpty(next())
+    before: returns false
+    after : returns true
+B3-N1-contract-broken                      DIFFERENT
+    i = s.lastIndexOf(':'); if (i >= 0) ...  ->  if (s.contains("::")) ...   (s = "a:b")
+    before: returns a
+    after : returns none
+B3-N2-f-throws-on-else-path                DIFFERENT
+    i = Integer.parseInt(s); if (i >= 0) A else B  ->  if (s.matches("[0-9]+")) { i = parseInt(s); A } else B   (s = "x")
+    before: throws NumberFormatException
+    after : returns B
+B3-N3-f-effects-observable                 DIFFERENT
+    f records each call; on the else path f is no longer evaluated
+    before: returns B1
+    after : returns B0
+B3-N4-Q-effect-observable                  DIFFERENT
+    new guard Q records each call
+    before: returns A0
+    after : returns A1
+B3-N5-Q-changes-f-inputs                   DIFFERENT
+    i = list.lastIndexOf(":"); if (i >= 0) use(i)  ->  if (list.remove(":")) { i = list.lastIndexOf(":"); use(i) }
+    before: returns A1
+    after : returns A-1
+B3-N6-i-used-on-else-path                  DIFFERENT
+    i is a variable declared earlier and read after the if
+    before: returns -1
+    after : returns -7
+B3-case1-N1-p-effect-observable            DIFFERENT
+    isEmpty(pattern) records each call (now evaluated twice)
+    before: returns true/1
+    after : returns false/2
+B3-case1-N2-v-changes-p-inputs             DIFFERENT
+    p = (sbP.length() == 0); evaluating v appends to sbP (p is re-evaluated after v)
+    before: returns false
+    after : returns true
+C1-N1-counter-observed-body-throws         DIFFERENT
+    for (i...) b[i] = f(a[i]) vs for (e : a) b[i++] = f(e); f throws at "b"; i read in the handler
+    before: returns i=1
+    after : returns i=2
+C1-N2-body-writes-array-variable           DIFFERENT
+    the body reassigns the traversed array variable
+    before: returns a
+    after : returns abc
+C1-N3-body-writes-counter                  DIFFERENT
+    the body assigns the counter
+    before: returns ac
+    after : returns abc
+C2-N1-length-odd len=5                     DIFFERENT
+    for (j < b.length) b[j] = d(j << 1)  vs  for (i < len; i += 2) b[i >>> 1] = d(i), b = new byte[len >>> 1]
+    before: returns [0, 2]
+    after : throws ArrayIndexOutOfBoundsException
+C2-N2-size-mismatch                        DIFFERENT
+    b allocated with length / 2 + 1 elements (len = 4)
+    before: returns [1, 3, 5]
+    after : returns [1, 3, 0]
+C2-N4-body-reassigns-b                     DIFFERENT
+    the body reassigns b (the direct loop's bound changes)
+    before: returns [1, 0]
+    after : throws ArrayIndexOutOfBoundsException
+D1-case3-N1-no-toArray-contract            DIFFERENT
+    list = set.toArray(new String[n]); list[0] = "Z" observable via the returned array vs the allocated one
+    before: returns [a]
+    after : returns [null]
+D1-case3-N2-collection-grows               DIFFERENT
+    the collection grows between size() and toArray
+    before: returns [a, late]
+    after : returns [null]
+D1-case3-N3-size-changes-collection        DIFFERENT
+    size() adds an element
+    before: returns [a, s1]
+    after : returns [null]
+D1-order-N1-R-changes-size-inputs          DIFFERENT
+    getSet().toArray(new String[set.size()]) where getSet() removes an element
+    before: returns []
+    after : returns [null]
+D1-order-N2-both-may-throw                 DIFFERENT
+    receiver expression throws IllegalStateException, size() throws UnsupportedOperationException
+    before: throws IllegalStateException
+    after : throws UnsupportedOperationException
+D1-order-N3-size-throws-after-R-effect     DIFFERENT
+    receiver expression logs, then size() throws NullPointerException (collection null)
+    before: returns NullPointerException log=[R]
+    after : returns NullPointerException log=[]
+D1-order-N4-size-effect-R-throws           DIFFERENT
+    size() counts its calls, receiver expression throws
+    before: returns IllegalStateException calls=0
+    after : returns IllegalStateException calls=1
+
+DIFFERENT: 46   same: 1

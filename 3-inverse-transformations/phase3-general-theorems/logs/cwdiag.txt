@@ -1,0 +1,2 @@
+C1W-main-src-unmodified	POSTRULES mod_axiom applied 47 INTRULES intRules:javaSemantics RESULT  OPEN NODES   16265   OPEN GOALS 210   TIME 115.456s 	TMO=1500 MAXSTEPS=8000 INTRULES=java POSTRULES=mod_axiom
+C2W-main-weak	POSTRULES mod_axiom applied 548 INTRULES intRules:javaSemantics RESULT  OPEN NODES   32660   OPEN GOALS 86   TIME 225.681s 	TMO=1500 MAXSTEPS=8000 INTRULES=java POSTRULES=mod_axiom

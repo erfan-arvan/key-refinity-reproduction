@@ -1,0 +1,186 @@
+[
+ {
+  "file": "A2-main.aer",
+  "cat": "A2",
+  "kind": "main",
+  "title": "A2 main theorem",
+  "why": "locals, no reassignment of v, stability of e's inputs, re-evaluation side effects unobservable; e, C, A, B may throw / return",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "A2-W-idempotent-effects.aer",
+  "cat": "A2",
+  "kind": "variant",
+  "title": "Weaker: e's side effects observable but idempotent (nothing else writes frameE between the evaluations)",
+  "why": "replaces 'unobservable effects' by 'C and A do not write frameE'",
+  "expect": "?"
+ },
+ {
+  "file": "A2-N1-e-writes-own-footprint.aer",
+  "cat": "A2",
+  "kind": "neg",
+  "title": "e modifies its own inputs (e.g. it.next(), counter.incrementAndGet(), a call that allocates)",
+  "why": "drops \\disjoint(frameE, footprintE)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A2-N2-A-writes-e-footprint.aer",
+  "cat": "A2",
+  "kind": "neg",
+  "title": "code between the evaluations changes e's inputs (e.g. map.put(k, ...), or another thread)",
+  "why": "drops \\disjoint(frameA, footprintE)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A2-N3-guard-writes-e-footprint.aer",
+  "cat": "A2",
+  "kind": "neg",
+  "title": "the guard changes e's inputs",
+  "why": "drops \\disjoint(frameC, footprintE)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A2-N4-e-effects-observable.aer",
+  "cat": "A2",
+  "kind": "neg",
+  "title": "e's side effects are observable and may be clobbered (no unobservability, no idempotence condition)",
+  "why": "drops \\disjoint(frameE, relevant) and \\disjoint(frameE, footprintB)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A2-N5-A-reassigns-v.aer",
+  "cat": "A2",
+  "kind": "neg",
+  "title": "the local v is reassigned between the check and the use",
+  "why": "drops \\disjoint(v, frameA)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A1-main.aer",
+  "cat": "A1",
+  "kind": "main",
+  "title": "A1 main theorem",
+  "why": "every occurrence of v replaced (v dead), stability of e's inputs, re-evaluation effects unobservable",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "A1-W-idempotent-effects.aer",
+  "cat": "A1",
+  "kind": "variant",
+  "title": "Weaker: e's side effects observable but idempotent",
+  "why": "replaces unobservability by 'C and A do not write frameE'",
+  "expect": "?"
+ },
+ {
+  "file": "A1-N1-e-writes-own-footprint.aer",
+  "cat": "A1",
+  "kind": "neg",
+  "title": "e modifies its own inputs",
+  "why": "drops \\disjoint(frameE, footprintE)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A1-N2-A-writes-e-footprint.aer",
+  "cat": "A1",
+  "kind": "neg",
+  "title": "receiver/arguments change between the evaluations (other code or another thread)",
+  "why": "drops \\disjoint(frameA, footprintE)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A1-N3-e-effects-observable.aer",
+  "cat": "A1",
+  "kind": "neg",
+  "title": "e's side effects observable",
+  "why": "drops unobservability",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A1-N4-v-still-read-later.aer",
+  "cat": "A1",
+  "kind": "neg",
+  "title": "an occurrence of v is left (B still reads v) but its definition is removed",
+  "why": "drops \\disjoint(v, footprintB)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A3-main.aer",
+  "cat": "A3",
+  "kind": "main",
+  "title": "A3 main theorem (stored value reused at a later check; Case 14 shape)",
+  "why": "x not reassigned, Mid does not change e's inputs, e does not change its own inputs, effects of the removed evaluation unobservable",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "A3-W-idempotent-effects.aer",
+  "cat": "A3",
+  "kind": "variant",
+  "title": "Weaker: effects of the removed evaluation observable but idempotent",
+  "why": "replaces unobservability by \\disjoint(frameE, frameMid)",
+  "expect": "?"
+ },
+ {
+  "file": "A3-N1-Mid-reassigns-x.aer",
+  "cat": "A3",
+  "kind": "neg",
+  "title": "the stored local is reassigned in between (e.g. hostLen = ...)",
+  "why": "drops \\disjoint(x, frameMid)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A3-N2-Mid-writes-e-footprint.aer",
+  "cat": "A3",
+  "kind": "neg",
+  "title": "the receiver or arguments change in between (e.g. host = other; list.add(...))",
+  "why": "drops \\disjoint(frameMid, footprintE)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A3-N3-e-writes-own-footprint.aer",
+  "cat": "A3",
+  "kind": "neg",
+  "title": "e modifies its own inputs",
+  "why": "drops \\disjoint(frameE, footprintE)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A3-N4-e-effects-observable.aer",
+  "cat": "A3",
+  "kind": "neg",
+  "title": "the removed evaluation had observable side effects",
+  "why": "drops unobservability",
+  "expect": "OPEN"
+ },
+ {
+  "file": "A3-fresh-local-at-use.aer",
+  "cat": "A3",
+  "kind": "variant",
+  "title": "A3 with a fresh local introduced right at the use (doc example: int len = s.length(); if (len > 1) ...)",
+  "why": "len fresh and dead elsewhere; no other condition",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "A2-S-side-effect-free.aer",
+  "cat": "A2",
+  "kind": "variant",
+  "title": "Stronger assumption: e is side-effect free (may read the heap and throw)",
+  "why": "e assignable \\nothing; C and A do not change e's inputs; v not reassigned",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "A1-S-side-effect-free.aer",
+  "cat": "A1",
+  "kind": "variant",
+  "title": "Stronger assumption: e is side-effect free (may read the heap and throw)",
+  "why": "e assignable \\nothing; C and A do not change e's inputs; v dead",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "A3-S-side-effect-free.aer",
+  "cat": "A3",
+  "kind": "variant",
+  "title": "Stronger assumption: e is side-effect free (may read the heap and throw)",
+  "why": "e assignable \\nothing; Mid does not change e's inputs; x not reassigned",
+  "expect": "CLOSED"
+ }
+]

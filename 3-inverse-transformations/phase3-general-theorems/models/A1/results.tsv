@@ -1,0 +1,7 @@
+A1-N1-e-writes-own-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8561   OPEN GOALS 12   TIME 457.073s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-N2-A-writes-e-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8118   OPEN GOALS 12   TIME 256.169s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-N3-e-effects-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7822   OPEN GOALS 9   TIME 152.643s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-N4-v-still-read-later	CRASH/TIMEOUT: Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.AbstractExpression@473c491 <de.uka.ilkd.key.java.recoderext.AbstractExpression> Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.Abstra	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   6431   OPEN GOALS 0   TIME 68.984s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-W-idempotent-effects	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7845   OPEN GOALS 9   TIME 156.667s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A1-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7424   OPEN GOALS 3   TIME 137.726s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none

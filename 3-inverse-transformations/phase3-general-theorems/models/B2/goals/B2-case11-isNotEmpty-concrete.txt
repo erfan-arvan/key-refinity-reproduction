@@ -1,0 +1,85 @@
+---- open goal 1 ----
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _s = null,
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(b), frameT),
+ pvElementOf(PV(b), frameF),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameT),
+ pvElementOf(PV(exc), frameT),
+ pvElementOf(PV(result), footprintT),
+ pvElementOf(PV(exc), footprintT),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ _objUnderTest = null,
+ {result:=null || exc:=null || s:=_s || b:=_b}
+   \<{try {method-frame(result->result, source=left(java.lang.String, boolean)@Problem,this=_objUnderTest)
+       : { { {
+               o_4=s.isEmpty()@java.lang.String;
+             }
+             v_2=o_4;
+             b=!v_2;
+           }
+             if (b) {
+                 \abstract_statement T;
+           }
+           else  {
+                 \abstract_statement F;
+           }
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_P(seqConcat(seqConcat(seqSingleton(result),
+                                 seqSingleton(exc)),
+                       seqSingleton(value(relevant)))),
+ {result:=null
+  || exc:=null
+  || s:=_s
+  || b:=_b
+  || str_1:=_s}
+   \<{try {method-frame(result->result, source=right(java.lang.String, boolean)@Problem,this=_objUnderTest)
+       : { {method-frame(result->o, source=isNotEmpty(java.lang.String)@Problem)
+           : { {method-frame(result->o_2, source=isEmpty(java.lang.String)@Problem)
+               : { { {
+                       o_5=str_1.isEmpty()@java.lang.String;
+                     }
+                     o_3=o_5;
+                   }
+                   return  o_3;
+                 }
+               }
+               v_1=o_2;
+               o_1=!v_1;
+               return  o_1;
+             }
+           }
+           b=o;
+             if (b) {
+                 \abstract_statement T;
+           }
+           else  {
+                 \abstract_statement F;
+           }
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_Q(seqConcat(seqConcat(seqSingleton(result),
+                                 seqSingleton(exc)),
+                       seqSingleton(value(relevant))))
+ 
+

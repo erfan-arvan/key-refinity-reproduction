@@ -1,0 +1,6 @@
+CONTRACT B1Exact[B1Exact::ne(int,int)].JML normal_behavior operation contract.0	INTRULES intRules:javaSemantics	RESULT CLOSED (proved)	NODES 481	OPEN GOALS 0	TIME 2.415s
+CONTRACT B1Exact[B1Exact::eq(int,int)].JML normal_behavior operation contract.0	INTRULES intRules:javaSemantics	RESULT CLOSED (proved)	NODES 477	OPEN GOALS 0	TIME 1.226s
+CONTRACT B1Exact[B1Exact::ge(int,int)].JML normal_behavior operation contract.0	INTRULES intRules:javaSemantics	RESULT CLOSED (proved)	NODES 768	OPEN GOALS 0	TIME 1.628s
+CONTRACT B1Exact[B1Exact::gt(int,int)].JML normal_behavior operation contract.0	INTRULES intRules:javaSemantics	RESULT CLOSED (proved)	NODES 774	OPEN GOALS 0	TIME 1.212s
+CONTRACT B1Exact[B1Exact::le(int,int)].JML normal_behavior operation contract.0	INTRULES intRules:javaSemantics	RESULT CLOSED (proved)	NODES 723	OPEN GOALS 0	TIME 1.119s
+CONTRACT B1Exact[B1Exact::lt(int,int)].JML normal_behavior operation contract.0	INTRULES intRules:javaSemantics	RESULT CLOSED (proved)	NODES 725	OPEN GOALS 0	TIME 1.009s

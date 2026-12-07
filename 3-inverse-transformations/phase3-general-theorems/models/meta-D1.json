@@ -1,0 +1,82 @@
+[
+ {
+  "file": "D1-case3-main.aer",
+  "cat": "D1",
+  "kind": "main",
+  "title": "toArray(new T[size()]) result vs. the pre-allocated array (Case 3)",
+  "why": "Collection contract: size() >= 0 and toArray(a) returns a when the collection fits; size() and toArray do not change the collection; nothing in between (code or other threads) changes it",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "D1-case3-W-may-shrink.aer",
+  "cat": "D1",
+  "kind": "variant",
+  "title": "Weaker: the collection may change in between, as long as it does not grow beyond the allocated length",
+  "why": "Intf may write the collection's size but ensures csz <= n",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "D1-case3-N1-no-toArray-contract.aer",
+  "cat": "D1",
+  "kind": "neg",
+  "title": "a collection whose toArray(a) does not return a although it fits (contract violated)",
+  "why": "toArray has no contract",
+  "expect": "OPEN"
+ },
+ {
+  "file": "D1-case3-N2-collection-grows.aer",
+  "cat": "D1",
+  "kind": "neg",
+  "title": "the collection grows between size() and toArray (another thread, or code in between)",
+  "why": "drops \\disjoint(csz, frameI)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "D1-case3-N3-size-changes-collection.aer",
+  "cat": "D1",
+  "kind": "neg",
+  "title": "size() does not report the size the collection has afterwards (e.g. size() itself adds elements)",
+  "why": "size() contract weakened to n >= 0 and size() may write csz",
+  "expect": "OPEN"
+ },
+ {
+  "file": "D1-order-main.aer",
+  "cat": "D1",
+  "kind": "main",
+  "title": "Array argument created inline vs. in a separate statement before the call (Case 13), receiver given by an expression R",
+  "why": "size() is side-effect free and does not throw, and its result is >= 0 (Collection contract); R does not change size()'s inputs; R may throw and have side effects. If R is a local variable (Cases 3, 13) the R conditions hold trivially",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "D1-order-N1-R-changes-size-inputs.aer",
+  "cat": "D1",
+  "kind": "neg",
+  "title": "evaluating the receiver expression changes what size() reads (e.g. getSet() refills the set)",
+  "why": "drops \\disjoint(frameR, footprintS)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "D1-order-N2-both-may-throw.aer",
+  "cat": "D1",
+  "kind": "neg",
+  "title": "receiver expression and size() may both throw (different exception first)",
+  "why": "size() may throw; drops the \\mutex",
+  "expect": "OPEN"
+ },
+ {
+  "file": "D1-order-N3-size-throws-after-R-effect.aer",
+  "cat": "D1",
+  "kind": "neg",
+  "title": "size() may throw (e.g. NullPointerException on a null collection) and R has an observable side effect",
+  "why": "size() may throw (R and size() still never both throw)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "D1-order-N4-size-effect-R-throws.aer",
+  "cat": "D1",
+  "kind": "neg",
+  "title": "size() has an observable side effect and R may throw",
+  "why": "size() writes frameS",
+  "expect": "OPEN"
+ }
+]

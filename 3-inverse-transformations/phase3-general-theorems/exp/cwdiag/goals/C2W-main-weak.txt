@@ -1,0 +1,3663 @@
+---- open goal 1 ----
+ j_0 <= -5 + l_0,
+ l_0 <= 2147483644,
+ l_0 <= -4 + l_1,
+ j_0 <= 2147483644,
+ j_0 <= -4 + l_1,
+ st(1 + j_0).length >= 0,
+    stepF(st(j_0),
+          j_0,
+          quotient_2 * -4294967296 + j_0 * 2).length
+ >= 0,
+ quotient_2 * 2147483648 >= -1073741822 + l_2,
+ l_2 <= 2147483638,
+ l_1 >= 9 + l_2,
+   -1073741822 + 3221225464 + l_2 + l_2 * -1 >= 0
+ | quotient_2 * 2147483648 >= -3221225464 + l_2,
+ l_0 >= 6 + l_2,
+ j_0 >= 1 + l_2,
+ quotient_2 * 2147483648 >= -1073741822 + l_3,
+ l_3 <= 2147483638,
+ l_1 >= 9 + l_3,
+ l_0 >= 6 + l_3,
+ j_0 >= 1 + l_3,
+ (2147483647 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_5 = 0,
+ (-2147483647 + j_0) / 4294967296 = -1,
+ l_3 >= 1073741824,
+ l_2 >= 1073741824,
+ l_1 >= 1073741824,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+   throwsExc_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ (2147483648 + j_0 * 2) / 4294967296 = quotient_2,
+ quotient_2 <= 1,
+ quotient_2 * 2147483648 <= 1073741816 + l_1,
+ l_0 >= -1073741819 + quotient_2 * 2147483648,
+ j_0 >= -1073741824 + quotient_2 * 2147483648,
+ j_0 <= 1073741823 + quotient_2 * 2147483648,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      j_0,
+                        quotient_2 * -4294967296
+                      + j_0 * 2,
+                      st(j_0),
+                      st(j_0),
+                      {b:=_b
+                       || len:=l_1 * 2
+                       || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_1<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                j_0,
+                                    quotient_2
+                                  * -4294967296
+                                + j_0 * 2,
+                                st(j_0),
+                                st(j_0),
+                                {b:=_b
+                                 || len:=l_1 * 2
+                                 || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   exceptionObject_Body(j_0,
+                          quotient_2 * -4294967296
+                        + j_0 * 2,
+                        st(j_0),
+                        stepF(st(j_0),
+                              j_0,
+                                  quotient_2
+                                * -4294967296
+                              + j_0 * 2),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_1<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  j_0,
+                                      quotient_2
+                                    * -4294967296
+                                  + j_0 * 2,
+                                  st(j_0),
+                                  st(j_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_1<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+   normal_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  l_0,
+                                  l_0 * 2,
+                                  st(l_0),
+                                  st(l_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ throwsB(st(l_0), l_0, l_0 * 2),
+ quotient_4 = 0,
+ (2147483648 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_2 * 2147483648 >= -3221225470 + l_1,
+ l_0 >= -2147483642 + l_1,
+ j_0 >= -2147483647 + l_1,
+ exceptionObject_GhostSetter(st(j_0)) = null,
+ f_U_GhostSetter_0(st(j_0)) = st(j_0),
+ normal_GhostSetter(st(j_0)) = TRUE,
+ quotient_1 = 0,
+ exceptionObject_GhostSetter(st(l_0)) = null,
+ f_U_GhostSetter_0(st(l_0)) = st(l_0),
+ normal_GhostSetter(st(l_0)) = TRUE,
+ quotient_2 >= 0,
+ quotient_3 = -1,
+ l_0 >= 5,
+ j_0 >= 0,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(j_0),
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= j_0),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_0 = 0,
+ jdiv(l_0 * 2, 2) = l_0,
+ i_0 = l_0 * 2,
+ l_0 <= 3221225470 + quotient_2 * 2147483648,
+ j_0 >= -2147483647 + l_0,
+ (2147483648 + l_0) / 4294967296 = 0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(l_0),
+   !throwsB(st(4 + j_0), 4 + j_0, 8 + j_0 * 2)
+ | j_0 >= 2147483644,
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ l_1 <= 2147483647,
+ _b.length = l_1,
+ _len = l_1 * 2,
+ stepF(st(j_0), j_0, j_0 * 2) = st(1 + j_0),
+ stepF(st(0), 0, 0) = st(1),
+ stepF(st(l_0), l_0, l_0 * 2) = st(1 + l_0),
+ stepF(st(l_2), l_2, l_2 * 2) = st(1 + l_2),
+ stepF(st(1 + j_0), 1 + j_0, 2 + j_0 * 2) = st(2 + j_0),
+ stepF(st(l_3), l_3, l_3 * 2) = st(1 + l_3),
+ stepF(st(1), 1, 2) = st(2),
+ stepF(st(1 + l_0), 1 + l_0, 2 + l_0 * 2) = st(2 + l_0),
+ stepF(st(1 + l_3), 1 + l_3, 2 + l_3 * 2) = st(2 + l_3),
+ stepF(st(1 + l_2), 1 + l_2, 2 + l_2 * 2) = st(2 + l_2),
+ stepF(st(2 + j_0), 2 + j_0, 4 + j_0 * 2) = st(3 + j_0),
+ stepF(st(2 + l_0), 2 + l_0, 4 + l_0 * 2) = st(3 + l_0),
+ stepF(st(2 + l_2), 2 + l_2, 4 + l_2 * 2) = st(3 + l_2),
+ stepF(st(2 + l_3), 2 + l_3, 4 + l_3 * 2) = st(3 + l_3),
+ stepF(st(3 + j_0), 3 + j_0, 6 + j_0 * 2) = st(4 + j_0),
+ stepF(st(3 + l_0), 3 + l_0, 6 + l_0 * 2) = st(4 + l_0),
+ stepF(st(3 + l_3), 3 + l_3, 6 + l_3 * 2) = st(4 + l_3),
+ stepF(st(3 + l_2), 3 + l_2, 6 + l_2 * 2) = st(4 + l_2),
+     stepF(st(4 + j_0), 4 + j_0, 8 + j_0 * 2)
+   = st(5 + j_0)
+ | j_0 >= 2147483644
+ | j_0 >= -4 + l_1,
+     stepF(st(4 + l_0), 4 + l_0, 8 + l_0 * 2)
+   = st(5 + l_0)
+ | l_0 >= 2147483644
+ | l_0 >= -4 + l_1,
+ stepF(st(4 + l_2), 4 + l_2, 8 + l_2 * 2) = st(5 + l_2),
+ stepF(st(4 + l_3), 4 + l_3, 8 + l_3 * 2) = st(5 + l_3),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_1),
+ footprintB \cap frameB = {},
+ b.length = l_3,
+ len = l_3 * 2,
+ stepF(st(3), 3, 6) = st(4),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_3),
+ value(frameB) = st(0),
+ b.length = l_2,
+ len = l_2 * 2,
+ stepF(st(2), 2, 4) = st(3),
+ stepF(st(4), 4, 8) = st(5),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_2)
+==>
+ throwsB(st(4), 4, 8),
+ throwsB(st(4 + l_3), 4 + l_3, 8 + l_3 * 2),
+ throwsB(st(4 + l_2), 4 + l_2, 8 + l_2 * 2),
+ throwsB(st(3 + j_0), 3 + j_0, 6 + j_0 * 2),
+ throwsB(st(3 + l_2), 3 + l_2, 6 + l_2 * 2),
+ throwsB(st(3 + l_3), 3 + l_3, 6 + l_3 * 2),
+ throwsB(st(3), 3, 6),
+ throwsB(st(2 + j_0), 2 + j_0, 4 + j_0 * 2),
+ throwsB(st(2 + l_3), 2 + l_3, 4 + l_3 * 2),
+ throwsB(st(2 + l_2), 2 + l_2, 4 + l_2 * 2),
+ throwsB(st(2), 2, 4),
+ throwsB(st(1 + l_2), 1 + l_2, 2 + l_2 * 2),
+ throwsB(st(1 + l_3), 1 + l_3, 2 + l_3 * 2),
+ throwsB(st(1), 1, 2),
+ throwsB(st(l_2), l_2, l_2 * 2),
+ throwsB(st(l_3), l_3, l_3 * 2),
+ throwsB(st(j_0), j_0, j_0 * 2),
+ throwsB(st(1 + j_0), 1 + j_0, 2 + j_0 * 2),
+ throwsB(st(0), 0, 0),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+ throwsB(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   throwsExc_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   normal_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   exceptionObject_Body(l_0,
+                        l_0 * 2,
+                        st(l_0),
+                        {U_anon_LOOP(hasTo(frameB):=
+                                                    value({}))
+                         || U_Body(frameB:=
+                                           l_0,
+                                           l_0 * 2,
+                                           st(l_0),
+                                           st(l_0),
+                                           {b:=_b
+                                            || len:=  l_1
+                                                    * 2
+                                            || heap:=heap}
+                                             value(footprintB))
+                         || heap:={heap:=heap[anon(frameB,
+                                                   anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                   || U_Body(frameB:=
+                                                     l_0,
+                                                       l_0
+                                                     * 2,
+                                                     st(l_0),
+                                                     st(l_0),
+                                                     {b:=_b
+                                                      || len:=  l_1
+                                                              * 2
+                                                      || heap:=heap}
+                                                       value(footprintB))}
+                                    heap}
+                          value(frameB),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+   returns_Body(j_0,
+                quotient_2 * -4294967296 + j_0 * 2,
+                st(j_0),
+                st(j_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(l_0,
+                l_0 * 2,
+                st(l_0),
+                st(l_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ returns_GhostSetter(st(j_0)) = TRUE,
+ throwsExc_GhostSetter(st(j_0)) = TRUE,
+ breaks_GhostSetter(st(j_0)) = TRUE,
+ continues_GhostSetter(st(j_0)) = TRUE,
+ returns_GhostSetter(st(l_0)) = TRUE,
+ throwsExc_GhostSetter(st(l_0)) = TRUE,
+ breaks_GhostSetter(st(l_0)) = TRUE,
+ continues_GhostSetter(st(l_0)) = TRUE,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ b = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ _b = null,
+ b = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2).length
+ = st(1 + j_0).length
+ 
+
+---- open goal 2 ----
+ l_0 <= 2147483644,
+ l_0 <= -4 + l_1,
+ j_0 <= 2147483644,
+ j_0 <= -4 + l_1,
+ j_0 <= -4 + l_0,
+ st(1 + j_0).length >= 0,
+    stepF(st(j_0),
+          j_0,
+          quotient_2 * -4294967296 + j_0 * 2).length
+ >= 0,
+ quotient_2 * 2147483648 >= -1073741822 + l_2,
+ l_2 <= 2147483638,
+ l_1 >= 9 + l_2,
+ l_0 >= 5 + l_2,
+ j_0 >= 1 + l_2,
+ quotient_2 * 2147483648 >= -1073741822 + l_3,
+ l_3 <= 2147483638,
+ l_1 >= 9 + l_3,
+ l_0 >= 5 + l_3,
+ j_0 >= 1 + l_3,
+ (2147483647 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_5 = 0,
+ (-2147483647 + j_0) / 4294967296 = -1,
+ l_3 >= 1073741824,
+ l_2 >= 1073741824,
+ l_1 >= 1073741824,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+   throwsExc_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ (2147483648 + j_0 * 2) / 4294967296 = quotient_2,
+ quotient_2 <= 1,
+ quotient_2 * 2147483648 <= 1073741816 + l_1,
+ l_0 >= -1073741820 + quotient_2 * 2147483648,
+ j_0 >= -1073741824 + quotient_2 * 2147483648,
+ j_0 <= 1073741823 + quotient_2 * 2147483648,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      j_0,
+                        quotient_2 * -4294967296
+                      + j_0 * 2,
+                      st(j_0),
+                      st(j_0),
+                      {b:=_b
+                       || len:=l_1 * 2
+                       || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_1<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                j_0,
+                                    quotient_2
+                                  * -4294967296
+                                + j_0 * 2,
+                                st(j_0),
+                                st(j_0),
+                                {b:=_b
+                                 || len:=l_1 * 2
+                                 || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   exceptionObject_Body(j_0,
+                          quotient_2 * -4294967296
+                        + j_0 * 2,
+                        st(j_0),
+                        stepF(st(j_0),
+                              j_0,
+                                  quotient_2
+                                * -4294967296
+                              + j_0 * 2),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_1<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  j_0,
+                                      quotient_2
+                                    * -4294967296
+                                  + j_0 * 2,
+                                  st(j_0),
+                                  st(j_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_1<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+   normal_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  l_0,
+                                  l_0 * 2,
+                                  st(l_0),
+                                  st(l_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ throwsB(st(l_0), l_0, l_0 * 2),
+ quotient_4 = 0,
+ (2147483648 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_2 * 2147483648 >= -3221225470 + l_1,
+ l_0 >= -2147483643 + l_1,
+ j_0 >= -2147483647 + l_1,
+ exceptionObject_GhostSetter(st(j_0)) = null,
+ f_U_GhostSetter_0(st(j_0)) = st(j_0),
+ normal_GhostSetter(st(j_0)) = TRUE,
+ quotient_1 = 0,
+ exceptionObject_GhostSetter(st(l_0)) = null,
+ f_U_GhostSetter_0(st(l_0)) = st(l_0),
+ normal_GhostSetter(st(l_0)) = TRUE,
+ quotient_2 >= 0,
+ quotient_3 = -1,
+ l_0 >= 4,
+ j_0 >= 0,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(j_0),
+ !throwsB(st(4), 4, 8) | j_0 <= 4,
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= j_0),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_0 = 0,
+ jdiv(l_0 * 2, 2) = l_0,
+ i_0 = l_0 * 2,
+ l_0 <= 3221225470 + quotient_2 * 2147483648,
+ j_0 >= -2147483647 + l_0,
+ (2147483648 + l_0) / 4294967296 = 0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(l_0),
+ j_0 >= -4 + l_0,
+   !throwsB(st(4 + j_0), 4 + j_0, 8 + j_0 * 2)
+ | j_0 >= 2147483644
+ | true,
+ !throwsB(st(4), 4, 8) | l_0 <= 4,
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ l_1 <= 2147483647,
+ _b.length = l_1,
+ _len = l_1 * 2,
+ stepF(st(j_0), j_0, j_0 * 2) = st(1 + j_0),
+ stepF(st(0), 0, 0) = st(1),
+ stepF(st(l_0), l_0, l_0 * 2) = st(1 + l_0),
+ stepF(st(l_2), l_2, l_2 * 2) = st(1 + l_2),
+ stepF(st(1 + j_0), 1 + j_0, 2 + j_0 * 2) = st(2 + j_0),
+ stepF(st(l_3), l_3, l_3 * 2) = st(1 + l_3),
+ stepF(st(1), 1, 2) = st(2),
+ stepF(st(1 + l_0), 1 + l_0, 2 + l_0 * 2) = st(2 + l_0),
+ stepF(st(1 + l_3), 1 + l_3, 2 + l_3 * 2) = st(2 + l_3),
+ stepF(st(1 + l_2), 1 + l_2, 2 + l_2 * 2) = st(2 + l_2),
+ stepF(st(2 + j_0), 2 + j_0, 4 + j_0 * 2) = st(3 + j_0),
+ stepF(st(2 + l_0), 2 + l_0, 4 + l_0 * 2) = st(3 + l_0),
+ stepF(st(2 + l_2), 2 + l_2, 4 + l_2 * 2) = st(3 + l_2),
+ stepF(st(2 + l_3), 2 + l_3, 4 + l_3 * 2) = st(3 + l_3),
+ stepF(st(3 + j_0), 3 + j_0, 6 + j_0 * 2) = st(4 + j_0),
+ stepF(st(3 + l_0), 3 + l_0, 6 + l_0 * 2) = st(4 + l_0),
+ stepF(st(3 + l_3), 3 + l_3, 6 + l_3 * 2) = st(4 + l_3),
+ stepF(st(3 + l_2), 3 + l_2, 6 + l_2 * 2) = st(4 + l_2),
+     stepF(st(4 + j_0), 4 + j_0, 8 + j_0 * 2)
+   = st(5 + j_0)
+ | j_0 >= 2147483644
+ | j_0 >= -4 + l_1,
+     stepF(st(4 + l_0), 4 + l_0, 8 + l_0 * 2)
+   = st(5 + l_0)
+ | l_0 >= 2147483644
+ | l_0 >= -4 + l_1,
+ stepF(st(4 + l_2), 4 + l_2, 8 + l_2 * 2) = st(5 + l_2),
+ stepF(st(4 + l_3), 4 + l_3, 8 + l_3 * 2) = st(5 + l_3),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_1),
+ footprintB \cap frameB = {},
+ b.length = l_3,
+ len = l_3 * 2,
+ stepF(st(3), 3, 6) = st(4),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_3),
+ value(frameB) = st(0),
+ b.length = l_2,
+ len = l_2 * 2,
+ stepF(st(2), 2, 4) = st(3),
+ stepF(st(4), 4, 8) = st(5),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_2)
+==>
+ throwsB(st(4 + l_3), 4 + l_3, 8 + l_3 * 2),
+ throwsB(st(4 + l_2), 4 + l_2, 8 + l_2 * 2),
+ throwsB(st(3 + j_0), 3 + j_0, 6 + j_0 * 2),
+ throwsB(st(3 + l_2), 3 + l_2, 6 + l_2 * 2),
+ throwsB(st(3 + l_3), 3 + l_3, 6 + l_3 * 2),
+ throwsB(st(3), 3, 6),
+ throwsB(st(2 + j_0), 2 + j_0, 4 + j_0 * 2),
+ throwsB(st(2 + l_3), 2 + l_3, 4 + l_3 * 2),
+ throwsB(st(2 + l_2), 2 + l_2, 4 + l_2 * 2),
+ throwsB(st(2), 2, 4),
+ throwsB(st(1 + l_2), 1 + l_2, 2 + l_2 * 2),
+ throwsB(st(1 + l_3), 1 + l_3, 2 + l_3 * 2),
+ throwsB(st(1), 1, 2),
+ throwsB(st(l_2), l_2, l_2 * 2),
+ throwsB(st(l_3), l_3, l_3 * 2),
+ throwsB(st(j_0), j_0, j_0 * 2),
+ throwsB(st(1 + j_0), 1 + j_0, 2 + j_0 * 2),
+ throwsB(st(0), 0, 0),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+ throwsB(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   throwsExc_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   normal_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   exceptionObject_Body(l_0,
+                        l_0 * 2,
+                        st(l_0),
+                        {U_anon_LOOP(hasTo(frameB):=
+                                                    value({}))
+                         || U_Body(frameB:=
+                                           l_0,
+                                           l_0 * 2,
+                                           st(l_0),
+                                           st(l_0),
+                                           {b:=_b
+                                            || len:=  l_1
+                                                    * 2
+                                            || heap:=heap}
+                                             value(footprintB))
+                         || heap:={heap:=heap[anon(frameB,
+                                                   anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                   || U_Body(frameB:=
+                                                     l_0,
+                                                       l_0
+                                                     * 2,
+                                                     st(l_0),
+                                                     st(l_0),
+                                                     {b:=_b
+                                                      || len:=  l_1
+                                                              * 2
+                                                      || heap:=heap}
+                                                       value(footprintB))}
+                                    heap}
+                          value(frameB),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+   returns_Body(j_0,
+                quotient_2 * -4294967296 + j_0 * 2,
+                st(j_0),
+                st(j_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(l_0,
+                l_0 * 2,
+                st(l_0),
+                st(l_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ returns_GhostSetter(st(j_0)) = TRUE,
+ throwsExc_GhostSetter(st(j_0)) = TRUE,
+ breaks_GhostSetter(st(j_0)) = TRUE,
+ continues_GhostSetter(st(j_0)) = TRUE,
+ returns_GhostSetter(st(l_0)) = TRUE,
+ throwsExc_GhostSetter(st(l_0)) = TRUE,
+ breaks_GhostSetter(st(l_0)) = TRUE,
+ continues_GhostSetter(st(l_0)) = TRUE,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ b = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ _b = null,
+ b = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2).length
+ = st(1 + j_0).length
+ 
+
+---- open goal 3 ----
+ l_0 <= -4 + l_1,
+ j_0 <= 2147483644,
+ l_0 <= 2147483645,
+ j_0 <= -4 + l_1,
+ j_0 <= -4 + l_0,
+ st(1 + j_0).length >= 0,
+    stepF(st(j_0),
+          j_0,
+          quotient_2 * -4294967296 + j_0 * 2).length
+ >= 0,
+ quotient_2 * 2147483648 >= -1073741822 + l_2,
+ l_2 <= 2147483638,
+ l_1 >= 9 + l_2,
+ l_0 >= 5 + l_2,
+ j_0 >= 1 + l_2,
+ quotient_2 * 2147483648 >= -1073741822 + l_3,
+ l_3 <= 2147483638,
+ l_1 >= 9 + l_3,
+ l_0 >= 5 + l_3,
+ j_0 >= 1 + l_3,
+ (2147483647 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_5 = 0,
+ (-2147483647 + j_0) / 4294967296 = -1,
+ l_3 >= 1073741824,
+ l_2 >= 1073741824,
+ l_1 >= 1073741824,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+   throwsExc_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ (2147483648 + j_0 * 2) / 4294967296 = quotient_2,
+ quotient_2 <= 1,
+ quotient_2 * 2147483648 <= 1073741816 + l_1,
+ l_0 >= -1073741820 + quotient_2 * 2147483648,
+ j_0 >= -1073741824 + quotient_2 * 2147483648,
+ j_0 <= 1073741823 + quotient_2 * 2147483648,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      j_0,
+                        quotient_2 * -4294967296
+                      + j_0 * 2,
+                      st(j_0),
+                      st(j_0),
+                      {b:=_b
+                       || len:=l_1 * 2
+                       || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_1<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                j_0,
+                                    quotient_2
+                                  * -4294967296
+                                + j_0 * 2,
+                                st(j_0),
+                                st(j_0),
+                                {b:=_b
+                                 || len:=l_1 * 2
+                                 || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   exceptionObject_Body(j_0,
+                          quotient_2 * -4294967296
+                        + j_0 * 2,
+                        st(j_0),
+                        stepF(st(j_0),
+                              j_0,
+                                  quotient_2
+                                * -4294967296
+                              + j_0 * 2),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_1<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  j_0,
+                                      quotient_2
+                                    * -4294967296
+                                  + j_0 * 2,
+                                  st(j_0),
+                                  st(j_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_1<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+   normal_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  l_0,
+                                  l_0 * 2,
+                                  st(l_0),
+                                  st(l_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ throwsB(st(l_0), l_0, l_0 * 2),
+ quotient_4 = 0,
+ (2147483648 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_2 * 2147483648 >= -3221225470 + l_1,
+ l_0 >= -2147483643 + l_1,
+ j_0 >= -2147483647 + l_1,
+ exceptionObject_GhostSetter(st(j_0)) = null,
+ f_U_GhostSetter_0(st(j_0)) = st(j_0),
+ normal_GhostSetter(st(j_0)) = TRUE,
+ quotient_1 = 0,
+ exceptionObject_GhostSetter(st(l_0)) = null,
+ f_U_GhostSetter_0(st(l_0)) = st(l_0),
+ normal_GhostSetter(st(l_0)) = TRUE,
+ quotient_2 >= 0,
+ quotient_3 = -1,
+ l_0 >= 4,
+ j_0 >= 0,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(j_0),
+ !throwsB(st(4), 4, 8) | j_0 <= 4,
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= j_0),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_0 = 0,
+ jdiv(l_0 * 2, 2) = l_0,
+ i_0 = l_0 * 2,
+ l_0 <= 3221225470 + quotient_2 * 2147483648,
+ j_0 >= -2147483647 + l_0,
+ (2147483648 + l_0) / 4294967296 = 0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(l_0),
+   !throwsB(st(4 + j_0), 4 + j_0, 8 + j_0 * 2)
+ | j_0 >= 2147483644
+ | j_0 >= -4 + l_0,
+ !throwsB(st(4), 4, 8) | l_0 <= 4,
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ l_1 <= 2147483647,
+ _b.length = l_1,
+ _len = l_1 * 2,
+ stepF(st(j_0), j_0, j_0 * 2) = st(1 + j_0),
+ stepF(st(0), 0, 0) = st(1),
+ stepF(st(l_0), l_0, l_0 * 2) = st(1 + l_0),
+ stepF(st(l_2), l_2, l_2 * 2) = st(1 + l_2),
+ stepF(st(1 + j_0), 1 + j_0, 2 + j_0 * 2) = st(2 + j_0),
+ stepF(st(l_3), l_3, l_3 * 2) = st(1 + l_3),
+ stepF(st(1), 1, 2) = st(2),
+ stepF(st(1 + l_0), 1 + l_0, 2 + l_0 * 2) = st(2 + l_0),
+ stepF(st(1 + l_3), 1 + l_3, 2 + l_3 * 2) = st(2 + l_3),
+ stepF(st(1 + l_2), 1 + l_2, 2 + l_2 * 2) = st(2 + l_2),
+ stepF(st(2 + j_0), 2 + j_0, 4 + j_0 * 2) = st(3 + j_0),
+ stepF(st(2 + l_0), 2 + l_0, 4 + l_0 * 2) = st(3 + l_0),
+ stepF(st(2 + l_2), 2 + l_2, 4 + l_2 * 2) = st(3 + l_2),
+ stepF(st(2 + l_3), 2 + l_3, 4 + l_3 * 2) = st(3 + l_3),
+ stepF(st(3 + j_0), 3 + j_0, 6 + j_0 * 2) = st(4 + j_0),
+ l_0 >= 2147483645,
+     stepF(st(3 + l_0), 3 + l_0, 6 + l_0 * 2)
+   = st(4 + l_0)
+ | true,
+ stepF(st(3 + l_3), 3 + l_3, 6 + l_3 * 2) = st(4 + l_3),
+ stepF(st(3 + l_2), 3 + l_2, 6 + l_2 * 2) = st(4 + l_2),
+     stepF(st(4 + j_0), 4 + j_0, 8 + j_0 * 2)
+   = st(5 + j_0)
+ | j_0 >= 2147483644
+ | j_0 >= -4 + l_1,
+     stepF(st(4 + l_0), 4 + l_0, 8 + l_0 * 2)
+   = st(5 + l_0)
+ | l_0 >= 2147483644
+ | l_0 >= -4 + l_1,
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_1),
+ footprintB \cap frameB = {},
+ b.length = l_3,
+ len = l_3 * 2,
+ stepF(st(3), 3, 6) = st(4),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_3),
+ value(frameB) = st(0),
+ b.length = l_2,
+ len = l_2 * 2,
+ stepF(st(2), 2, 4) = st(3),
+ stepF(st(4), 4, 8) = st(5),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_2)
+==>
+ throwsB(st(3 + j_0), 3 + j_0, 6 + j_0 * 2),
+ throwsB(st(3 + l_2), 3 + l_2, 6 + l_2 * 2),
+ throwsB(st(3 + l_3), 3 + l_3, 6 + l_3 * 2),
+ throwsB(st(3), 3, 6),
+ throwsB(st(2 + j_0), 2 + j_0, 4 + j_0 * 2),
+ throwsB(st(2 + l_3), 2 + l_3, 4 + l_3 * 2),
+ throwsB(st(2 + l_2), 2 + l_2, 4 + l_2 * 2),
+ throwsB(st(2), 2, 4),
+ throwsB(st(1 + l_2), 1 + l_2, 2 + l_2 * 2),
+ throwsB(st(1 + l_3), 1 + l_3, 2 + l_3 * 2),
+ throwsB(st(1), 1, 2),
+ throwsB(st(l_2), l_2, l_2 * 2),
+ throwsB(st(l_3), l_3, l_3 * 2),
+ throwsB(st(j_0), j_0, j_0 * 2),
+ throwsB(st(1 + j_0), 1 + j_0, 2 + j_0 * 2),
+ throwsB(st(0), 0, 0),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+ throwsB(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   throwsExc_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   normal_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   exceptionObject_Body(l_0,
+                        l_0 * 2,
+                        st(l_0),
+                        {U_anon_LOOP(hasTo(frameB):=
+                                                    value({}))
+                         || U_Body(frameB:=
+                                           l_0,
+                                           l_0 * 2,
+                                           st(l_0),
+                                           st(l_0),
+                                           {b:=_b
+                                            || len:=  l_1
+                                                    * 2
+                                            || heap:=heap}
+                                             value(footprintB))
+                         || heap:={heap:=heap[anon(frameB,
+                                                   anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                   || U_Body(frameB:=
+                                                     l_0,
+                                                       l_0
+                                                     * 2,
+                                                     st(l_0),
+                                                     st(l_0),
+                                                     {b:=_b
+                                                      || len:=  l_1
+                                                              * 2
+                                                      || heap:=heap}
+                                                       value(footprintB))}
+                                    heap}
+                          value(frameB),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+   returns_Body(j_0,
+                quotient_2 * -4294967296 + j_0 * 2,
+                st(j_0),
+                st(j_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(l_0,
+                l_0 * 2,
+                st(l_0),
+                st(l_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ returns_GhostSetter(st(j_0)) = TRUE,
+ throwsExc_GhostSetter(st(j_0)) = TRUE,
+ breaks_GhostSetter(st(j_0)) = TRUE,
+ continues_GhostSetter(st(j_0)) = TRUE,
+ returns_GhostSetter(st(l_0)) = TRUE,
+ throwsExc_GhostSetter(st(l_0)) = TRUE,
+ breaks_GhostSetter(st(l_0)) = TRUE,
+ continues_GhostSetter(st(l_0)) = TRUE,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ b = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ _b = null,
+ b = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2).length
+ = st(1 + j_0).length
+ 
+
+---- open goal 4 ----
+ j_0 <= 2147483644,
+ l_0 <= 2147483645,
+ j_0 <= -4 + l_1,
+ j_0 <= -4 + l_0,
+ l_0 <= -3 + l_1,
+ st(1 + j_0).length >= 0,
+    stepF(st(j_0),
+          j_0,
+          quotient_2 * -4294967296 + j_0 * 2).length
+ >= 0,
+ quotient_2 * 2147483648 >= -1073741822 + l_2,
+ l_2 <= 2147483639,
+ l_1 >= 8 + l_2,
+ l_0 >= 5 + l_2,
+ j_0 >= 1 + l_2,
+ quotient_2 * 2147483648 >= -1073741822 + l_3,
+ l_3 <= 2147483639,
+ l_1 >= 8 + l_3,
+ l_0 >= 5 + l_3,
+ j_0 >= 1 + l_3,
+ (2147483647 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_5 = 0,
+ (-2147483647 + j_0) / 4294967296 = -1,
+ l_3 >= 1073741824,
+ l_2 >= 1073741824,
+ l_1 >= 1073741824,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+   throwsExc_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ (2147483648 + j_0 * 2) / 4294967296 = quotient_2,
+ quotient_2 <= 1,
+ quotient_2 * 2147483648 <= 1073741817 + l_1,
+ l_0 >= -1073741820 + quotient_2 * 2147483648,
+ j_0 >= -1073741824 + quotient_2 * 2147483648,
+ j_0 <= 1073741823 + quotient_2 * 2147483648,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      j_0,
+                        quotient_2 * -4294967296
+                      + j_0 * 2,
+                      st(j_0),
+                      st(j_0),
+                      {b:=_b
+                       || len:=l_1 * 2
+                       || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_1<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                j_0,
+                                    quotient_2
+                                  * -4294967296
+                                + j_0 * 2,
+                                st(j_0),
+                                st(j_0),
+                                {b:=_b
+                                 || len:=l_1 * 2
+                                 || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   exceptionObject_Body(j_0,
+                          quotient_2 * -4294967296
+                        + j_0 * 2,
+                        st(j_0),
+                        stepF(st(j_0),
+                              j_0,
+                                  quotient_2
+                                * -4294967296
+                              + j_0 * 2),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_1<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  j_0,
+                                      quotient_2
+                                    * -4294967296
+                                  + j_0 * 2,
+                                  st(j_0),
+                                  st(j_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_1<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+   normal_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  l_0,
+                                  l_0 * 2,
+                                  st(l_0),
+                                  st(l_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ throwsB(st(l_0), l_0, l_0 * 2),
+ quotient_4 = 0,
+ (2147483648 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_2 * 2147483648 >= -3221225470 + l_1,
+ l_0 >= -2147483643 + l_1,
+ j_0 >= -2147483647 + l_1,
+ exceptionObject_GhostSetter(st(j_0)) = null,
+ f_U_GhostSetter_0(st(j_0)) = st(j_0),
+ normal_GhostSetter(st(j_0)) = TRUE,
+ quotient_1 = 0,
+ exceptionObject_GhostSetter(st(l_0)) = null,
+ f_U_GhostSetter_0(st(l_0)) = st(l_0),
+ normal_GhostSetter(st(l_0)) = TRUE,
+ quotient_2 >= 0,
+ quotient_3 = -1,
+ l_0 >= 4,
+ j_0 >= 0,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(j_0),
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= j_0),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_0 = 0,
+ jdiv(l_0 * 2, 2) = l_0,
+ i_0 = l_0 * 2,
+ l_0 <= 3221225470 + quotient_2 * 2147483648,
+ j_0 >= -2147483647 + l_0,
+ (2147483648 + l_0) / 4294967296 = 0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(l_0),
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ l_1 <= 2147483647,
+ _b.length = l_1,
+ _len = l_1 * 2,
+ stepF(st(j_0), j_0, j_0 * 2) = st(1 + j_0),
+ stepF(st(0), 0, 0) = st(1),
+ stepF(st(l_0), l_0, l_0 * 2) = st(1 + l_0),
+ stepF(st(l_2), l_2, l_2 * 2) = st(1 + l_2),
+ stepF(st(1 + j_0), 1 + j_0, 2 + j_0 * 2) = st(2 + j_0),
+ stepF(st(l_3), l_3, l_3 * 2) = st(1 + l_3),
+ stepF(st(1), 1, 2) = st(2),
+ stepF(st(1 + l_0), 1 + l_0, 2 + l_0 * 2) = st(2 + l_0),
+ stepF(st(1 + l_3), 1 + l_3, 2 + l_3 * 2) = st(2 + l_3),
+ stepF(st(1 + l_2), 1 + l_2, 2 + l_2 * 2) = st(2 + l_2),
+ stepF(st(2 + j_0), 2 + j_0, 4 + j_0 * 2) = st(3 + j_0),
+ stepF(st(2 + l_0), 2 + l_0, 4 + l_0 * 2) = st(3 + l_0),
+ stepF(st(2 + l_2), 2 + l_2, 4 + l_2 * 2) = st(3 + l_2),
+ stepF(st(2 + l_3), 2 + l_3, 4 + l_3 * 2) = st(3 + l_3),
+ stepF(st(3 + j_0), 3 + j_0, 6 + j_0 * 2) = st(4 + j_0),
+ l_0 >= -3 + l_1,
+     stepF(st(3 + l_0), 3 + l_0, 6 + l_0 * 2)
+   = st(4 + l_0)
+ | l_0 >= 2147483645
+ | true,
+ stepF(st(3 + l_3), 3 + l_3, 6 + l_3 * 2) = st(4 + l_3),
+ stepF(st(3 + l_2), 3 + l_2, 6 + l_2 * 2) = st(4 + l_2),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_1),
+ footprintB \cap frameB = {},
+ b.length = l_3,
+ len = l_3 * 2,
+ stepF(st(3), 3, 6) = st(4),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_3),
+ value(frameB) = st(0),
+ b.length = l_2,
+ len = l_2 * 2,
+ stepF(st(2), 2, 4) = st(3),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_2)
+==>
+ throwsB(st(3 + j_0), 3 + j_0, 6 + j_0 * 2),
+ throwsB(st(3 + l_2), 3 + l_2, 6 + l_2 * 2),
+ throwsB(st(3 + l_3), 3 + l_3, 6 + l_3 * 2),
+ throwsB(st(3), 3, 6),
+ throwsB(st(2 + j_0), 2 + j_0, 4 + j_0 * 2),
+ throwsB(st(2 + l_3), 2 + l_3, 4 + l_3 * 2),
+ throwsB(st(2 + l_2), 2 + l_2, 4 + l_2 * 2),
+ throwsB(st(2), 2, 4),
+ throwsB(st(1 + l_2), 1 + l_2, 2 + l_2 * 2),
+ throwsB(st(1 + l_3), 1 + l_3, 2 + l_3 * 2),
+ throwsB(st(1), 1, 2),
+ throwsB(st(l_2), l_2, l_2 * 2),
+ throwsB(st(l_3), l_3, l_3 * 2),
+ throwsB(st(j_0), j_0, j_0 * 2),
+ throwsB(st(1 + j_0), 1 + j_0, 2 + j_0 * 2),
+ throwsB(st(0), 0, 0),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+ throwsB(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   throwsExc_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   normal_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   exceptionObject_Body(l_0,
+                        l_0 * 2,
+                        st(l_0),
+                        {U_anon_LOOP(hasTo(frameB):=
+                                                    value({}))
+                         || U_Body(frameB:=
+                                           l_0,
+                                           l_0 * 2,
+                                           st(l_0),
+                                           st(l_0),
+                                           {b:=_b
+                                            || len:=  l_1
+                                                    * 2
+                                            || heap:=heap}
+                                             value(footprintB))
+                         || heap:={heap:=heap[anon(frameB,
+                                                   anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                   || U_Body(frameB:=
+                                                     l_0,
+                                                       l_0
+                                                     * 2,
+                                                     st(l_0),
+                                                     st(l_0),
+                                                     {b:=_b
+                                                      || len:=  l_1
+                                                              * 2
+                                                      || heap:=heap}
+                                                       value(footprintB))}
+                                    heap}
+                          value(frameB),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+   returns_Body(j_0,
+                quotient_2 * -4294967296 + j_0 * 2,
+                st(j_0),
+                st(j_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(l_0,
+                l_0 * 2,
+                st(l_0),
+                st(l_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ returns_GhostSetter(st(j_0)) = TRUE,
+ throwsExc_GhostSetter(st(j_0)) = TRUE,
+ breaks_GhostSetter(st(j_0)) = TRUE,
+ continues_GhostSetter(st(j_0)) = TRUE,
+ returns_GhostSetter(st(l_0)) = TRUE,
+ throwsExc_GhostSetter(st(l_0)) = TRUE,
+ breaks_GhostSetter(st(l_0)) = TRUE,
+ continues_GhostSetter(st(l_0)) = TRUE,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ b = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ _b = null,
+ b = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2).length
+ = st(1 + j_0).length
+ 
+
+---- open goal 5 ----
+ l_0 <= 2147483645,
+ j_0 <= -4 + l_1,
+ j_0 <= -4 + l_0,
+ j_0 <= 2147483645,
+ l_0 <= -3 + l_1,
+ st(1 + j_0).length >= 0,
+    stepF(st(j_0),
+          j_0,
+          quotient_2 * -4294967296 + j_0 * 2).length
+ >= 0,
+ quotient_2 * 2147483648 >= -1073741822 + l_2,
+ l_2 <= 2147483639,
+ l_1 >= 8 + l_2,
+ l_0 >= 5 + l_2,
+ j_0 >= 1 + l_2,
+ quotient_2 * 2147483648 >= -1073741822 + l_3,
+ l_3 <= 2147483639,
+ l_1 >= 8 + l_3,
+ l_0 >= 5 + l_3,
+ j_0 >= 1 + l_3,
+ (2147483647 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_5 = 0,
+ (-2147483647 + j_0) / 4294967296 = -1,
+ l_3 >= 1073741824,
+ l_2 >= 1073741824,
+ l_1 >= 1073741824,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+   throwsExc_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ (2147483648 + j_0 * 2) / 4294967296 = quotient_2,
+ quotient_2 <= 1,
+ quotient_2 * 2147483648 <= 1073741817 + l_1,
+ l_0 >= -1073741820 + quotient_2 * 2147483648,
+ j_0 >= -1073741824 + quotient_2 * 2147483648,
+ j_0 <= 1073741823 + quotient_2 * 2147483648,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      j_0,
+                        quotient_2 * -4294967296
+                      + j_0 * 2,
+                      st(j_0),
+                      st(j_0),
+                      {b:=_b
+                       || len:=l_1 * 2
+                       || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_1<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                j_0,
+                                    quotient_2
+                                  * -4294967296
+                                + j_0 * 2,
+                                st(j_0),
+                                st(j_0),
+                                {b:=_b
+                                 || len:=l_1 * 2
+                                 || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   exceptionObject_Body(j_0,
+                          quotient_2 * -4294967296
+                        + j_0 * 2,
+                        st(j_0),
+                        stepF(st(j_0),
+                              j_0,
+                                  quotient_2
+                                * -4294967296
+                              + j_0 * 2),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_1<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  j_0,
+                                      quotient_2
+                                    * -4294967296
+                                  + j_0 * 2,
+                                  st(j_0),
+                                  st(j_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_1<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+   normal_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  l_0,
+                                  l_0 * 2,
+                                  st(l_0),
+                                  st(l_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ throwsB(st(l_0), l_0, l_0 * 2),
+ quotient_4 = 0,
+ (2147483648 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_2 * 2147483648 >= -3221225470 + l_1,
+ l_0 >= -2147483643 + l_1,
+ j_0 >= -2147483647 + l_1,
+ exceptionObject_GhostSetter(st(j_0)) = null,
+ f_U_GhostSetter_0(st(j_0)) = st(j_0),
+ normal_GhostSetter(st(j_0)) = TRUE,
+ quotient_1 = 0,
+ exceptionObject_GhostSetter(st(l_0)) = null,
+ f_U_GhostSetter_0(st(l_0)) = st(l_0),
+ normal_GhostSetter(st(l_0)) = TRUE,
+ quotient_2 >= 0,
+ quotient_3 = -1,
+ l_0 >= 4,
+ j_0 >= 0,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(j_0),
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= j_0),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_0 = 0,
+ jdiv(l_0 * 2, 2) = l_0,
+ i_0 = l_0 * 2,
+ l_0 <= 3221225470 + quotient_2 * 2147483648,
+ j_0 >= -2147483647 + l_0,
+ (2147483648 + l_0) / 4294967296 = 0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(l_0),
+ j_0 >= 2147483645,
+ !throwsB(st(3 + j_0), 3 + j_0, 6 + j_0 * 2) | true,
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ l_1 <= 2147483647,
+ _b.length = l_1,
+ _len = l_1 * 2,
+ stepF(st(j_0), j_0, j_0 * 2) = st(1 + j_0),
+ stepF(st(0), 0, 0) = st(1),
+ stepF(st(l_0), l_0, l_0 * 2) = st(1 + l_0),
+ stepF(st(l_2), l_2, l_2 * 2) = st(1 + l_2),
+ stepF(st(1 + j_0), 1 + j_0, 2 + j_0 * 2) = st(2 + j_0),
+ stepF(st(l_3), l_3, l_3 * 2) = st(1 + l_3),
+ stepF(st(1), 1, 2) = st(2),
+ stepF(st(1 + l_0), 1 + l_0, 2 + l_0 * 2) = st(2 + l_0),
+ stepF(st(1 + l_3), 1 + l_3, 2 + l_3 * 2) = st(2 + l_3),
+ stepF(st(1 + l_2), 1 + l_2, 2 + l_2 * 2) = st(2 + l_2),
+ stepF(st(2 + j_0), 2 + j_0, 4 + j_0 * 2) = st(3 + j_0),
+ stepF(st(2 + l_0), 2 + l_0, 4 + l_0 * 2) = st(3 + l_0),
+ stepF(st(2 + l_2), 2 + l_2, 4 + l_2 * 2) = st(3 + l_2),
+ stepF(st(2 + l_3), 2 + l_3, 4 + l_3 * 2) = st(3 + l_3),
+     stepF(st(3 + j_0), 3 + j_0, 6 + j_0 * 2)
+   = st(4 + j_0)
+ | j_0 >= 2147483645,
+     stepF(st(3 + l_0), 3 + l_0, 6 + l_0 * 2)
+   = st(4 + l_0)
+ | l_0 >= 2147483645
+ | l_0 >= -3 + l_1,
+ stepF(st(3 + l_3), 3 + l_3, 6 + l_3 * 2) = st(4 + l_3),
+ stepF(st(3 + l_2), 3 + l_2, 6 + l_2 * 2) = st(4 + l_2),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_1),
+ footprintB \cap frameB = {},
+ b.length = l_3,
+ len = l_3 * 2,
+ stepF(st(3), 3, 6) = st(4),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_3),
+ value(frameB) = st(0),
+ b.length = l_2,
+ len = l_2 * 2,
+ stepF(st(2), 2, 4) = st(3),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_2)
+==>
+ throwsB(st(3 + l_2), 3 + l_2, 6 + l_2 * 2),
+ throwsB(st(3 + l_3), 3 + l_3, 6 + l_3 * 2),
+ throwsB(st(3), 3, 6),
+ throwsB(st(2 + j_0), 2 + j_0, 4 + j_0 * 2),
+ throwsB(st(2 + l_3), 2 + l_3, 4 + l_3 * 2),
+ throwsB(st(2 + l_2), 2 + l_2, 4 + l_2 * 2),
+ throwsB(st(2), 2, 4),
+ throwsB(st(1 + l_2), 1 + l_2, 2 + l_2 * 2),
+ throwsB(st(1 + l_3), 1 + l_3, 2 + l_3 * 2),
+ throwsB(st(1), 1, 2),
+ throwsB(st(l_2), l_2, l_2 * 2),
+ throwsB(st(l_3), l_3, l_3 * 2),
+ throwsB(st(j_0), j_0, j_0 * 2),
+ throwsB(st(1 + j_0), 1 + j_0, 2 + j_0 * 2),
+ throwsB(st(0), 0, 0),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+ throwsB(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   throwsExc_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   normal_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   exceptionObject_Body(l_0,
+                        l_0 * 2,
+                        st(l_0),
+                        {U_anon_LOOP(hasTo(frameB):=
+                                                    value({}))
+                         || U_Body(frameB:=
+                                           l_0,
+                                           l_0 * 2,
+                                           st(l_0),
+                                           st(l_0),
+                                           {b:=_b
+                                            || len:=  l_1
+                                                    * 2
+                                            || heap:=heap}
+                                             value(footprintB))
+                         || heap:={heap:=heap[anon(frameB,
+                                                   anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                   || U_Body(frameB:=
+                                                     l_0,
+                                                       l_0
+                                                     * 2,
+                                                     st(l_0),
+                                                     st(l_0),
+                                                     {b:=_b
+                                                      || len:=  l_1
+                                                              * 2
+                                                      || heap:=heap}
+                                                       value(footprintB))}
+                                    heap}
+                          value(frameB),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+   returns_Body(j_0,
+                quotient_2 * -4294967296 + j_0 * 2,
+                st(j_0),
+                st(j_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(l_0,
+                l_0 * 2,
+                st(l_0),
+                st(l_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ returns_GhostSetter(st(j_0)) = TRUE,
+ throwsExc_GhostSetter(st(j_0)) = TRUE,
+ breaks_GhostSetter(st(j_0)) = TRUE,
+ continues_GhostSetter(st(j_0)) = TRUE,
+ returns_GhostSetter(st(l_0)) = TRUE,
+ throwsExc_GhostSetter(st(l_0)) = TRUE,
+ breaks_GhostSetter(st(l_0)) = TRUE,
+ continues_GhostSetter(st(l_0)) = TRUE,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ b = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ _b = null,
+ b = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2).length
+ = st(1 + j_0).length
+ 
+
+---- open goal 6 ----
+ j_0 <= -4 + l_1,
+ j_0 <= -4 + l_0,
+ j_0 <= 2147483645,
+ l_0 <= -3 + l_1,
+ l_0 <= 2147483646,
+ st(1 + j_0).length >= 0,
+    stepF(st(j_0),
+          j_0,
+          quotient_2 * -4294967296 + j_0 * 2).length
+ >= 0,
+ quotient_2 * 2147483648 >= -1073741822 + l_2,
+ l_2 <= 2147483639,
+ l_1 >= 8 + l_2,
+ l_0 >= 5 + l_2,
+ j_0 >= 1 + l_2,
+ quotient_2 * 2147483648 >= -1073741822 + l_3,
+ l_3 <= 2147483639,
+ l_1 >= 8 + l_3,
+ l_0 >= 5 + l_3,
+ j_0 >= 1 + l_3,
+ (2147483647 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_5 = 0,
+ (-2147483647 + j_0) / 4294967296 = -1,
+ l_3 >= 1073741824,
+ l_2 >= 1073741824,
+ l_1 >= 1073741824,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+   throwsExc_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ (2147483648 + j_0 * 2) / 4294967296 = quotient_2,
+ quotient_2 <= 1,
+ quotient_2 * 2147483648 <= 1073741817 + l_1,
+ l_0 >= -1073741820 + quotient_2 * 2147483648,
+ j_0 >= -1073741824 + quotient_2 * 2147483648,
+ j_0 <= 1073741823 + quotient_2 * 2147483648,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || U_Body(frameB:=
+                      j_0,
+                        quotient_2 * -4294967296
+                      + j_0 * 2,
+                      st(j_0),
+                      st(j_0),
+                      {b:=_b
+                       || len:=l_1 * 2
+                       || heap:=heap}
+                        value(footprintB))
+    || heap:={heap:=heap[anon(frameB,
+                              anon_heap_LOOP_1<<anonHeapFunction>>)]
+              || U_Body(frameB:=
+                                j_0,
+                                    quotient_2
+                                  * -4294967296
+                                + j_0 * 2,
+                                st(j_0),
+                                st(j_0),
+                                {b:=_b
+                                 || len:=l_1 * 2
+                                 || heap:=heap}
+                                  value(footprintB))}
+               heap}
+     value(frameB)
+ = stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   exceptionObject_Body(j_0,
+                          quotient_2 * -4294967296
+                        + j_0 * 2,
+                        st(j_0),
+                        stepF(st(j_0),
+                              j_0,
+                                  quotient_2
+                                * -4294967296
+                              + j_0 * 2),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_1<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  j_0,
+                                      quotient_2
+                                    * -4294967296
+                                  + j_0 * 2,
+                                  st(j_0),
+                                  st(j_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_1<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_1<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_1<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   j_0,
+                                       quotient_2
+                                     * -4294967296
+                                   + j_0 * 2,
+                                   st(j_0),
+                                   st(j_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_1<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+   normal_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{heap:=heap[anon(frameB,
+                                anon_heap_LOOP_0<<anonHeapFunction>>)]
+                || U_Body(frameB:=
+                                  l_0,
+                                  l_0 * 2,
+                                  st(l_0),
+                                  st(l_0),
+                                  {b:=_b
+                                   || len:=l_1 * 2
+                                   || heap:=heap}
+                                    value(footprintB))}
+                 heap
+      = null.f@heap[anon(frameB,
+                         anon_heap_LOOP_0<<anonHeapFunction>>)]
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !o_2.<created> = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o_2;
+     (  !  o_2.<created>@anon_heap_LOOP_0<<anonHeapFunction>>
+         = TRUE
+      |   o_2.f@{heap:=heap[anon(frameB,
+                                 anon_heap_LOOP_0<<anonHeapFunction>>)]
+                 || U_Body(frameB:=
+                                   l_0,
+                                   l_0 * 2,
+                                   st(l_0),
+                                   st(l_0),
+                                   {b:=_b
+                                    || len:=l_1 * 2
+                                    || heap:=heap}
+                                     value(footprintB))}
+                  heap
+        = o_2.f@heap[anon(frameB,
+                          anon_heap_LOOP_0<<anonHeapFunction>>)]
+      | (o_2, f) \in frameB),
+ throwsB(st(l_0), l_0, l_0 * 2),
+ quotient_4 = 0,
+ (2147483648 + l_1 + j_0 * -1) / 4294967296 = 0,
+ quotient_2 * 2147483648 >= -3221225470 + l_1,
+ l_0 >= -2147483643 + l_1,
+ j_0 >= -2147483647 + l_1,
+ exceptionObject_GhostSetter(st(j_0)) = null,
+ f_U_GhostSetter_0(st(j_0)) = st(j_0),
+ normal_GhostSetter(st(j_0)) = TRUE,
+ quotient_1 = 0,
+ exceptionObject_GhostSetter(st(l_0)) = null,
+ f_U_GhostSetter_0(st(l_0)) = st(l_0),
+ normal_GhostSetter(st(l_0)) = TRUE,
+ quotient_2 >= 0,
+ quotient_3 = -1,
+ l_0 >= 4,
+ j_0 >= 0,
+   {U_anon_LOOP_0(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_1<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(j_0),
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= j_0),
+ wellFormed(anon_heap_LOOP_1)<<anonHeapFunction>>,
+ quotient_0 = 0,
+ jdiv(l_0 * 2, 2) = l_0,
+ i_0 = l_0 * 2,
+ l_0 <= 3221225470 + quotient_2 * 2147483648,
+ j_0 >= -2147483647 + l_0,
+ (2147483648 + l_0) / 4294967296 = 0,
+   {U_anon_LOOP(hasTo(frameB):=value({}))
+    || heap:=heap[anon(frameB,
+                       anon_heap_LOOP_0<<anonHeapFunction>>)]}
+     value(frameB)
+ = st(l_0),
+   !throwsB(st(3 + j_0), 3 + j_0, 6 + j_0 * 2)
+ | j_0 >= 2147483645,
+ \forall int q;
+   (  !throwsB(st(q), q, q * 2)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_0),
+ wellFormed(anon_heap_LOOP_0)<<anonHeapFunction>>,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ l_1 <= 2147483647,
+ _b.length = l_1,
+ _len = l_1 * 2,
+ stepF(st(j_0), j_0, j_0 * 2) = st(1 + j_0),
+ stepF(st(0), 0, 0) = st(1),
+ stepF(st(l_0), l_0, l_0 * 2) = st(1 + l_0),
+ stepF(st(l_2), l_2, l_2 * 2) = st(1 + l_2),
+ stepF(st(1 + j_0), 1 + j_0, 2 + j_0 * 2) = st(2 + j_0),
+ stepF(st(l_3), l_3, l_3 * 2) = st(1 + l_3),
+ stepF(st(1), 1, 2) = st(2),
+ stepF(st(1 + l_0), 1 + l_0, 2 + l_0 * 2) = st(2 + l_0),
+ stepF(st(1 + l_3), 1 + l_3, 2 + l_3 * 2) = st(2 + l_3),
+ stepF(st(1 + l_2), 1 + l_2, 2 + l_2 * 2) = st(2 + l_2),
+ stepF(st(2 + j_0), 2 + j_0, 4 + j_0 * 2) = st(3 + j_0),
+ l_0 >= 2147483646,
+     stepF(st(2 + l_0), 2 + l_0, 4 + l_0 * 2)
+   = st(3 + l_0)
+ | true,
+ stepF(st(2 + l_2), 2 + l_2, 4 + l_2 * 2) = st(3 + l_2),
+ stepF(st(2 + l_3), 2 + l_3, 4 + l_3 * 2) = st(3 + l_3),
+     stepF(st(3 + j_0), 3 + j_0, 6 + j_0 * 2)
+   = st(4 + j_0)
+ | j_0 >= 2147483645,
+     stepF(st(3 + l_0), 3 + l_0, 6 + l_0 * 2)
+   = st(4 + l_0)
+ | l_0 >= 2147483645
+ | l_0 >= -3 + l_1,
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_1),
+ footprintB \cap frameB = {},
+ b.length = l_3,
+ len = l_3 * 2,
+ stepF(st(3), 3, 6) = st(4),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_3),
+ value(frameB) = st(0),
+ b.length = l_2,
+ len = l_2 * 2,
+ stepF(st(2), 2, 4) = st(3),
+ \forall int q;
+   (  stepF(st(q), q, q * 2) = st(1 + q)
+    | q <= -1
+    | q >= 2147483648
+    | q >= l_2)
+==>
+ throwsB(st(3), 3, 6),
+ throwsB(st(2 + j_0), 2 + j_0, 4 + j_0 * 2),
+ throwsB(st(2 + l_3), 2 + l_3, 4 + l_3 * 2),
+ throwsB(st(2 + l_2), 2 + l_2, 4 + l_2 * 2),
+ throwsB(st(2), 2, 4),
+ throwsB(st(1 + l_2), 1 + l_2, 2 + l_2 * 2),
+ throwsB(st(1 + l_3), 1 + l_3, 2 + l_3 * 2),
+ throwsB(st(1), 1, 2),
+ throwsB(st(l_2), l_2, l_2 * 2),
+ throwsB(st(l_3), l_3, l_3 * 2),
+ throwsB(st(j_0), j_0, j_0 * 2),
+ throwsB(st(1 + j_0), 1 + j_0, 2 + j_0 * 2),
+ throwsB(st(0), 0, 0),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_Body(l_0,
+                                                            l_0
+                                                          * 2,
+                                                          st(l_0),
+                                                          {U_anon_LOOP(hasTo(frameB):=
+                                                                                      value({}))
+                                                           || U_Body(frameB:=
+                                                                             l_0,
+                                                                               l_0
+                                                                             * 2,
+                                                                             st(l_0),
+                                                                             st(l_0),
+                                                                             {b:=_b
+                                                                              || len:=  l_1
+                                                                                      * 2
+                                                                              || heap:=heap}
+                                                                               value(footprintB))
+                                                           || heap:={heap:=heap[anon(frameB,
+                                                                                     anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                                                     || U_Body(frameB:=
+                                                                                       l_0,
+                                                                                         l_0
+                                                                                       * 2,
+                                                                                       st(l_0),
+                                                                                       st(l_0),
+                                                                                       {b:=_b
+                                                                                        || len:=  l_1
+                                                                                                * 2
+                                                                                        || heap:=heap}
+                                                                                         value(footprintB))}
+                                                                      heap}
+                                                            value(frameB),
+                                                          {b:=_b
+                                                           || len:=  l_1
+                                                                   * 2
+                                                           || heap:=heap}
+                                                            value(footprintB)))),
+              seqSingleton({U_anon_LOOP(hasTo(frameB):=
+                                                       value({}))
+                            || U_Body(frameB:=
+                                              l_0,
+                                              l_0 * 2,
+                                              st(l_0),
+                                              st(l_0),
+                                              {b:=_b
+                                               || len:=  l_1
+                                                       * 2
+                                               || heap:=heap}
+                                                value(footprintB))
+                            || heap:={heap:=heap[anon(frameB,
+                                                      anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                      || U_Body(frameB:=
+                                                        l_0,
+                                                          l_0
+                                                        * 2,
+                                                        st(l_0),
+                                                        st(l_0),
+                                                        {b:=_b
+                                                         || len:=  l_1
+                                                                 * 2
+                                                         || heap:=heap}
+                                                          value(footprintB))}
+                                       heap}
+                             value(frameB)))),
+ throwsB(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2),
+   throwsExc_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   normal_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   exceptionObject_Body(l_0,
+                        l_0 * 2,
+                        st(l_0),
+                        {U_anon_LOOP(hasTo(frameB):=
+                                                    value({}))
+                         || U_Body(frameB:=
+                                           l_0,
+                                           l_0 * 2,
+                                           st(l_0),
+                                           st(l_0),
+                                           {b:=_b
+                                            || len:=  l_1
+                                                    * 2
+                                            || heap:=heap}
+                                             value(footprintB))
+                         || heap:={heap:=heap[anon(frameB,
+                                                   anon_heap_LOOP_0<<anonHeapFunction>>)]
+                                   || U_Body(frameB:=
+                                                     l_0,
+                                                       l_0
+                                                     * 2,
+                                                     st(l_0),
+                                                     st(l_0),
+                                                     {b:=_b
+                                                      || len:=  l_1
+                                                              * 2
+                                                      || heap:=heap}
+                                                       value(footprintB))}
+                                    heap}
+                          value(frameB),
+                        {b:=_b
+                         || len:=l_1 * 2
+                         || heap:=heap}
+                          value(footprintB))
+ = null,
+   returns_Body(j_0,
+                quotient_2 * -4294967296 + j_0 * 2,
+                st(j_0),
+                st(j_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(j_0,
+               quotient_2 * -4294967296 + j_0 * 2,
+               st(j_0),
+               st(j_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(j_0,
+                  quotient_2 * -4294967296 + j_0 * 2,
+                  st(j_0),
+                  st(j_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+   returns_Body(l_0,
+                l_0 * 2,
+                st(l_0),
+                st(l_0),
+                {b:=_b || len:=l_1 * 2 || heap:=heap}
+                  value(footprintB))
+ = TRUE,
+   breaks_Body(l_0,
+               l_0 * 2,
+               st(l_0),
+               st(l_0),
+               {b:=_b || len:=l_1 * 2 || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+   continues_Body(l_0,
+                  l_0 * 2,
+                  st(l_0),
+                  st(l_0),
+                  {b:=_b || len:=l_1 * 2 || heap:=heap}
+                    value(footprintB))
+ = TRUE,
+ returns_GhostSetter(st(j_0)) = TRUE,
+ throwsExc_GhostSetter(st(j_0)) = TRUE,
+ breaks_GhostSetter(st(j_0)) = TRUE,
+ continues_GhostSetter(st(j_0)) = TRUE,
+ returns_GhostSetter(st(l_0)) = TRUE,
+ throwsExc_GhostSetter(st(l_0)) = TRUE,
+ breaks_GhostSetter(st(l_0)) = TRUE,
+ continues_GhostSetter(st(l_0)) = TRUE,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB_1), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB_1), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ b = null,
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(oldB), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ pvElementOf(PV(oldB), footprintB),
+ _b = null,
+ b = null,
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+   stepF(st(j_0),
+         j_0,
+         quotient_2 * -4294967296 + j_0 * 2).length
+ = st(1 + j_0).length
+ 
+

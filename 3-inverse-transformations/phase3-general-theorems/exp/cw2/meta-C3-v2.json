@@ -1,0 +1,18 @@
+[
+ {
+  "file": "C1-main.aer",
+  "cat": "C1",
+  "kind": "main",
+  "title": "C1 whole loops: indexed loop vs for-each loop with an independent counter (b[i] = f(a[i]) vs b[i++] = f(e))",
+  "why": "body may throw in any iteration and may write anything except the locals i, j, x, a and the elements of a; counter dead after the loop",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C2-main-weak.aer",
+  "cat": "C2",
+  "kind": "main",
+  "title": "C2 whole loops: direct index j (j << 1) vs stride-2 index i (i >>> 1), weakest iteration condition",
+  "why": "len == 2*b.length, or len == 2*b.length - 1 with len < Integer.MAX_VALUE, or len < 0 and b.length == 0; body may throw and write anything except i, j, k, m, len, b",
+  "expect": "CLOSED"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "file": "C1-step-main.aer",
+  "cat": "C1",
+  "kind": "main",
+  "title": "C1 iteration-step lemma: one iteration of the indexed loop vs. one iteration of the for-each loop (JLS expansion)",
+  "why": "coupling: src == a, q == i, guard true; body may throw and write anything except the loop variables and the array variable a; counter dead after an exception",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C1-step-N1-counter-observed-body-throws.aer",
+  "cat": "C1",
+  "kind": "neg",
+  "title": "step lemma with the counter compared also after an exception (i++ runs before the body in the for-each version)",
+  "why": "counter compared unconditionally",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C1-step-N2-body-writes-array-variable.aer",
+  "cat": "C1",
+  "kind": "neg",
+  "title": "step lemma where the body may reassign the array variable a",
+  "why": "drops \\disjoint(frameB, a)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C1-step-N3-body-writes-counter.aer",
+  "cat": "C1",
+  "kind": "neg",
+  "title": "step lemma where the body may assign the counter i",
+  "why": "drops \\disjoint(frameB, i)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-step-main.aer",
+  "cat": "C2",
+  "kind": "main",
+  "title": "C2 iteration-step lemma: one iteration with direct index j vs. one iteration with stride-2 index i",
+  "why": "coupling i == 2j, guard j < b.length true, len == 2 * b.length (length even, b.length == length / 2); body does not assign the loop variables, len or b; Java int semantics",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C2-step-N1-length-odd.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "step lemma with odd length (len == 2 * b.length + 1)",
+  "why": "coupling with odd length",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-step-N2-size-mismatch.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "step lemma with b.length != length / 2 (len == 2 * b.length + 2)",
+  "why": "coupling with size mismatch",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-step-N4-body-reassigns-b.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "step lemma where the body may reassign the array variable b",
+  "why": "drops \\disjoint(frameB, b)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-step-arith-main.aer",
+  "cat": "C2",
+  "kind": "main",
+  "title": "C2 step lemma, index arithmetic as j * 2 and i / 2, mathematical integers (with C2ArithLemma: the Java shifts compute the same values without overflow)",
+  "why": "as C2-step-main; arithmetic faithfulness discharged by the exhaustive Java check",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "C2-step-arith-N1-length-odd.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "arithmetic-form step lemma with odd length",
+  "why": "coupling with odd length",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-step-arith-N2-size-mismatch.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "arithmetic-form step lemma with b.length != length / 2",
+  "why": "coupling with size mismatch",
+  "expect": "OPEN"
+ },
+ {
+  "file": "C2-step-arith-N4-body-reassigns-b.aer",
+  "cat": "C2",
+  "kind": "neg",
+  "title": "arithmetic-form step lemma where the body may reassign b",
+  "why": "drops \\disjoint(frameB, b)",
+  "expect": "OPEN"
+ }
+]

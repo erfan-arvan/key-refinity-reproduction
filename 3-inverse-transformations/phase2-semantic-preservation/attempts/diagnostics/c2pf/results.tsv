@@ -1,0 +1,2 @@
+C2-step-arith-ignoreOF	INTRULES intRules:arithmeticSemanticsIgnoringOF RESULT  CLOSED (proved) NODES   2756   OPEN GOALS 0   TIME 10.027s 
+C2-step-main-ignoreOF	INTRULES intRules:arithmeticSemanticsIgnoringOF RESULT  OPEN NODES   3327   OPEN GOALS 7   TIME 12.51s 

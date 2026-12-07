@@ -1,0 +1,4 @@
+C1-step-N1-counter-observed-body-throws	INTRULES intRules:javaSemantics RESULT  OPEN NODES   2901   OPEN GOALS 2   TIME 22.864s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+C1-step-N2-body-writes-array-variable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   26155   OPEN GOALS 12   TIME 171.737s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+C1-step-N3-body-writes-counter	INTRULES intRules:javaSemantics RESULT  OPEN NODES   17794   OPEN GOALS 8   TIME 148.392s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+C1-step-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   12062   OPEN GOALS 0   TIME 90.127s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none

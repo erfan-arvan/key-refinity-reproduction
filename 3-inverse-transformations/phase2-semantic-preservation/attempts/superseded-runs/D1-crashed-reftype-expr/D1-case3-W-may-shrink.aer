@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(n, frameS) &amp;&amp;
+  @   \disjoint(n, frameTA) &amp;&amp;
+  @   \disjoint(n, frameI) &amp;&amp;
+  @   \disjoint(a, frameS) &amp;&amp;
+  @   \disjoint(a, frameTA) &amp;&amp;
+  @   \disjoint(a, frameI) &amp;&amp;
+  @   \disjoint(list, frameTA) &amp;&amp;
+  @   \disjoint(list, frameI) &amp;&amp;
+  @   \disjoint(t, relevant) &amp;&amp;
+  @   \disjoint(frameS, footprintS) &amp;&amp;
+  @   \disjoint(frameTA, footprintS);
+  @*/
+
+n = (/*@ assignable frameS;
+    @ accessible footprintS;
+    @ normal_behavior ensures \result == szVal(\value(footprintS)) &amp;&amp; \result &gt;= 0;
+    @ exceptional_behavior requires false;
+    @*/
+   \abstract_expression int size);
+a = new Object[n];
+/*@ assignable frameI;
+  @ accessible footprintI;
+  @ normal_behavior ensures szVal(\value(footprintS)) &lt;= n;
+  @ exceptional_behavior requires false;
+  @ return_behavior requires false;
+  @*/
+\abstract_statement Intf;
+list = (/*@ assignable frameTA, a[*];
+    @ accessible a, footprintTA;
+    @ normal_behavior ensures (szVal(\value(footprintS)) &lt;= a.length ==&gt; \result == a);
+    @ exceptional_behavior requires throwsExcTA(\value(footprintTA));
+    @*/
+   \abstract_expression java.lang.Object toArray);</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(n, frameS) &amp;&amp;
+  @   \disjoint(n, frameTA) &amp;&amp;
+  @   \disjoint(n, frameI) &amp;&amp;
+  @   \disjoint(a, frameS) &amp;&amp;
+  @   \disjoint(a, frameTA) &amp;&amp;
+  @   \disjoint(a, frameI) &amp;&amp;
+  @   \disjoint(list, frameTA) &amp;&amp;
+  @   \disjoint(list, frameI) &amp;&amp;
+  @   \disjoint(t, relevant) &amp;&amp;
+  @   \disjoint(frameS, footprintS) &amp;&amp;
+  @   \disjoint(frameTA, footprintS);
+  @*/
+
+n = (/*@ assignable frameS;
+    @ accessible footprintS;
+    @ normal_behavior ensures \result == szVal(\value(footprintS)) &amp;&amp; \result &gt;= 0;
+    @ exceptional_behavior requires false;
+    @*/
+   \abstract_expression int size);
+a = new Object[n];
+list = a;
+/*@ assignable frameI;
+  @ accessible footprintI;
+  @ normal_behavior ensures szVal(\value(footprintS)) &lt;= n;
+  @ exceptional_behavior requires false;
+  @ return_behavior requires false;
+  @*/
+\abstract_statement Intf;
+t = (/*@ assignable frameTA, a[*];
+    @ accessible a, footprintTA;
+    @ normal_behavior ensures (szVal(\value(footprintS)) &lt;= a.length ==&gt; \result == a);
+    @ exceptional_behavior requires throwsExcTA(\value(footprintTA));
+    @*/
+   \abstract_expression java.lang.Object toArray);</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameS"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintS"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameTA"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintTA"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameI"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintI"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+        <function funcName="szVal"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>int</resultSortName><argSort>any</argSort></function>
+    </functions>
+    <predicates>
+        <predicate predName="throwsExcTA"><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="n"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object[]" varName="a"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object" varName="list"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object" varName="t"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

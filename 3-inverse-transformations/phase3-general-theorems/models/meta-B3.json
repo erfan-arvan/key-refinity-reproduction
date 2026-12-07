@@ -1,0 +1,98 @@
+[
+ {
+  "file": "B3-main.aer",
+  "cat": "B3",
+  "kind": "main",
+  "title": "B3 main theorem: guard substitution with relocation of the guarded computation",
+  "why": "contract Q <=> P(f); f's effects unobservable on the else path; f throws only where the guard holds; Q side-effect-unobservable, non-throwing, does not change f's or A's/B's inputs; i dead outside the then-branch",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B3-N1-contract-broken.aer",
+  "cat": "B3",
+  "kind": "neg",
+  "title": "Q is not equivalent to P(f) (e.g. contains(\"::\") vs lastIndexOf(':') >= 0)",
+  "why": "Q has no contract",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B3-N2-f-throws-on-else-path.aer",
+  "cat": "B3",
+  "kind": "neg",
+  "title": "f may throw where the guard is false",
+  "why": "precondition linking f's exceptions to the guard removed",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B3-N3-f-effects-observable.aer",
+  "cat": "B3",
+  "kind": "neg",
+  "title": "f has observable side effects (skipped on the else path after the transformation)",
+  "why": "drops f-relocation unobservability",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B3-W-Q-effects-unobservable.aer",
+  "cat": "B3",
+  "kind": "variant",
+  "title": "Weaker: the new guard Q may have side effects, as long as they are unobservable and do not affect f, A, B",
+  "why": "Q writes frameQ with frameQ disjoint from relevant and from the footprints of f, A, B",
+  "expect": "?"
+ },
+ {
+  "file": "B3-N4-Q-effect-observable.aer",
+  "cat": "B3",
+  "kind": "neg",
+  "title": "the new guard Q has an observable side effect",
+  "why": "drops \\disjoint(frameQ, relevant)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B3-N5-Q-changes-f-inputs.aer",
+  "cat": "B3",
+  "kind": "neg",
+  "title": "evaluating Q changes f's inputs",
+  "why": "drops \\disjoint(frameQ, footprintF)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B3-N6-i-used-on-else-path.aer",
+  "cat": "B3",
+  "kind": "neg",
+  "title": "i is still read on the else path (or after the if)",
+  "why": "B reads i",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B3-case1-main.aer",
+  "cat": "B3",
+  "kind": "main",
+  "title": "Case 1 shape: merged empty-checks split back into isEmpty(p) && isEmpty(v) / isEmpty(p) || isEmpty(v)",
+  "why": "p and v are re-evaluated: they must not change their own or each other's inputs, and their effects must be unobservable; p, v may throw",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B3-case1-N1-p-effect-observable.aer",
+  "cat": "B3",
+  "kind": "neg",
+  "title": "p has an observable side effect (now evaluated twice)",
+  "why": "drops \\disjoint(frameP, relevant)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B3-case1-N2-v-changes-p-inputs.aer",
+  "cat": "B3",
+  "kind": "neg",
+  "title": "evaluating v changes p's inputs (p is re-evaluated after v)",
+  "why": "drops \\disjoint(frameV, footprintP)",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B3-case1-S-side-effect-free.aer",
+  "cat": "B3",
+  "kind": "variant",
+  "title": "Case 1 shape with side-effect-free conditions p, v (may read the heap and throw)",
+  "why": "p, v assignable \\nothing",
+  "expect": "CLOSED"
+ }
+]

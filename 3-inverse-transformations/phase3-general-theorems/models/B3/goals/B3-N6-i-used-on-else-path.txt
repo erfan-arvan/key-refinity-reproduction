@@ -1,0 +1,1708 @@
+---- open goal 1 ----
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=fVal(value(footprintF))
+                                                     || U_B(frameB:=
+                                                                    fVal(value(footprintF)),
+                                                                    {i:=fVal(value(footprintF))
+                                                                     || heap:=heap}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=fVal(value(footprintF))
+                                                     || U_B(frameB:=
+                                                                    fVal(value(footprintF)),
+                                                                    {i:=fVal(value(footprintF))
+                                                                     || heap:=heap}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           fVal(value(footprintF)),
+                                                                           {i:=fVal(value(footprintF))
+                                                                            || heap:=heap}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+   returns_B(fVal(value(footprintF)),
+             {i:=fVal(value(footprintF)) || heap:=heap}
+               value(footprintB))
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           _i,
+                                                                           {i:=_i}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ returns_B(_i, {i:=_i}value(footprintB)) = TRUE,
+   exceptionObject_B({i:=fVal(value(footprintF))
+                      || U_B(frameB:=
+                                     fVal(value(footprintF)),
+                                     {i:=fVal(value(footprintF))
+                                      || heap:=heap}
+                                       value(footprintB))}
+                       i,
+                     {i:=fVal(value(footprintF))
+                      || U_B(frameB:=
+                                     fVal(value(footprintF)),
+                                     {i:=fVal(value(footprintF))
+                                      || heap:=heap}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            fVal(value(footprintF)),
+                                            {i:=fVal(value(footprintF))
+                                             || heap:=heap}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))
+                || U_B(frameB:=
+                               fVal(value(footprintF)),
+                               {i:=fVal(value(footprintF))
+                                || heap:=heap}
+                                 value(footprintB))}
+                 heap
+      = null.f@{U_f(frameF:=value(footprintF))}heap
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_f(frameF:=value(footprintF))}
+                         heap
+         = TRUE
+      |   o.f@{U_f(frameF:=value(footprintF))
+               || U_B(frameB:=
+                              fVal(value(footprintF)),
+                              {i:=fVal(value(footprintF))
+                               || heap:=heap}
+                                value(footprintB))}
+                heap
+        = o.f@{U_f(frameF:=value(footprintF))}heap
+      | (o, f) \in frameB),
+ returnsB({i:=fVal(value(footprintF)) || heap:=heap}
+            value(footprintB)),
+   exceptionObject_B({i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))}
+                       i,
+                     {i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            _i,
+                                            {i:=_i}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{U_B(frameB:=
+                            _i,
+                            {i:=_i}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_B(frameB:=
+                           _i,
+                           {i:=_i}value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ returnsB({i:=_i}value(footprintB)),
+ exceptionObject_p(fVal(value(footprintF))) = null,
+ normal_p(fVal(value(footprintF))) = TRUE,
+ exceptionObject_q(value(footprintQ)) = null,
+ normal_q(value(footprintQ)) = TRUE,
+ exceptionObject_f(value(footprintF)) = null,
+   (int)(resultObject_f(value(footprintF)))
+ = fVal(value(footprintF)),
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))}heap
+      = null.f
+    | (null, f) \in frameF),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_f(frameF:=value(footprintF))}heap = o.f
+      | (o, f) \in frameF),
+ normal_f(value(footprintF)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ \forall any fp; (pP(fVal(fp)) | !throwsExcF(fp)),
+ footprintF \cap frameF = {},
+ frameF \cap relevant = {},
+ footprintB \cap frameF = {}
+==>
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=fVal(value(footprintF))
+                                                     || U_B(frameB:=
+                                                                    fVal(value(footprintF)),
+                                                                    {i:=fVal(value(footprintF))
+                                                                     || heap:=heap}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=fVal(value(footprintF))
+                                                     || U_B(frameB:=
+                                                                    fVal(value(footprintF)),
+                                                                    {i:=fVal(value(footprintF))
+                                                                     || heap:=heap}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           fVal(value(footprintF)),
+                                                                           {i:=fVal(value(footprintF))
+                                                                            || heap:=heap}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcB({i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB)),
+   normal_B(fVal(value(footprintF)),
+            {i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB))
+ = TRUE,
+ broke#18 = TRUE,
+ continued#19 = TRUE,
+   throwsExc_B(fVal(value(footprintF)),
+               {i:=fVal(value(footprintF))
+                || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           _i,
+                                                                           {i:=_i}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcB({i:=_i}value(footprintB)),
+ normal_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ throwsExc_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ broke#92 = TRUE,
+ continued#93 = TRUE,
+ pP(fVal(value(footprintF))),
+ (boolean)(resultObject_q(value(footprintQ))) = TRUE,
+   (boolean)(resultObject_p(fVal(value(footprintF))))
+ = TRUE,
+ continued#62 = TRUE,
+ broke#61 = TRUE,
+ returns = TRUE,
+ throwsExc_p(fVal(value(footprintF))) = TRUE,
+ throwsExcF(value(footprintF)),
+ continued#41 = TRUE,
+ broke#40 = TRUE,
+ returns = TRUE,
+ throwsExc_f(value(footprintF)) = TRUE,
+ continued#115 = TRUE,
+ broke#114 = TRUE,
+ returns = TRUE,
+ throwsExc_q(value(footprintQ)) = TRUE,
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ pvElementOf(PV(result), frameQ),
+ pvElementOf(PV(exc), frameQ),
+ pvElementOf(PV(result), footprintQ),
+ pvElementOf(PV(exc), footprintQ),
+ pvElementOf(PV(result), frameA),
+ pvElementOf(PV(exc), frameA),
+ pvElementOf(PV(result), footprintA),
+ pvElementOf(PV(exc), footprintA),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 2 ----
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=fVal(value(footprintF))
+                                                        || U_B(frameB:=
+                                                                       fVal(value(footprintF)),
+                                                                       {i:=fVal(value(footprintF))
+                                                                        || heap:=heap}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=fVal(value(footprintF))
+                                                        || U_B(frameB:=
+                                                                       fVal(value(footprintF)),
+                                                                       {i:=fVal(value(footprintF))
+                                                                        || heap:=heap}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              fVal(value(footprintF)),
+                                                                              {i:=fVal(value(footprintF))
+                                                                               || heap:=heap}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+   throwsExc_B(fVal(value(footprintF)),
+               {i:=fVal(value(footprintF))
+                || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           _i,
+                                                                           {i:=_i}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ returns_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))
+                || U_B(frameB:=
+                               fVal(value(footprintF)),
+                               {i:=fVal(value(footprintF))
+                                || heap:=heap}
+                                 value(footprintB))}
+                 heap
+      = null.f@{U_f(frameF:=value(footprintF))}heap
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_f(frameF:=value(footprintF))}
+                         heap
+         = TRUE
+      |   o.f@{U_f(frameF:=value(footprintF))
+               || U_B(frameB:=
+                              fVal(value(footprintF)),
+                              {i:=fVal(value(footprintF))
+                               || heap:=heap}
+                                value(footprintB))}
+                heap
+        = o.f@{U_f(frameF:=value(footprintF))}heap
+      | (o, f) \in frameB),
+ throwsExcB({i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB)),
+   exceptionObject_B({i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))}
+                       i,
+                     {i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            _i,
+                                            {i:=_i}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{U_B(frameB:=
+                            _i,
+                            {i:=_i}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_B(frameB:=
+                           _i,
+                           {i:=_i}value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ returnsB({i:=_i}value(footprintB)),
+ exceptionObject_p(fVal(value(footprintF))) = null,
+ normal_p(fVal(value(footprintF))) = TRUE,
+ exceptionObject_q(value(footprintQ)) = null,
+ normal_q(value(footprintQ)) = TRUE,
+ exceptionObject_f(value(footprintF)) = null,
+   (int)(resultObject_f(value(footprintF)))
+ = fVal(value(footprintF)),
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))}heap
+      = null.f
+    | (null, f) \in frameF),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_f(frameF:=value(footprintF))}heap = o.f
+      | (o, f) \in frameF),
+ normal_f(value(footprintF)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ \forall any fp; (pP(fVal(fp)) | !throwsExcF(fp)),
+ footprintF \cap frameF = {},
+ frameF \cap relevant = {},
+ footprintB \cap frameF = {}
+==>
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=fVal(value(footprintF))
+                                                        || U_B(frameB:=
+                                                                       fVal(value(footprintF)),
+                                                                       {i:=fVal(value(footprintF))
+                                                                        || heap:=heap}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=fVal(value(footprintF))
+                                                        || U_B(frameB:=
+                                                                       fVal(value(footprintF)),
+                                                                       {i:=fVal(value(footprintF))
+                                                                        || heap:=heap}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              fVal(value(footprintF)),
+                                                                              {i:=fVal(value(footprintF))
+                                                                               || heap:=heap}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+   normal_B(fVal(value(footprintF)),
+            {i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB))
+ = TRUE,
+ continued#24 = TRUE,
+ broke#23 = TRUE,
+   exceptionObject_B({i:=fVal(value(footprintF))
+                      || U_B(frameB:=
+                                     fVal(value(footprintF)),
+                                     {i:=fVal(value(footprintF))
+                                      || heap:=heap}
+                                       value(footprintB))}
+                       i,
+                     {i:=fVal(value(footprintF))
+                      || U_B(frameB:=
+                                     fVal(value(footprintF)),
+                                     {i:=fVal(value(footprintF))
+                                      || heap:=heap}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            fVal(value(footprintF)),
+                                            {i:=fVal(value(footprintF))
+                                             || heap:=heap}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ returnsB({i:=fVal(value(footprintF)) || heap:=heap}
+            value(footprintB)),
+   returns_B(fVal(value(footprintF)),
+             {i:=fVal(value(footprintF)) || heap:=heap}
+               value(footprintB))
+ = TRUE,
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           _i,
+                                                                           {i:=_i}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcB({i:=_i}value(footprintB)),
+ normal_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ throwsExc_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ broke#92 = TRUE,
+ continued#93 = TRUE,
+ pP(fVal(value(footprintF))),
+ (boolean)(resultObject_q(value(footprintQ))) = TRUE,
+   (boolean)(resultObject_p(fVal(value(footprintF))))
+ = TRUE,
+ continued#62 = TRUE,
+ broke#61 = TRUE,
+ returns = TRUE,
+ throwsExc_p(fVal(value(footprintF))) = TRUE,
+ throwsExcF(value(footprintF)),
+ continued#41 = TRUE,
+ broke#40 = TRUE,
+ returns = TRUE,
+ throwsExc_f(value(footprintF)) = TRUE,
+ continued#115 = TRUE,
+ broke#114 = TRUE,
+ returns = TRUE,
+ throwsExc_q(value(footprintQ)) = TRUE,
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ pvElementOf(PV(result), frameQ),
+ pvElementOf(PV(exc), frameQ),
+ pvElementOf(PV(result), footprintQ),
+ pvElementOf(PV(exc), footprintQ),
+ pvElementOf(PV(result), frameA),
+ pvElementOf(PV(exc), frameA),
+ pvElementOf(PV(result), footprintA),
+ pvElementOf(PV(exc), footprintA),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 3 ----
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           _i,
+                                                                           {i:=_i}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ returns_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))
+                || U_B(frameB:=
+                               fVal(value(footprintF)),
+                               {i:=fVal(value(footprintF))
+                                || heap:=heap}
+                                 value(footprintB))}
+                 heap
+      = null.f@{U_f(frameF:=value(footprintF))}heap
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_f(frameF:=value(footprintF))}
+                         heap
+         = TRUE
+      |   o.f@{U_f(frameF:=value(footprintF))
+               || U_B(frameB:=
+                              fVal(value(footprintF)),
+                              {i:=fVal(value(footprintF))
+                               || heap:=heap}
+                                value(footprintB))}
+                heap
+        = o.f@{U_f(frameF:=value(footprintF))}heap
+      | (o, f) \in frameB),
+   normal_B(fVal(value(footprintF)),
+            {i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB))
+ = TRUE,
+   exceptionObject_B({i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))}
+                       i,
+                     {i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            _i,
+                                            {i:=_i}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{U_B(frameB:=
+                            _i,
+                            {i:=_i}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_B(frameB:=
+                           _i,
+                           {i:=_i}value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ returnsB({i:=_i}value(footprintB)),
+ exceptionObject_p(fVal(value(footprintF))) = null,
+ normal_p(fVal(value(footprintF))) = TRUE,
+ exceptionObject_q(value(footprintQ)) = null,
+ normal_q(value(footprintQ)) = TRUE,
+ exceptionObject_f(value(footprintF)) = null,
+   (int)(resultObject_f(value(footprintF)))
+ = fVal(value(footprintF)),
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))}heap
+      = null.f
+    | (null, f) \in frameF),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_f(frameF:=value(footprintF))}heap = o.f
+      | (o, f) \in frameF),
+ normal_f(value(footprintF)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ \forall any fp; (pP(fVal(fp)) | !throwsExcF(fp)),
+ footprintF \cap frameF = {},
+ frameF \cap relevant = {},
+ footprintB \cap frameF = {}
+==>
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcB({i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB)),
+   throwsExc_B(fVal(value(footprintF)),
+               {i:=fVal(value(footprintF))
+                || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ returnsB({i:=fVal(value(footprintF)) || heap:=heap}
+            value(footprintB)),
+   returns_B(fVal(value(footprintF)),
+             {i:=fVal(value(footprintF)) || heap:=heap}
+               value(footprintB))
+ = TRUE,
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=_i
+                                                     || U_B(frameB:=
+                                                                    _i,
+                                                                    {i:=_i}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           _i,
+                                                                           {i:=_i}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcB({i:=_i}value(footprintB)),
+ normal_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ throwsExc_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ broke#92 = TRUE,
+ continued#93 = TRUE,
+ pP(fVal(value(footprintF))),
+ (boolean)(resultObject_q(value(footprintQ))) = TRUE,
+   (boolean)(resultObject_p(fVal(value(footprintF))))
+ = TRUE,
+ continued#62 = TRUE,
+ broke#61 = TRUE,
+ returns = TRUE,
+ throwsExc_p(fVal(value(footprintF))) = TRUE,
+ throwsExcF(value(footprintF)),
+ continued#41 = TRUE,
+ broke#40 = TRUE,
+ returns = TRUE,
+ throwsExc_f(value(footprintF)) = TRUE,
+ continued#115 = TRUE,
+ broke#114 = TRUE,
+ returns = TRUE,
+ throwsExc_q(value(footprintQ)) = TRUE,
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ pvElementOf(PV(result), frameQ),
+ pvElementOf(PV(exc), frameQ),
+ pvElementOf(PV(result), footprintQ),
+ pvElementOf(PV(exc), footprintQ),
+ pvElementOf(PV(result), frameA),
+ pvElementOf(PV(exc), frameA),
+ pvElementOf(PV(result), footprintA),
+ pvElementOf(PV(exc), footprintA),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 4 ----
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              _i,
+                                                                              {i:=_i}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ _P(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=fVal(value(footprintF))
+                                                     || U_B(frameB:=
+                                                                    fVal(value(footprintF)),
+                                                                    {i:=fVal(value(footprintF))
+                                                                     || heap:=heap}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=fVal(value(footprintF))
+                                                     || U_B(frameB:=
+                                                                    fVal(value(footprintF)),
+                                                                    {i:=fVal(value(footprintF))
+                                                                     || heap:=heap}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           fVal(value(footprintF)),
+                                                                           {i:=fVal(value(footprintF))
+                                                                            || heap:=heap}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+   returns_B(fVal(value(footprintF)),
+             {i:=fVal(value(footprintF)) || heap:=heap}
+               value(footprintB))
+ = TRUE,
+ throwsExc_B(_i, {i:=_i}value(footprintB)) = TRUE,
+   exceptionObject_B({i:=fVal(value(footprintF))
+                      || U_B(frameB:=
+                                     fVal(value(footprintF)),
+                                     {i:=fVal(value(footprintF))
+                                      || heap:=heap}
+                                       value(footprintB))}
+                       i,
+                     {i:=fVal(value(footprintF))
+                      || U_B(frameB:=
+                                     fVal(value(footprintF)),
+                                     {i:=fVal(value(footprintF))
+                                      || heap:=heap}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            fVal(value(footprintF)),
+                                            {i:=fVal(value(footprintF))
+                                             || heap:=heap}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))
+                || U_B(frameB:=
+                               fVal(value(footprintF)),
+                               {i:=fVal(value(footprintF))
+                                || heap:=heap}
+                                 value(footprintB))}
+                 heap
+      = null.f@{U_f(frameF:=value(footprintF))}heap
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_f(frameF:=value(footprintF))}
+                         heap
+         = TRUE
+      |   o.f@{U_f(frameF:=value(footprintF))
+               || U_B(frameB:=
+                              fVal(value(footprintF)),
+                              {i:=fVal(value(footprintF))
+                               || heap:=heap}
+                                value(footprintB))}
+                heap
+        = o.f@{U_f(frameF:=value(footprintF))}heap
+      | (o, f) \in frameB),
+ returnsB({i:=fVal(value(footprintF)) || heap:=heap}
+            value(footprintB)),
+ \forall Field f;
+   (    null.f@{U_B(frameB:=
+                            _i,
+                            {i:=_i}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_B(frameB:=
+                           _i,
+                           {i:=_i}value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ throwsExcB({i:=_i}value(footprintB)),
+ exceptionObject_p(fVal(value(footprintF))) = null,
+ normal_p(fVal(value(footprintF))) = TRUE,
+ exceptionObject_q(value(footprintQ)) = null,
+ normal_q(value(footprintQ)) = TRUE,
+ exceptionObject_f(value(footprintF)) = null,
+   (int)(resultObject_f(value(footprintF)))
+ = fVal(value(footprintF)),
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))}heap
+      = null.f
+    | (null, f) \in frameF),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_f(frameF:=value(footprintF))}heap = o.f
+      | (o, f) \in frameF),
+ normal_f(value(footprintF)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ \forall any fp; (pP(fVal(fp)) | !throwsExcF(fp)),
+ footprintF \cap frameF = {},
+ frameF \cap relevant = {},
+ footprintB \cap frameF = {}
+==>
+ _Q(seqConcat(seqConcat(seqSingleton(resultObject_B({i:=fVal(value(footprintF))
+                                                     || U_B(frameB:=
+                                                                    fVal(value(footprintF)),
+                                                                    {i:=fVal(value(footprintF))
+                                                                     || heap:=heap}
+                                                                      value(footprintB))}
+                                                      i,
+                                                    {i:=fVal(value(footprintF))
+                                                     || U_B(frameB:=
+                                                                    fVal(value(footprintF)),
+                                                                    {i:=fVal(value(footprintF))
+                                                                     || heap:=heap}
+                                                                      value(footprintB))
+                                                     || heap:={U_B(frameB:=
+                                                                           fVal(value(footprintF)),
+                                                                           {i:=fVal(value(footprintF))
+                                                                            || heap:=heap}
+                                                                             value(footprintB))}
+                                                                heap}
+                                                      value(footprintB))),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              _i,
+                                                                              {i:=_i}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcB({i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB)),
+   normal_B(fVal(value(footprintF)),
+            {i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB))
+ = TRUE,
+ continued#19 = TRUE,
+ broke#18 = TRUE,
+   throwsExc_B(fVal(value(footprintF)),
+               {i:=fVal(value(footprintF))
+                || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ broke#97 = TRUE,
+ continued#98 = TRUE,
+   exceptionObject_B({i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))}
+                       i,
+                     {i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            _i,
+                                            {i:=_i}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ normal_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ returnsB({i:=_i}value(footprintB)),
+ returns_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ pP(fVal(value(footprintF))),
+ (boolean)(resultObject_q(value(footprintQ))) = TRUE,
+   (boolean)(resultObject_p(fVal(value(footprintF))))
+ = TRUE,
+ continued#62 = TRUE,
+ broke#61 = TRUE,
+ returns = TRUE,
+ throwsExc_p(fVal(value(footprintF))) = TRUE,
+ throwsExcF(value(footprintF)),
+ continued#41 = TRUE,
+ broke#40 = TRUE,
+ returns = TRUE,
+ throwsExc_f(value(footprintF)) = TRUE,
+ continued#115 = TRUE,
+ broke#114 = TRUE,
+ returns = TRUE,
+ throwsExc_q(value(footprintQ)) = TRUE,
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ pvElementOf(PV(result), frameQ),
+ pvElementOf(PV(exc), frameQ),
+ pvElementOf(PV(result), footprintQ),
+ pvElementOf(PV(exc), footprintQ),
+ pvElementOf(PV(result), frameA),
+ pvElementOf(PV(exc), frameA),
+ pvElementOf(PV(result), footprintA),
+ pvElementOf(PV(exc), footprintA),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 5 ----
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=fVal(value(footprintF))
+                                                        || U_B(frameB:=
+                                                                       fVal(value(footprintF)),
+                                                                       {i:=fVal(value(footprintF))
+                                                                        || heap:=heap}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=fVal(value(footprintF))
+                                                        || U_B(frameB:=
+                                                                       fVal(value(footprintF)),
+                                                                       {i:=fVal(value(footprintF))
+                                                                        || heap:=heap}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              fVal(value(footprintF)),
+                                                                              {i:=fVal(value(footprintF))
+                                                                               || heap:=heap}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+   throwsExc_B(fVal(value(footprintF)),
+               {i:=fVal(value(footprintF))
+                || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              _i,
+                                                                              {i:=_i}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ throwsExc_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))
+                || U_B(frameB:=
+                               fVal(value(footprintF)),
+                               {i:=fVal(value(footprintF))
+                                || heap:=heap}
+                                 value(footprintB))}
+                 heap
+      = null.f@{U_f(frameF:=value(footprintF))}heap
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_f(frameF:=value(footprintF))}
+                         heap
+         = TRUE
+      |   o.f@{U_f(frameF:=value(footprintF))
+               || U_B(frameB:=
+                              fVal(value(footprintF)),
+                              {i:=fVal(value(footprintF))
+                               || heap:=heap}
+                                value(footprintB))}
+                heap
+        = o.f@{U_f(frameF:=value(footprintF))}heap
+      | (o, f) \in frameB),
+ throwsExcB({i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB)),
+ \forall Field f;
+   (    null.f@{U_B(frameB:=
+                            _i,
+                            {i:=_i}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_B(frameB:=
+                           _i,
+                           {i:=_i}value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ throwsExcB({i:=_i}value(footprintB)),
+ exceptionObject_p(fVal(value(footprintF))) = null,
+ normal_p(fVal(value(footprintF))) = TRUE,
+ exceptionObject_q(value(footprintQ)) = null,
+ normal_q(value(footprintQ)) = TRUE,
+ exceptionObject_f(value(footprintF)) = null,
+   (int)(resultObject_f(value(footprintF)))
+ = fVal(value(footprintF)),
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))}heap
+      = null.f
+    | (null, f) \in frameF),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_f(frameF:=value(footprintF))}heap = o.f
+      | (o, f) \in frameF),
+ normal_f(value(footprintF)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ \forall any fp; (pP(fVal(fp)) | !throwsExcF(fp)),
+ footprintF \cap frameF = {},
+ frameF \cap relevant = {},
+ footprintB \cap frameF = {}
+==>
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=fVal(value(footprintF))
+                                                        || U_B(frameB:=
+                                                                       fVal(value(footprintF)),
+                                                                       {i:=fVal(value(footprintF))
+                                                                        || heap:=heap}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=fVal(value(footprintF))
+                                                        || U_B(frameB:=
+                                                                       fVal(value(footprintF)),
+                                                                       {i:=fVal(value(footprintF))
+                                                                        || heap:=heap}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              fVal(value(footprintF)),
+                                                                              {i:=fVal(value(footprintF))
+                                                                               || heap:=heap}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              _i,
+                                                                              {i:=_i}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+   normal_B(fVal(value(footprintF)),
+            {i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB))
+ = TRUE,
+ continued#24 = TRUE,
+ broke#23 = TRUE,
+   exceptionObject_B({i:=fVal(value(footprintF))
+                      || U_B(frameB:=
+                                     fVal(value(footprintF)),
+                                     {i:=fVal(value(footprintF))
+                                      || heap:=heap}
+                                       value(footprintB))}
+                       i,
+                     {i:=fVal(value(footprintF))
+                      || U_B(frameB:=
+                                     fVal(value(footprintF)),
+                                     {i:=fVal(value(footprintF))
+                                      || heap:=heap}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            fVal(value(footprintF)),
+                                            {i:=fVal(value(footprintF))
+                                             || heap:=heap}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ returnsB({i:=fVal(value(footprintF)) || heap:=heap}
+            value(footprintB)),
+   returns_B(fVal(value(footprintF)),
+             {i:=fVal(value(footprintF)) || heap:=heap}
+               value(footprintB))
+ = TRUE,
+ broke#97 = TRUE,
+ continued#98 = TRUE,
+   exceptionObject_B({i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))}
+                       i,
+                     {i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            _i,
+                                            {i:=_i}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ normal_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ returnsB({i:=_i}value(footprintB)),
+ returns_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ pP(fVal(value(footprintF))),
+ (boolean)(resultObject_q(value(footprintQ))) = TRUE,
+   (boolean)(resultObject_p(fVal(value(footprintF))))
+ = TRUE,
+ continued#62 = TRUE,
+ broke#61 = TRUE,
+ returns = TRUE,
+ throwsExc_p(fVal(value(footprintF))) = TRUE,
+ throwsExcF(value(footprintF)),
+ continued#41 = TRUE,
+ broke#40 = TRUE,
+ returns = TRUE,
+ throwsExc_f(value(footprintF)) = TRUE,
+ continued#115 = TRUE,
+ broke#114 = TRUE,
+ returns = TRUE,
+ throwsExc_q(value(footprintQ)) = TRUE,
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ pvElementOf(PV(result), frameQ),
+ pvElementOf(PV(exc), frameQ),
+ pvElementOf(PV(result), footprintQ),
+ pvElementOf(PV(exc), footprintQ),
+ pvElementOf(PV(result), frameA),
+ pvElementOf(PV(exc), frameA),
+ pvElementOf(PV(result), footprintA),
+ pvElementOf(PV(exc), footprintA),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+
+---- open goal 6 ----
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              _i,
+                                                                              {i:=_i}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ throwsExc_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))
+                || U_B(frameB:=
+                               fVal(value(footprintF)),
+                               {i:=fVal(value(footprintF))
+                                || heap:=heap}
+                                 value(footprintB))}
+                 heap
+      = null.f@{U_f(frameF:=value(footprintF))}heap
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !  o.<created>@{U_f(frameF:=value(footprintF))}
+                         heap
+         = TRUE
+      |   o.f@{U_f(frameF:=value(footprintF))
+               || U_B(frameB:=
+                              fVal(value(footprintF)),
+                              {i:=fVal(value(footprintF))
+                               || heap:=heap}
+                                value(footprintB))}
+                heap
+        = o.f@{U_f(frameF:=value(footprintF))}heap
+      | (o, f) \in frameB),
+   normal_B(fVal(value(footprintF)),
+            {i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB))
+ = TRUE,
+ \forall Field f;
+   (    null.f@{U_B(frameB:=
+                            _i,
+                            {i:=_i}value(footprintB))}
+                 heap
+      = null.f
+    | (null, f) \in frameB),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_B(frameB:=
+                           _i,
+                           {i:=_i}value(footprintB))}
+                heap
+        = o.f
+      | (o, f) \in frameB),
+ throwsExcB({i:=_i}value(footprintB)),
+ exceptionObject_p(fVal(value(footprintF))) = null,
+ normal_p(fVal(value(footprintF))) = TRUE,
+ exceptionObject_q(value(footprintQ)) = null,
+ normal_q(value(footprintQ)) = TRUE,
+ exceptionObject_f(value(footprintF)) = null,
+   (int)(resultObject_f(value(footprintF)))
+ = fVal(value(footprintF)),
+ \forall Field f;
+   (    null.f@{U_f(frameF:=value(footprintF))}heap
+      = null.f
+    | (null, f) \in frameF),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      | o.f@{U_f(frameF:=value(footprintF))}heap = o.f
+      | (o, f) \in frameF),
+ normal_f(value(footprintF)) = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ \forall any fp; (pP(fVal(fp)) | !throwsExcF(fp)),
+ footprintF \cap frameF = {},
+ frameF \cap relevant = {},
+ footprintB \cap frameF = {}
+==>
+ _Q(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(null)),
+              seqSingleton({U_B(frameB:=
+                                        fVal(value(footprintF)),
+                                        {i:=fVal(value(footprintF))
+                                         || heap:=heap}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  fVal(value(footprintF)),
+                                                  {i:=fVal(value(footprintF))
+                                                   || heap:=heap}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ _P(seqConcat(seqConcat(seqSingleton(null),
+                        seqSingleton(exceptionObject_B({i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))}
+                                                         i,
+                                                       {i:=_i
+                                                        || U_B(frameB:=
+                                                                       _i,
+                                                                       {i:=_i}
+                                                                         value(footprintB))
+                                                        || heap:={U_B(frameB:=
+                                                                              _i,
+                                                                              {i:=_i}
+                                                                                value(footprintB))}
+                                                                   heap}
+                                                         value(footprintB)))),
+              seqSingleton({U_B(frameB:=
+                                        _i,
+                                        {i:=_i}
+                                          value(footprintB))
+                            || heap:={U_B(frameB:=
+                                                  _i,
+                                                  {i:=_i}
+                                                    value(footprintB))}
+                                       heap}
+                             value(relevant)))),
+ throwsExcB({i:=fVal(value(footprintF)) || heap:=heap}
+              value(footprintB)),
+   throwsExc_B(fVal(value(footprintF)),
+               {i:=fVal(value(footprintF))
+                || heap:=heap}
+                 value(footprintB))
+ = TRUE,
+ returnsB({i:=fVal(value(footprintF)) || heap:=heap}
+            value(footprintB)),
+   returns_B(fVal(value(footprintF)),
+             {i:=fVal(value(footprintF)) || heap:=heap}
+               value(footprintB))
+ = TRUE,
+ broke#97 = TRUE,
+ continued#98 = TRUE,
+   exceptionObject_B({i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))}
+                       i,
+                     {i:=_i
+                      || U_B(frameB:=
+                                     _i,
+                                     {i:=_i}
+                                       value(footprintB))
+                      || heap:={U_B(frameB:=
+                                            _i,
+                                            {i:=_i}
+                                              value(footprintB))}
+                                 heap}
+                       value(footprintB))
+ = null,
+ normal_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ returnsB({i:=_i}value(footprintB)),
+ returns_B(_i, {i:=_i}value(footprintB)) = TRUE,
+ pP(fVal(value(footprintF))),
+ (boolean)(resultObject_q(value(footprintQ))) = TRUE,
+   (boolean)(resultObject_p(fVal(value(footprintF))))
+ = TRUE,
+ continued#62 = TRUE,
+ broke#61 = TRUE,
+ returns = TRUE,
+ throwsExc_p(fVal(value(footprintF))) = TRUE,
+ throwsExcF(value(footprintF)),
+ continued#41 = TRUE,
+ broke#40 = TRUE,
+ returns = TRUE,
+ throwsExc_f(value(footprintF)) = TRUE,
+ continued#115 = TRUE,
+ broke#114 = TRUE,
+ returns = TRUE,
+ throwsExc_q(value(footprintQ)) = TRUE,
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(i), frameF),
+ pvElementOf(PV(i), footprintF),
+ pvElementOf(PV(i), footprintQ),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameF),
+ pvElementOf(PV(exc), frameF),
+ pvElementOf(PV(result), footprintF),
+ pvElementOf(PV(exc), footprintF),
+ pvElementOf(PV(result), frameQ),
+ pvElementOf(PV(exc), frameQ),
+ pvElementOf(PV(result), footprintQ),
+ pvElementOf(PV(exc), footprintQ),
+ pvElementOf(PV(result), frameA),
+ pvElementOf(PV(exc), frameA),
+ pvElementOf(PV(result), footprintA),
+ pvElementOf(PV(exc), footprintA),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null
+ 
+

@@ -1,0 +1,17 @@
+Pa-neg-e-writes-own-fp	INTRULES intRules:javaSemantics RESULT  OPEN NODES   1179   OPEN GOALS 2   TIME 4.101s 
+Pa-reeval-det	INTRULES intRules:javaSemantics RESULT  OPEN NODES   1113   OPEN GOALS 1   TIME 3.38s 
+Pb1-npe-default-post	INTRULES intRules:javaSemantics RESULT  OPEN NODES   702   OPEN GOALS 1   TIME 1.712s 
+Pb2-npe-structural-post	INTRULES intRules:javaSemantics RESULT  OPEN NODES   1412   OPEN GOALS 1   TIME 3.22s 
+Pb3-neg-structural-post	INTRULES intRules:javaSemantics RESULT  OPEN NODES   1137   OPEN GOALS 3   TIME 2.572s 
+Pc-helper-abstract-expr	CRASH/TIMEOUT: Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.AbstractExpression@669b8190 <de.uka.ilkd.key.java.recoderext.AbstractExpression> Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.Abstr
+Pd-sub-eq	INTRULES intRules:javaSemantics RESULT  OPEN NODES   576   OPEN GOALS 1   TIME 1.671s 
+Pd-sub-lt	INTRULES intRules:javaSemantics RESULT  OPEN NODES   724   OPEN GOALS 2   TIME 1.788s 
+Pe-foreach	INTRULES intRules:javaSemantics RESULT  OPEN NODES   64   OPEN GOALS 1   TIME 0.671s 
+Pa2-reeval-unobs	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   1124   OPEN GOALS 0   TIME 4.51s 
+Pa3-reeval-nothing	CRASH/TIMEOUT: Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.AbstractExpression@4fa3bebe <de.uka.ilkd.key.java.recoderext.AbstractExpression> Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.Abstr
+Pb4-npe-struct2	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   2291   OPEN GOALS 0   TIME 9.093s 
+Pb5-neg-npe-vs-aioobe	INTRULES intRules:javaSemantics RESULT  OPEN NODES   2669   OPEN GOALS 1   TIME 10.086s 
+Pb6-neg-npe-vs-none	INTRULES intRules:javaSemantics RESULT  OPEN NODES   1845   OPEN GOALS 1   TIME 8.884s 
+Pc2-helper-abstract-expr	CRASH/TIMEOUT: Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.AbstractExpression@5fdcc63f <de.uka.ilkd.key.java.recoderext.AbstractExpression> Error: Type analysis for general expressions is currently not implemented: de.uka.ilkd.key.java.recoderext.Abstr
+Pd2-sub-eq	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   707   OPEN GOALS 0   TIME 2.279s 
+Pd2-sub-lt	INTRULES intRules:javaSemantics RESULT  OPEN NODES   1123   OPEN GOALS 2   TIME 2.359s 

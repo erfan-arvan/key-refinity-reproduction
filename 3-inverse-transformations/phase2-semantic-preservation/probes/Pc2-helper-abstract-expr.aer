@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(b, frameE) &amp;&amp;
+  @   \disjoint(b, footprintE) &amp;&amp;
+  @   \disjoint(s, frameE);
+  @*/
+
+b = (/*@ assignable frameE;
+    @ accessible s, footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(s), \value(footprintE));
+    @*/
+   \abstract_expression boolean E);</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(b, frameE) &amp;&amp;
+  @   \disjoint(b, footprintE) &amp;&amp;
+  @   \disjoint(s, frameE);
+  @*/
+
+b = helper(s);</programTwo>
+    <methodLevelContext>private static boolean helper(String s) {
+    boolean res;
+    res = (/*@ assignable frameE;
+    @ accessible s, footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(s), \value(footprintE));
+    @*/
+   \abstract_expression boolean E);
+    return res;
+}</methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throwsExcE"><argSort>any</argSort><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="boolean" varName="b"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.String" varName="s"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

@@ -1,0 +1,236 @@
+---- open goal 1 ----
+ {b:=_b
+  || len:=l_7 * 2
+  || k:=  -2147483648
+        + (2147483648 + jdiv(l_5 * 2, 2)) % 4294967296
+  || m:=l_5 * 2}
+   {normal:=normal_Body(k, m, value(footprintB))
+    || throwsExc:=throwsExc_Body(k,
+                                 m,
+                                 value(footprintB))
+    || returns:=returns_Body(k, m, value(footprintB))}
+     (  (  !returns = TRUE & !throwsExc = TRUE
+         | returns = TRUE
+         & !throwsExc = TRUE
+         | !returns = TRUE
+         & throwsExc = TRUE)
+      & (    normal = TRUE
+         <-> !returns = TRUE & !throwsExc = TRUE)
+      & !returns = TRUE
+      & (    throwsExc = TRUE
+         <->   measuredByEmpty
+             & throwsB(k, m, value(footprintB)))),
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ l_7 <= 1073741823,
+ l_7 >= -1073741824,
+ (2147483648 + l_5 * 2) / 4294967296 = 0,
+ l_5 >= -1073741824,
+ l_5 <= 1073741823,
+ quotient_2 = 0,
+ _j = l_5 + l_4 * 2147483648,
+ _i = l_5 * 2,
+ l_6 * 2147483648 >= 1 + l_7 * -1,
+ l_4 * 2147483648 >= l_5 * -1,
+    l_4 * 2147483648
+ <= -1
+  + l_7
+  + l_6 * 2147483648
+  + l_5 * -1,
+ quotient_3 = 0,
+ (2147483648 + l_7 * 2) / 4294967296 = 0,
+ _b.length = l_7 + l_6 * 2147483648,
+ _len = l_7 * 2,
+ len <= 2147483647,
+ len >= -2147483648,
+ (2147483648 + i) / 4294967296 = 0,
+ i >= -2147483648,
+ i <= 2147483647,
+ quotient_1 = 0,
+ j = l_3 + l_2 * 2147483648,
+ i = l_3 * 2,
+ l_0 * 2147483648 >= 1 + l_1 * -1,
+ j >= 0,
+ j <= -1 + l_1 + l_0 * 2147483648,
+ (2147483648 + len) / 4294967296 = 0,
+ quotient_0 = 0,
+ l_0 * 2147483648 <= 2147483647 + l_1 * -1,
+ b.length = l_1 + l_0 * 2147483648,
+ len = l_1 * 2,
+ len <= 2147483647,
+ len >= -2147483648,
+ (2147483648 + i) / 4294967296 = 0,
+ j = l_11 + l_10 * 2147483648,
+ i = l_11 * 2,
+ l_8 * 2147483648 >= 1 + l_9 * -1,
+ j >= 0,
+ j <= -1 + l_9 + l_8 * 2147483648,
+ (2147483648 + len) / 4294967296 = 0,
+ b.length = l_9 + l_8 * 2147483648,
+ len = l_9 * 2
+==>
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ b = null,
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(j), frameB),
+ pvElementOf(PV(i), frameB),
+ pvElementOf(PV(k), frameB),
+ pvElementOf(PV(m), frameB),
+ pvElementOf(PV(len), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(cnd), frameB),
+ pvElementOf(PV(idx), frameB),
+ pvElementOf(PV(i), footprintB),
+ pvElementOf(PV(j), footprintB),
+ pvElementOf(PV(cnd), footprintB),
+ pvElementOf(PV(idx), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(k), footprintB),
+ pvElementOf(PV(m), footprintB),
+ pvElementOf(PV(i), relevant),
+ pvElementOf(PV(j), relevant),
+ pvElementOf(PV(k), relevant),
+ pvElementOf(PV(m), relevant),
+ pvElementOf(PV(cnd), relevant),
+ pvElementOf(PV(idx), relevant),
+ pvElementOf(PV(len), relevant),
+ pvElementOf(PV(b), frameB),
+ pvElementOf(PV(b), frameB),
+ b = null,
+ _b = null,
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameB),
+ pvElementOf(PV(exc), frameB),
+ pvElementOf(PV(result), footprintB),
+ pvElementOf(PV(exc), footprintB),
+ _objUnderTest = null,
+ {result:=null
+  || exc:=null
+  || cnd:=_cnd
+  || idx:=_idx
+  || b:=_b
+  || len:=l_7 * 2
+  || i:=l_5 * 2
+  || j:=l_5 + l_4 * 2147483648
+  || k:=l_5 + l_4 * 2147483648
+  || m:=  -2147483648
+        + (2147483648 + l_5 * 2) % 4294967296}
+   \<{try {method-frame(result->result, source=left(boolean, int, byte[], int, int, int, int, int)@Problem,this=_objUnderTest)
+       : {
+           \abstract_statement Body;
+           j++;
+           cnd=j<b.length;
+           idx=j*2;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_P(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                                     seqSingleton(exc)),
+                                           seqSingleton(value(relevant))),
+                                 seqSingleton(cnd)),
+                       seqSingleton(idx))),
+ {result:=null
+  || exc:=null
+  || cnd:=_cnd
+  || idx:=_idx
+  || b:=_b
+  || len:=l_7 * 2
+  || i:=l_5 * 2
+  || k:=  -2147483648
+        + (2147483648 + jdiv(l_5 * 2, 2)) % 4294967296
+  || m:=l_5 * 2}
+   {throwsExc:=throwsExc_Body(k, m, value(footprintB))
+    || returns:=returns_Body(k, m, value(footprintB))
+    || h:=heap}
+     {U_Body(frameB:=k, m, value(footprintB))
+      || heap:={U_Body(frameB:=k, m, value(footprintB))}
+                 heap}
+       {t:=exceptionObject_Body(k,
+                                m,
+                                value(footprintB))
+        || o_1:=resultObject_Body(k,
+                                  m,
+                                  value(footprintB))}
+         (     (   returns = TRUE
+                ->   !broke#40 = TRUE
+                   & !continued#41 = TRUE
+                   & returns = TRUE
+                   & t = null)
+             & (   throwsExc = TRUE
+                ->   !t = null
+                   & (  !broke#45 = TRUE
+                      & !continued#46 = TRUE
+                      & !returns = TRUE
+                      & !t = null))
+             & \forall Field f;
+                 \forall java.lang.Object o;
+                   (  (o, f) \in frameB
+                    | !o = null
+                    & !o.<created>@h = TRUE
+                    | o.f = o.f@h)
+          -> \<{try {method-frame(result->result, source=right(boolean, int, byte[], int, int, int, int, int)@Problem,this=_objUnderTest)
+                 : {
+                     if (returns) {
+                       return  o_1;
+                     }
+                     if (throwsExc) {
+                       throw  t;
+                     }
+                     i+=2;
+                     cnd=i<len;
+                     idx=i;
+                       return  null;
+                   }
+                 }   catch (Throwable t) {
+                   exc=t;
+                 }
+               }\> !_Q(seqConcat(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                                               seqSingleton(exc)),
+                                                     seqSingleton(value(relevant))),
+                                           seqSingleton(cnd)),
+                                 seqSingleton(idx))))
+ 
+

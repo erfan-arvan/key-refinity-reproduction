@@ -1,0 +1,130 @@
+[
+ {
+  "file": "B1-eq-all-int.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x == y  vs  (x - y) == 0, precondition: no precondition beyond x, y being ints",
+  "why": "no precondition beyond x, y being ints",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-ne-all-int.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x != y  vs  (x - y) != 0, precondition: no precondition beyond x, y being ints",
+  "why": "no precondition beyond x, y being ints",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-lt-all-int.aer",
+  "cat": "B1",
+  "kind": "neg",
+  "title": "x < y  vs  (x - y) < 0, precondition: no precondition beyond x, y being ints",
+  "why": "no precondition beyond x, y being ints",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B1-lt-nonneg.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x < y  vs  (x - y) < 0, precondition: x >= 0 && y >= 0 (array lengths, sizes, string lengths)",
+  "why": "x >= 0 && y >= 0 (array lengths, sizes, string lengths)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-lt-no-overflow.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x < y  vs  (x - y) < 0, precondition: the mathematical difference x - y is representable as an int (exact condition)",
+  "why": "the mathematical difference x - y is representable as an int (exact condition)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-le-all-int.aer",
+  "cat": "B1",
+  "kind": "neg",
+  "title": "x <= y  vs  (x - y) <= 0, precondition: no precondition beyond x, y being ints",
+  "why": "no precondition beyond x, y being ints",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B1-le-nonneg.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x <= y  vs  (x - y) <= 0, precondition: x >= 0 && y >= 0 (array lengths, sizes, string lengths)",
+  "why": "x >= 0 && y >= 0 (array lengths, sizes, string lengths)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-le-no-overflow.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x <= y  vs  (x - y) <= 0, precondition: the mathematical difference x - y is representable as an int (exact condition)",
+  "why": "the mathematical difference x - y is representable as an int (exact condition)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-gt-all-int.aer",
+  "cat": "B1",
+  "kind": "neg",
+  "title": "x > y  vs  (x - y) > 0, precondition: no precondition beyond x, y being ints",
+  "why": "no precondition beyond x, y being ints",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B1-gt-nonneg.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x > y  vs  (x - y) > 0, precondition: x >= 0 && y >= 0 (array lengths, sizes, string lengths)",
+  "why": "x >= 0 && y >= 0 (array lengths, sizes, string lengths)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-gt-no-overflow.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x > y  vs  (x - y) > 0, precondition: the mathematical difference x - y is representable as an int (exact condition)",
+  "why": "the mathematical difference x - y is representable as an int (exact condition)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-ge-all-int.aer",
+  "cat": "B1",
+  "kind": "neg",
+  "title": "x >= y  vs  (x - y) >= 0, precondition: no precondition beyond x, y being ints",
+  "why": "no precondition beyond x, y being ints",
+  "expect": "OPEN"
+ },
+ {
+  "file": "B1-ge-nonneg.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x >= y  vs  (x - y) >= 0, precondition: x >= 0 && y >= 0 (array lengths, sizes, string lengths)",
+  "why": "x >= 0 && y >= 0 (array lengths, sizes, string lengths)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-ge-no-overflow.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "x >= y  vs  (x - y) >= 0, precondition: the mathematical difference x - y is representable as an int (exact condition)",
+  "why": "the mathematical difference x - y is representable as an int (exact condition)",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-arrays-eq.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "Case 9 shape with arrays: a.length == b.length vs d == 0 (a, b may be null)",
+  "why": "array lengths are non-negative and immutable; re-reading .length is stable",
+  "expect": "CLOSED"
+ },
+ {
+  "file": "B1-arrays-gt.aer",
+  "cat": "B1",
+  "kind": "main",
+  "title": "Case 9 shape with arrays: a.length > b.length vs d > 0 (a, b may be null)",
+  "why": "array lengths are non-negative and immutable; re-reading .length is stable",
+  "expect": "CLOSED"
+ }
+]

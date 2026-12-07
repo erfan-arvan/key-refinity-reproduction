@@ -1,0 +1,12 @@
+B3-N1-contract-broken	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8716   OPEN GOALS 21   TIME 35.402s 
+B3-N2-f-throws-on-else-path	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5336   OPEN GOALS 3   TIME 29.896s 
+B3-N3-f-effects-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5425   OPEN GOALS 9   TIME 30.42s 
+B3-N4-Q-effect-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6143   OPEN GOALS 7   TIME 40.152s 
+B3-N5-Q-changes-f-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   12071   OPEN GOALS 40   TIME 55.66s 
+B3-N6-i-used-on-else-path	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5705   OPEN GOALS 9   TIME 39.223s 
+B3-W-Q-effects-unobservable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5636   OPEN GOALS 3   TIME 30.598s 
+B3-case1-N1-p-effect-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6380   OPEN GOALS 6   TIME 39.488s 
+B3-case1-N2-v-changes-p-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   7512   OPEN GOALS 7   TIME 50.953s 
+B3-case1-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6399   OPEN GOALS 3   TIME 45.161s 
+B3-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4508   OPEN GOALS 0   TIME 29.272s 
+B3-case1-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4623   OPEN GOALS 0   TIME 38.608s 

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(x, frameE) &amp;&amp;
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(g, frameE) &amp;&amp;
+  @   \disjoint(g, footprintE) &amp;&amp;
+  @   \disjoint(g, frameMid) &amp;&amp;
+  @   \disjoint(g, footprintMid) &amp;&amp;
+  @   \disjoint(x, frameMid) &amp;&amp;
+  @   \disjoint(frameE, footprintE) &amp;&amp;
+  @   \disjoint(frameE, relevant) &amp;&amp;
+  @   \disjoint(frameE, footprintPost);
+  @*/
+
+x = (/*@ assignable frameE;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+/*@ assignable frameMid;
+  @ accessible x, footprintMid;
+  @ exceptional_behavior requires throwsExcMid(x, \value(footprintMid));
+  @ return_behavior requires returnsMid(x, \value(footprintMid));
+  @*/
+\abstract_statement Mid;
+g = (/*@ assignable frameE;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+/*@ assignable framePost;
+  @ accessible g, x, footprintPost;
+  @ exceptional_behavior requires throwsExcPost(g, \value(footprintPost));
+  @ return_behavior requires returnsPost(g, \value(footprintPost));
+  @*/
+\abstract_statement Post;</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(x, frameE) &amp;&amp;
+  @   \disjoint(x, footprintE) &amp;&amp;
+  @   \disjoint(g, frameE) &amp;&amp;
+  @   \disjoint(g, footprintE) &amp;&amp;
+  @   \disjoint(g, frameMid) &amp;&amp;
+  @   \disjoint(g, footprintMid) &amp;&amp;
+  @   \disjoint(x, frameMid) &amp;&amp;
+  @   \disjoint(frameE, footprintE) &amp;&amp;
+  @   \disjoint(frameE, relevant) &amp;&amp;
+  @   \disjoint(frameE, footprintPost);
+  @*/
+
+x = (/*@ assignable frameE;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+/*@ assignable frameMid;
+  @ accessible x, footprintMid;
+  @ exceptional_behavior requires throwsExcMid(x, \value(footprintMid));
+  @ return_behavior requires returnsMid(x, \value(footprintMid));
+  @*/
+\abstract_statement Mid;
+g = x;
+/*@ assignable framePost;
+  @ accessible g, x, footprintPost;
+  @ exceptional_behavior requires throwsExcPost(g, \value(footprintPost));
+  @ return_behavior requires returnsPost(g, \value(footprintPost));
+  @*/
+\abstract_statement Post;</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameMid"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintMid"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="framePost"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintPost"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throwsExcE"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcMid"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="returnsMid"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcPost"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="returnsPost"><argSort>any</argSort><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="x"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="g"><relevantOne>2</relevantOne><relevantTwo>2</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

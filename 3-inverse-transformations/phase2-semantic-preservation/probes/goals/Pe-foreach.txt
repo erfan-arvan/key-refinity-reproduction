@@ -1,0 +1,49 @@
+---- open goal 1 ----
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _objUnderTest = null,
+ {result:=null || exc:=null || a:=_a || s:=0 || i:=0}
+   \<{try {method-frame(result->result, source=left(int[], int)@Problem,this=_objUnderTest)
+       : {
+           while ( i<a.length ) { {
+               s=s+a[i];
+             }
+             i++;
+           }
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_P(seqConcat(seqConcat(seqSingleton(result),
+                                 seqSingleton(exc)),
+                       seqSingleton(s))),
+ {result:=null
+  || exc:=null
+  || s:=0
+  || arr_1:=_a
+  || idx:=0}
+   \<{try {method-frame(result->result, source=right(int[], int)@Problem,this=_objUnderTest)
+       : {
+           while ( idx<arr_1.length ) { {
+               int v;
+               v=arr_1[idx]; {
+                 s=s+v;
+               }
+             }
+             idx++;
+           }
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_Q(seqConcat(seqConcat(seqSingleton(result),
+                                 seqSingleton(exc)),
+                       seqSingleton(s)))
+ 
+

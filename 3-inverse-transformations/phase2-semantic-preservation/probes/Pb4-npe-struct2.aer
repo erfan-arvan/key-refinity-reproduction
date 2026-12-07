@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1[0] == \result_2[0] &amp;&amp; \result_1[2] == \result_2[2] &amp;&amp; (((Object)\result_1[1]) == ((Object)\result_2[1]) || (((Object)\result_1[1]) != null &amp;&amp; ((Object)\result_2[1]) != null &amp;&amp; (((Object)\result_1[1]) instanceof java.lang.NullPointerException &lt;==&gt; ((Object)\result_2[1]) instanceof java.lang.NullPointerException) &amp;&amp; (((Object)\result_1[1]) instanceof java.lang.ArrayIndexOutOfBoundsException &lt;==&gt; ((Object)\result_2[1]) instanceof java.lang.ArrayIndexOutOfBoundsException)))">
+    <programOne>r = a.length;</programOne>
+    <programTwo>r = a.length;</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int[]" varName="a"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="r"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

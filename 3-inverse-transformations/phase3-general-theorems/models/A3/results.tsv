@@ -1,0 +1,8 @@
+A3-N1-Mid-reassigns-x	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5037   OPEN GOALS 9   TIME 72.25s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-N2-Mid-writes-e-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5765   OPEN GOALS 12   TIME 94.737s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-N3-e-writes-own-footprint	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5753   OPEN GOALS 12   TIME 144.131s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-N4-e-effects-observable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5814   OPEN GOALS 9   TIME 65.332s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-S-side-effect-free	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4831   OPEN GOALS 0   TIME 32.116s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-W-idempotent-effects	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5874   OPEN GOALS 9   TIME 61.749s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-fresh-local-at-use	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   2257   OPEN GOALS 0   TIME 13.309s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none
+A3-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   4568   OPEN GOALS 3   TIME 43.467s 	TMO=1200 MAXSTEPS=default INTRULES=java POSTRULES=none

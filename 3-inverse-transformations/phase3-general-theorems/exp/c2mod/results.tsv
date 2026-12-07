@@ -1,0 +1,2 @@
+C2-step-N1-length-odd	POSTRULES mod_axiom applied 48 INTRULES intRules:javaSemantics RESULT  OPEN NODES   4439   OPEN GOALS 1   TIME 25.877s 	TMO=600 MAXSTEPS=default INTRULES=java POSTRULES=mod_axiom
+C2-step-main	POSTRULES mod_axiom applied 48 INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   4265   OPEN GOALS 0   TIME 24.355s 	TMO=600 MAXSTEPS=default INTRULES=java POSTRULES=mod_axiom

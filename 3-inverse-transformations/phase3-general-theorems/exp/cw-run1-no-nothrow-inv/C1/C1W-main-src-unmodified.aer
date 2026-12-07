@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>//@ ghost \seq oldB;
+
+/*@ ae_constraint
+  @   \disjoint(frameB, i) &amp;&amp;
+  @   \disjoint(frameB, j) &amp;&amp;
+  @   \disjoint(frameB, x) &amp;&amp;
+  @   \disjoint(frameB, oldB) &amp;&amp;
+  @   \disjoint(frameB, a) &amp;&amp;
+  @   \disjoint(footprintB, i) &amp;&amp;
+  @   \disjoint(footprintB, j) &amp;&amp;
+  @   \disjoint(footprintB, x) &amp;&amp;
+  @   \disjoint(footprintB, oldB) &amp;&amp;
+  @   \disjoint(frameB, footprintB) &amp;&amp;
+  @   \disjoint(frameB, a[*]) &amp;&amp;
+  @   a != null &amp;&amp; st(0) == \value(frameB) &amp;&amp; true &amp;&amp; (\forall int q; 0 &lt;= q &amp;&amp; q &lt; a.length ==&gt; st((\bigint)q + 1) == stepF(st(q), q, a[q]));
+  @*/
+
+/*@ loop_invariant 0 &lt;= i &amp;&amp; i &lt;= a.length &amp;&amp; \value(frameB) == st(i);
+  @ assignable frameB, x, j, oldB;
+  @ decreases a.length - i;
+  @*/
+for (i = 0; i &lt; a.length; i++) {
+    x = a[i];
+    j = i;
+    /*@ assignable \hasTo(oldB);
+      @ accessible frameB;
+      @ normal_behavior ensures oldB == \value(frameB);
+      @ exceptional_behavior requires false;
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement GhostSetter;
+    /*@ assignable frameB;
+      @ accessible j, x, oldB, frameB, footprintB;
+      @ normal_behavior ensures \value(frameB) == stepF(oldB, j, x);
+      @ exceptional_behavior requires throwsB(oldB, j, x);
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement Body;
+}</programOne>
+    <programTwo>//@ ghost \seq oldB;
+
+/*@ ae_constraint
+  @   \disjoint(frameB, i) &amp;&amp;
+  @   \disjoint(frameB, j) &amp;&amp;
+  @   \disjoint(frameB, x) &amp;&amp;
+  @   \disjoint(frameB, oldB) &amp;&amp;
+  @   \disjoint(frameB, a) &amp;&amp;
+  @   \disjoint(footprintB, i) &amp;&amp;
+  @   \disjoint(footprintB, j) &amp;&amp;
+  @   \disjoint(footprintB, x) &amp;&amp;
+  @   \disjoint(footprintB, oldB) &amp;&amp;
+  @   \disjoint(frameB, footprintB) &amp;&amp;
+  @   \disjoint(frameB, a[*]) &amp;&amp;
+  @   a != null &amp;&amp; st(0) == \value(frameB) &amp;&amp; true &amp;&amp; (\forall int q; 0 &lt;= q &amp;&amp; q &lt; a.length ==&gt; st((\bigint)q + 1) == stepF(st(q), q, a[q]));
+  @*/
+
+i = 0;
+/*@ loop_invariant i == \index &amp;&amp; 0 &lt;= i &amp;&amp; i &lt;= a.length &amp;&amp; \value(frameB) == st(i);
+  @ assignable frameB, x, j, oldB, i;
+  @ decreases a.length - \index;
+  @*/
+for (Object e : a) {
+    x = e;
+    j = i++;
+    /*@ assignable \hasTo(oldB);
+      @ accessible frameB;
+      @ normal_behavior ensures oldB == \value(frameB);
+      @ exceptional_behavior requires false;
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement GhostSetter;
+    /*@ assignable frameB;
+      @ accessible j, x, oldB, frameB, footprintB;
+      @ normal_behavior ensures \value(frameB) == stepF(oldB, j, x);
+      @ exceptional_behavior requires throwsB(oldB, j, x);
+      @ return_behavior requires false;
+      @ break_behavior requires false;
+      @ continue_behavior requires false;
+      @*/
+    \abstract_statement Body;
+}</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="frameB"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintB"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+        <function funcName="st"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>Seq</resultSortName><argSort>int</argSort></function>
+        <function funcName="stepF"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>Seq</resultSortName><argSort>any</argSort><argSort>any</argSort><argSort>any</argSort></function>
+    </functions>
+    <predicates>
+        <predicate predName="throwsB"><argSort>any</argSort><argSort>any</argSort><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="java.lang.Object[]" varName="a"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="i"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="j"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="java.lang.Object" varName="x"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

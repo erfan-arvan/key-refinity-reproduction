@@ -1,0 +1,86 @@
+---- open goal 1 ----
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(    quotient_0
+                                       * -4294967296
+                                     + _x
+                                     + _y * -1)),
+              seqSingleton(2))),
+ _y <= _x,
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(    quotient_0
+                                       * -4294967296
+                                     + _x
+                                     + _y * -1)),
+              seqSingleton(1))),
+ (2147483648 + _x + _y * -1) / 4294967296 = quotient_0,
+ _y <= 2147483648 + quotient_0 * -4294967296 + _x,
+ quotient_0 >= 1,
+ _y >= 1 + quotient_0 * -4294967296 + _x,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(    quotient_0
+                                       * -4294967296
+                                     + _x
+                                     + _y * -1)),
+              seqSingleton(2))),
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(    quotient_0
+                                       * -4294967296
+                                     + _x
+                                     + _y * -1)),
+              seqSingleton(1))),
+ _objUnderTest = null
+ 
+
+---- open goal 2 ----
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(    quotient_0
+                                       * -4294967296
+                                     + _x
+                                     + _y * -1)),
+              seqSingleton(1))),
+ quotient_0 <= -1,
+ _y >= 1 + _x,
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(    quotient_0
+                                       * -4294967296
+                                     + _x
+                                     + _y * -1)),
+              seqSingleton(2))),
+ (2147483648 + _x + _y * -1) / 4294967296 = quotient_0,
+ _y >= -2147483647 + quotient_0 * -4294967296 + _x,
+ _y <= quotient_0 * -4294967296 + _x,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE
+==>
+ _Q(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(    quotient_0
+                                       * -4294967296
+                                     + _x
+                                     + _y * -1)),
+              seqSingleton(1))),
+ _P(seqConcat(seqConcat(seqConcat(seqSingleton(null),
+                                  seqSingleton(null)),
+                        seqSingleton(    quotient_0
+                                       * -4294967296
+                                     + _x
+                                     + _y * -1)),
+              seqSingleton(2))),
+ _objUnderTest = null
+ 
+

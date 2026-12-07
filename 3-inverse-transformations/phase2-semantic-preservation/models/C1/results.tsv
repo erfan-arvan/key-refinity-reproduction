@@ -1,0 +1,6 @@
+C1-step-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   12062   OPEN GOALS 0   TIME 64.987s 
+C1-step-N1-counter-observed-body-throws	INTRULES intRules:javaSemantics RESULT  OPEN NODES   2901   OPEN GOALS 2   TIME 19.358s 
+C1-step-N2-body-writes-array-variable	INTRULES intRules:javaSemantics RESULT  OPEN NODES   26155   OPEN GOALS 12   TIME 142.451s 
+C1-step-N3-body-writes-counter	INTRULES intRules:javaSemantics RESULT  OPEN NODES   17794   OPEN GOALS 8   TIME 116.897s 
+C1-main	CRASH/TIMEOUT: (3600 s limit, MAXSTEPS 300000)
+C1-N1-counter-observed-body-throws	CRASH/TIMEOUT: (2400 s limit, MAXSTEPS 300000)

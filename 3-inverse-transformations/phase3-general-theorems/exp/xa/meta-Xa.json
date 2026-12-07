@@ -1,0 +1,34 @@
+[
+ {
+  "file": "X1-frameB.aer",
+  "cat": "A2",
+  "kind": "probe",
+  "title": "A2-main + frameE # frameB",
+  "why": "",
+  "expect": "?"
+ },
+ {
+  "file": "X2-frameCA.aer",
+  "cat": "A2",
+  "kind": "probe",
+  "title": "A2-main + frameE # frameC, frameA",
+  "why": "",
+  "expect": "?"
+ },
+ {
+  "file": "X3-allframes.aer",
+  "cat": "A2",
+  "kind": "probe",
+  "title": "A2-main + frameE # frameB, frameC, frameA, frameEl",
+  "why": "",
+  "expect": "?"
+ },
+ {
+  "file": "X4-private.aer",
+  "cat": "A2",
+  "kind": "probe",
+  "title": "frameE disjoint from all other frames and footprints",
+  "why": "",
+  "expect": "?"
+ }
+]

@@ -1,0 +1,5 @@
+D1-order-N1-R-changes-size-inputs	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5324   OPEN GOALS 3   TIME 29.438s 
+D1-order-N2-both-may-throw	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8385   OPEN GOALS 8   TIME 45.165s 
+D1-order-N3-size-throws-after-R-effect	INTRULES intRules:javaSemantics RESULT  OPEN NODES   8360   OPEN GOALS 7   TIME 42.823s 
+D1-order-N4-size-effect-R-throws	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6621   OPEN GOALS 8   TIME 41.981s 
+D1-order-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   5844   OPEN GOALS 3   TIME 34.861s 

@@ -1,0 +1,2 @@
+B1G-eq	INTRULES intRules:javaSemantics RESULT  OPEN NODES   6088   OPEN GOALS 9   TIME 38.337s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none
+B1G-ge-no-overflow	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5772   OPEN GOALS 0   TIME 43.273s 	TMO=900 MAXSTEPS=default INTRULES=java POSTRULES=none

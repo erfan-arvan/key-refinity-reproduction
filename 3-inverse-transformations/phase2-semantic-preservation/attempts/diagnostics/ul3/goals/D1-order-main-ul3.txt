@@ -1,0 +1,2703 @@
+---- open goal 1 ----
+      throwsExc_size({a:=_a
+                      || r:=_r
+                      || out:=_out
+                      || heap:=heap}
+                       value(footprintS))
+    = TRUE
+ ->   !broke#23 = TRUE
+    & !continued#24 = TRUE
+    & !  exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                           {a:=_a
+                                                            || r:=_r
+                                                            || out:=_out
+                                                            || heap:=heap}
+                                                             value(footprintS))
+                               || a:=_a
+                               || r:=_r
+                               || out:=_out
+                               || heap:={U_size(irr(_size0), frameS:=
+                                                                     {a:=_a
+                                                                      || r:=_r
+                                                                      || out:=_out
+                                                                      || heap:=heap}
+                                                                       value(footprintS))}
+                                          heap}
+                                value(footprintS))
+       = null,
+      normal_size({a:=_a
+                   || r:=_r
+                   || out:=_out
+                   || heap:=heap}
+                    value(footprintS))
+    = TRUE
+ ->   !broke#28 = TRUE
+    & !continued#29 = TRUE
+    &   exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out
+                                                           || heap:=heap}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out
+                                                                     || heap:=heap}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+      = null
+    &    f_U_size_0({a:=_a
+                     || r:=_r
+                     || out:=_out
+                     || heap:=heap}
+                      value(footprintS))
+      >= 0,
+ \forall Field f;
+   (    null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))
+                || U_size(irr(_size0), frameS:=
+                                               {a:=_a
+                                                || r:=_r
+                                                || out:=_out
+                                                || heap:=heap}
+                                                 value(footprintS))}
+                 heap
+      = null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))}
+                 heap
+    | (null, f) \in frameS),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_recv(irr(_recv0), frameR:=
+                                                      {r:=_r
+                                                       || out:=_out}
+                                                        value(footprintR))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_recv(irr(_recv0), frameR:=
+                                             {r:=_r
+                                              || out:=_out}
+                                               value(footprintR))
+                 || U_size(irr(_size0), frameS:=
+                                                {a:=_a
+                                                 || r:=_r
+                                                 || out:=_out
+                                                 || heap:=heap}
+                                                  value(footprintS))}
+                  heap
+        = o_1.f@{U_recv(irr(_recv0), frameR:=
+                                             {r:=_r
+                                              || out:=_out}
+                                               value(footprintR))}
+                  heap
+      | (o_1, f) \in frameS),
+       normal_size({a:=_a
+                    || r:=_r
+                    || out:=_out
+                    || heap:=heap}
+                     value(footprintS))
+     = TRUE
+ <-> !  throwsExc_size({a:=_a
+                        || r:=_r
+                        || out:=_out
+                        || heap:=heap}
+                         value(footprintS))
+      = TRUE,
+       throwsExc_size({a:=_a
+                       || r:=_r
+                       || out:=_out
+                       || heap:=heap}
+                        value(footprintS))
+     = TRUE
+ <-> throwsExcS({a:=_a
+                 || r:=_r
+                 || out:=_out
+                 || heap:=heap}
+                  value(footprintS)),
+ \forall Field f;
+   (    null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))}
+                 heap
+      = null.f
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_recv(irr(_recv0), frameR:=
+                                           {r:=_r
+                                            || out:=_out}
+                                             value(footprintR))}
+                heap
+        = o.f
+      | (o, f) \in frameR),
+   normal_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+   exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                     {a:=_a
+                                                      || r:=_r
+                                                      || out:=_out}
+                                                       value(footprintS))
+                         || a:=_a
+                         || r:=_r
+                         || out:=_out
+                         || heap:={U_size(irr(_size0), frameS:=
+                                                               {a:=_a
+                                                                || r:=_r
+                                                                || out:=_out}
+                                                                 value(footprintS))}
+                                    heap}
+                          value(footprintS))
+ = null,
+    f_U_size_0({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ >= 0,
+ \forall Field f;
+   (    null.f@{U_size(irr(_size0), frameS:=
+                                            {a:=_a
+                                             || r:=_r
+                                             || out:=_out}
+                                              value(footprintS))}
+                 heap
+      = null.f
+    | (null, f) \in frameS),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out}
+                                             value(footprintS))}
+                heap
+        = o.f
+      | (o, f) \in frameS),
+   normal_size({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ freshLocs(heap) \cap footprintR = {},
+ footprintS \cap frameR = {},
+ footprintR \cap frameS = {},
+ frameR \cap frameS = {},
+    throwsExcR({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintR))
+ -> !throwsExcS({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintS)),
+    throwsExcS({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintS))
+ -> !throwsExcR({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintR))
+==>
+   returns_size({a:=_a
+                 || r:=_r
+                 || out:=_out
+                 || heap:=heap}
+                  value(footprintS))
+ = TRUE,
+ throwsExcR({r:=_r || out:=_out}value(footprintR)),
+   throwsExc_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+ throwsExcS({a:=_a || r:=_r || out:=_out}
+              value(footprintS)),
+ continued#66 = TRUE,
+ broke#65 = TRUE,
+   throwsExc_size({a:=_a || r:=_r || out:=_out}
+                    value(footprintS))
+ = TRUE,
+   returns_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+   returns_size({a:=_a || r:=_r || out:=_out}
+                  value(footprintS))
+ = TRUE,
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ pvElementOf(PV(result), frameS),
+ pvElementOf(PV(exc), frameS),
+ pvElementOf(PV(result), footprintS),
+ pvElementOf(PV(exc), footprintS),
+ pvElementOf(PV(result), frameTA),
+ pvElementOf(PV(exc), frameTA),
+ pvElementOf(PV(result), footprintTA),
+ pvElementOf(PV(exc), footprintTA),
+ _objUnderTest = null,
+ {U_recv(irr(_recv0), frameR:=
+                              {r:=_r || out:=_out}
+                                value(footprintR))
+  || U_size(irr(_size0), frameS:=
+                                 {a:=_a
+                                  || r:=_r
+                                  || out:=_out
+                                  || heap:=heap}
+                                   value(footprintS))
+  || result:=null
+  || exc:=null
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || rv:=f_U_recv_0({r:=_r || out:=_out}
+                      value(footprintR))
+  || throwsExc:=throwsExc_size({a:=_a
+                                || r:=_r
+                                || out:=_out
+                                || heap:=heap}
+                                 value(footprintS))
+  || n:=f_U_size_0({a:=_a
+                    || r:=_r
+                    || out:=_out
+                    || heap:=heap}
+                     value(footprintS))
+  || t:=exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out
+                                                           || heap:=heap}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out
+                                                                     || heap:=heap}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+  || heap:={U_recv(irr(_recv0), frameR:=
+                                        {r:=_r
+                                         || out:=_out}
+                                          value(footprintR))
+            || U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out
+                                            || heap:=heap}
+                                             value(footprintS))}
+             heap}
+   \<{try {method-frame(result->result, source=left(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : {
+           if (throwsExc) {
+             throw  t;
+           }
+           a=new Object[n];
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_P(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out))),
+ {U_size(irr(_size0), frameS:=
+                              {a:=_a
+                               || r:=_r
+                               || out:=_out}
+                                value(footprintS))
+  || result:=null
+  || exc:=null
+  || rv:=_rv
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || n:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+  || heap:={U_size(irr(_size0), frameS:=
+                                        {a:=_a
+                                         || r:=_r
+                                         || out:=_out}
+                                          value(footprintS))}
+             heap
+  || {dim0:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                         value(footprintS))}
+       length_1:=dim0}
+   \<{try {method-frame(result->result, source=right(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : { { {
+               o_1=
+               java.lang.Object[].<createArray>(length_1)@
+               java.lang.Object[];
+             }
+             o=o_1;
+           }
+           a=o;
+             \abstract_statement recv;
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_Q(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out)))
+ 
+
+---- open goal 2 ----
+ {U_recv(irr(_recv0), frameR:=
+                              {r:=_r || out:=_out}
+                                value(footprintR))
+  || U_size(irr(_size0), frameS:=
+                                 {a:=_a
+                                  || r:=_r
+                                  || out:=_out
+                                  || heap:=heap}
+                                   value(footprintS))
+  || result:=null
+  || exc:=null
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || rv:=f_U_recv_0({r:=_r || out:=_out}
+                      value(footprintR))
+  || throwsExc:=throwsExc_size({a:=_a
+                                || r:=_r
+                                || out:=_out
+                                || heap:=heap}
+                                 value(footprintS))
+  || returns:=FALSE
+  || n:=f_U_size_0({a:=_a
+                    || r:=_r
+                    || out:=_out
+                    || heap:=heap}
+                     value(footprintS))
+  || t:=exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out
+                                                           || heap:=heap}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out
+                                                                     || heap:=heap}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+  || o_2:=resultObject_size({U_size(irr(_size0), frameS:=
+                                                         {a:=_a
+                                                          || r:=_r
+                                                          || out:=_out
+                                                          || heap:=heap}
+                                                           value(footprintS))
+                             || a:=_a
+                             || r:=_r
+                             || out:=_out
+                             || heap:={U_size(irr(_size0), frameS:=
+                                                                   {a:=_a
+                                                                    || r:=_r
+                                                                    || out:=_out
+                                                                    || heap:=heap}
+                                                                     value(footprintS))}
+                                        heap}
+                              value(footprintS))
+  || heap:={U_recv(irr(_recv0), frameR:=
+                                        {r:=_r
+                                         || out:=_out}
+                                          value(footprintR))
+            || U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out
+                                            || heap:=heap}
+                                             value(footprintS))}
+             heap}
+   (returns = TRUE),
+      throwsExc_size({a:=_a
+                      || r:=_r
+                      || out:=_out
+                      || heap:=heap}
+                       value(footprintS))
+    = TRUE
+ ->   !broke#23 = TRUE
+    & !continued#24 = TRUE
+    & !  exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                           {a:=_a
+                                                            || r:=_r
+                                                            || out:=_out
+                                                            || heap:=heap}
+                                                             value(footprintS))
+                               || a:=_a
+                               || r:=_r
+                               || out:=_out
+                               || heap:={U_size(irr(_size0), frameS:=
+                                                                     {a:=_a
+                                                                      || r:=_r
+                                                                      || out:=_out
+                                                                      || heap:=heap}
+                                                                       value(footprintS))}
+                                          heap}
+                                value(footprintS))
+       = null,
+      normal_size({a:=_a
+                   || r:=_r
+                   || out:=_out
+                   || heap:=heap}
+                    value(footprintS))
+    = TRUE
+ ->   !broke#28 = TRUE
+    & !continued#29 = TRUE
+    &   exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out
+                                                           || heap:=heap}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out
+                                                                     || heap:=heap}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+      = null
+    &    f_U_size_0({a:=_a
+                     || r:=_r
+                     || out:=_out
+                     || heap:=heap}
+                      value(footprintS))
+      >= 0,
+ \forall Field f;
+   (    null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))
+                || U_size(irr(_size0), frameS:=
+                                               {a:=_a
+                                                || r:=_r
+                                                || out:=_out
+                                                || heap:=heap}
+                                                 value(footprintS))}
+                 heap
+      = null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))}
+                 heap
+    | (null, f) \in frameS),
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  !  o_1.<created>@{U_recv(irr(_recv0), frameR:=
+                                                      {r:=_r
+                                                       || out:=_out}
+                                                        value(footprintR))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_recv(irr(_recv0), frameR:=
+                                             {r:=_r
+                                              || out:=_out}
+                                               value(footprintR))
+                 || U_size(irr(_size0), frameS:=
+                                                {a:=_a
+                                                 || r:=_r
+                                                 || out:=_out
+                                                 || heap:=heap}
+                                                  value(footprintS))}
+                  heap
+        = o_1.f@{U_recv(irr(_recv0), frameR:=
+                                             {r:=_r
+                                              || out:=_out}
+                                               value(footprintR))}
+                  heap
+      | (o_1, f) \in frameS),
+       normal_size({a:=_a
+                    || r:=_r
+                    || out:=_out
+                    || heap:=heap}
+                     value(footprintS))
+     = TRUE
+ <-> !  throwsExc_size({a:=_a
+                        || r:=_r
+                        || out:=_out
+                        || heap:=heap}
+                         value(footprintS))
+      = TRUE,
+       throwsExc_size({a:=_a
+                       || r:=_r
+                       || out:=_out
+                       || heap:=heap}
+                        value(footprintS))
+     = TRUE
+ <-> throwsExcS({a:=_a
+                 || r:=_r
+                 || out:=_out
+                 || heap:=heap}
+                  value(footprintS)),
+ \forall Field f;
+   (    null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))}
+                 heap
+      = null.f
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_recv(irr(_recv0), frameR:=
+                                           {r:=_r
+                                            || out:=_out}
+                                             value(footprintR))}
+                heap
+        = o.f
+      | (o, f) \in frameR),
+   normal_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+   exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                     {a:=_a
+                                                      || r:=_r
+                                                      || out:=_out}
+                                                       value(footprintS))
+                         || a:=_a
+                         || r:=_r
+                         || out:=_out
+                         || heap:={U_size(irr(_size0), frameS:=
+                                                               {a:=_a
+                                                                || r:=_r
+                                                                || out:=_out}
+                                                                 value(footprintS))}
+                                    heap}
+                          value(footprintS))
+ = null,
+    f_U_size_0({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ >= 0,
+ \forall Field f;
+   (    null.f@{U_size(irr(_size0), frameS:=
+                                            {a:=_a
+                                             || r:=_r
+                                             || out:=_out}
+                                              value(footprintS))}
+                 heap
+      = null.f
+    | (null, f) \in frameS),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out}
+                                             value(footprintS))}
+                heap
+        = o.f
+      | (o, f) \in frameS),
+   normal_size({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ freshLocs(heap) \cap footprintR = {},
+ footprintS \cap frameR = {},
+ footprintR \cap frameS = {},
+ frameR \cap frameS = {},
+    throwsExcR({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintR))
+ -> !throwsExcS({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintS)),
+    throwsExcS({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintS))
+ -> !throwsExcR({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintR))
+==>
+   returns_size({a:=_a
+                 || r:=_r
+                 || out:=_out
+                 || heap:=heap}
+                  value(footprintS))
+ = TRUE,
+ throwsExcR({r:=_r || out:=_out}value(footprintR)),
+   throwsExc_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+ throwsExcS({a:=_a || r:=_r || out:=_out}
+              value(footprintS)),
+ continued#66 = TRUE,
+ broke#65 = TRUE,
+   throwsExc_size({a:=_a || r:=_r || out:=_out}
+                    value(footprintS))
+ = TRUE,
+   returns_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+   returns_size({a:=_a || r:=_r || out:=_out}
+                  value(footprintS))
+ = TRUE,
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ pvElementOf(PV(result), frameS),
+ pvElementOf(PV(exc), frameS),
+ pvElementOf(PV(result), footprintS),
+ pvElementOf(PV(exc), footprintS),
+ pvElementOf(PV(result), frameTA),
+ pvElementOf(PV(exc), frameTA),
+ pvElementOf(PV(result), footprintTA),
+ pvElementOf(PV(exc), footprintTA),
+ _objUnderTest = null,
+ {U_recv(irr(_recv0), frameR:=
+                              {r:=_r || out:=_out}
+                                value(footprintR))
+  || U_size(irr(_size0), frameS:=
+                                 {a:=_a
+                                  || r:=_r
+                                  || out:=_out
+                                  || heap:=heap}
+                                   value(footprintS))
+  || result:=null
+  || exc:=null
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || rv:=f_U_recv_0({r:=_r || out:=_out}
+                      value(footprintR))
+  || throwsExc:=throwsExc_size({a:=_a
+                                || r:=_r
+                                || out:=_out
+                                || heap:=heap}
+                                 value(footprintS))
+  || returns:=FALSE
+  || n:=f_U_size_0({a:=_a
+                    || r:=_r
+                    || out:=_out
+                    || heap:=heap}
+                     value(footprintS))
+  || t:=exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out
+                                                           || heap:=heap}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out
+                                                                     || heap:=heap}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+  || o_2:=resultObject_size({U_size(irr(_size0), frameS:=
+                                                         {a:=_a
+                                                          || r:=_r
+                                                          || out:=_out
+                                                          || heap:=heap}
+                                                           value(footprintS))
+                             || a:=_a
+                             || r:=_r
+                             || out:=_out
+                             || heap:={U_size(irr(_size0), frameS:=
+                                                                   {a:=_a
+                                                                    || r:=_r
+                                                                    || out:=_out
+                                                                    || heap:=heap}
+                                                                     value(footprintS))}
+                                        heap}
+                              value(footprintS))
+  || heap:={U_recv(irr(_recv0), frameR:=
+                                        {r:=_r
+                                         || out:=_out}
+                                          value(footprintR))
+            || U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out
+                                            || heap:=heap}
+                                             value(footprintS))}
+             heap}
+   \<{try {method-frame(result->result, source=left(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : { {
+             return  o_2;
+           }
+           if (throwsExc) {
+             throw  t;
+           }
+           a=new Object[n];
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_P(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out))),
+ {U_size(irr(_size0), frameS:=
+                              {a:=_a
+                               || r:=_r
+                               || out:=_out}
+                                value(footprintS))
+  || result:=null
+  || exc:=null
+  || rv:=_rv
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || n:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+  || dim0:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                        value(footprintS))
+  || heap:={U_size(irr(_size0), frameS:=
+                                        {a:=_a
+                                         || r:=_r
+                                         || out:=_out}
+                                          value(footprintS))}
+             heap}
+   \<{try {method-frame(result->result, source=right(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : { {
+             o=java.lang.Object[].<createArray>(dim0);
+           }
+           a=o;
+             \abstract_statement recv;
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_Q(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out)))
+ 
+
+---- open goal 3 ----
+ {U_size(irr(_size0), frameS:=
+                              {a:=_a
+                               || r:=_r
+                               || out:=_out}
+                                value(footprintS))
+  || result:=null
+  || exc:=null
+  || rv:=_rv
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || n:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+  || dim0:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                        value(footprintS))
+  || boolv:=FALSE
+  || heap:={U_size(irr(_size0), frameS:=
+                                        {a:=_a
+                                         || r:=_r
+                                         || out:=_out}
+                                          value(footprintS))}
+             heap}
+   (boolv = TRUE),
+      throwsExc_size({a:=_a
+                      || r:=_r
+                      || out:=_out
+                      || heap:={U_recv(irr(_recv0), frameR:=
+                                                            {r:=_r
+                                                             || out:=_out}
+                                                              value(footprintR))}
+                                 heap}
+                       value(footprintS))
+    = TRUE
+ ->   !  exceptionObject_size({a:=_a
+                               || r:=_r
+                               || out:=_out
+                               || U_size(irr(_size0), frameS:=
+                                                              {a:=_a
+                                                               || r:=_r
+                                                               || out:=_out
+                                                               || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                     {r:=_r
+                                                                                                      || out:=_out}
+                                                                                                       value(footprintR))}
+                                                                          heap}
+                                                                value(footprintS))
+                               || heap:={U_recv(irr(_recv0), frameR:=
+                                                                     {r:=_r
+                                                                      || out:=_out}
+                                                                       value(footprintR))
+                                         || U_size(irr(_size0), frameS:=
+                                                                        {a:=_a
+                                                                         || r:=_r
+                                                                         || out:=_out
+                                                                         || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                               {r:=_r
+                                                                                                                || out:=_out}
+                                                                                                                 value(footprintR))}
+                                                                                    heap}
+                                                                          value(footprintS))}
+                                          heap}
+                                value(footprintS))
+       = null
+    & (  !broke#23 = TRUE
+       & !continued#24 = TRUE
+       & !  exceptionObject_size({a:=_a
+                                  || r:=_r
+                                  || out:=_out
+                                  || U_size(irr(_size0), frameS:=
+                                                                 {a:=_a
+                                                                  || r:=_r
+                                                                  || out:=_out
+                                                                  || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                        {r:=_r
+                                                                                                         || out:=_out}
+                                                                                                          value(footprintR))}
+                                                                             heap}
+                                                                   value(footprintS))
+                                  || heap:={U_recv(irr(_recv0), frameR:=
+                                                                        {r:=_r
+                                                                         || out:=_out}
+                                                                          value(footprintR))
+                                            || U_size(irr(_size0), frameS:=
+                                                                           {a:=_a
+                                                                            || r:=_r
+                                                                            || out:=_out
+                                                                            || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                                  {r:=_r
+                                                                                                                   || out:=_out}
+                                                                                                                    value(footprintR))}
+                                                                                       heap}
+                                                                             value(footprintS))}
+                                             heap}
+                                   value(footprintS))
+          = null),
+      normal_size({a:=_a
+                   || r:=_r
+                   || out:=_out
+                   || heap:={U_recv(irr(_recv0), frameR:=
+                                                         {r:=_r
+                                                          || out:=_out}
+                                                           value(footprintR))}
+                              heap}
+                    value(footprintS))
+    = TRUE
+ ->   !broke#28 = TRUE
+    & !continued#29 = TRUE
+    &   exceptionObject_size({a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || U_size(irr(_size0), frameS:=
+                                                             {a:=_a
+                                                              || r:=_r
+                                                              || out:=_out
+                                                              || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                    {r:=_r
+                                                                                                     || out:=_out}
+                                                                                                      value(footprintR))}
+                                                                         heap}
+                                                               value(footprintS))
+                              || heap:={U_recv(irr(_recv0), frameR:=
+                                                                    {r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintR))
+                                        || U_size(irr(_size0), frameS:=
+                                                                       {a:=_a
+                                                                        || r:=_r
+                                                                        || out:=_out
+                                                                        || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                              {r:=_r
+                                                                                                               || out:=_out}
+                                                                                                                value(footprintR))}
+                                                                                   heap}
+                                                                         value(footprintS))}
+                                         heap}
+                               value(footprintS))
+      = null
+    &    f_U_size_0({a:=_a
+                     || r:=_r
+                     || out:=_out
+                     || heap:={U_recv(irr(_recv0), frameR:=
+                                                           {r:=_r
+                                                            || out:=_out}
+                                                             value(footprintR))}
+                                heap}
+                      value(footprintS))
+      >= 0,
+ \forall Field f;
+   \forall java.lang.Object o_1;
+     (  (o_1, f) \in frameS
+      | !o_1 = null
+      & !  o_1.<created>@{U_recv(irr(_recv0), frameR:=
+                                                      {r:=_r
+                                                       || out:=_out}
+                                                        value(footprintR))}
+                           heap
+         = TRUE
+      |   o_1.f@{U_recv(irr(_recv0), frameR:=
+                                             {r:=_r
+                                              || out:=_out}
+                                               value(footprintR))
+                 || U_size(irr(_size0), frameS:=
+                                                {a:=_a
+                                                 || r:=_r
+                                                 || out:=_out
+                                                 || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                       {r:=_r
+                                                                                        || out:=_out}
+                                                                                         value(footprintR))}
+                                                            heap}
+                                                  value(footprintS))}
+                  heap
+        = o_1.f@{U_recv(irr(_recv0), frameR:=
+                                             {r:=_r
+                                              || out:=_out}
+                                               value(footprintR))}
+                  heap),
+       normal_size({a:=_a
+                    || r:=_r
+                    || out:=_out
+                    || heap:={U_recv(irr(_recv0), frameR:=
+                                                          {r:=_r
+                                                           || out:=_out}
+                                                            value(footprintR))}
+                               heap}
+                     value(footprintS))
+     = TRUE
+ <-> !  throwsExc_size({a:=_a
+                        || r:=_r
+                        || out:=_out
+                        || heap:={U_recv(irr(_recv0), frameR:=
+                                                              {r:=_r
+                                                               || out:=_out}
+                                                                value(footprintR))}
+                                   heap}
+                         value(footprintS))
+      = TRUE,
+       throwsExc_size({a:=_a
+                       || r:=_r
+                       || out:=_out
+                       || heap:={U_recv(irr(_recv0), frameR:=
+                                                             {r:=_r
+                                                              || out:=_out}
+                                                               value(footprintR))}
+                                  heap}
+                        value(footprintS))
+     = TRUE
+ <-> throwsExcS({a:=_a
+                 || r:=_r
+                 || out:=_out
+                 || heap:={U_recv(irr(_recv0), frameR:=
+                                                       {r:=_r
+                                                        || out:=_out}
+                                                         value(footprintR))}
+                            heap}
+                  value(footprintS)),
+ \forall Field f;
+   (    null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))}
+                 heap
+      = null.f
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_recv(irr(_recv0), frameR:=
+                                           {r:=_r
+                                            || out:=_out}
+                                             value(footprintR))}
+                heap
+        = o.f
+      | (o, f) \in frameR),
+   normal_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+   exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                     {a:=_a
+                                                      || r:=_r
+                                                      || out:=_out}
+                                                       value(footprintS))
+                         || a:=_a
+                         || r:=_r
+                         || out:=_out
+                         || heap:={U_size(irr(_size0), frameS:=
+                                                               {a:=_a
+                                                                || r:=_r
+                                                                || out:=_out}
+                                                                 value(footprintS))}
+                                    heap}
+                          value(footprintS))
+ = null,
+    f_U_size_0({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ >= 0,
+ \forall Field f;
+   (    null.f@{U_size(irr(_size0), frameS:=
+                                            {a:=_a
+                                             || r:=_r
+                                             || out:=_out}
+                                              value(footprintS))}
+                 heap
+      = null.f
+    | (null, f) \in frameS),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out}
+                                             value(footprintS))}
+                heap
+        = o.f
+      | (o, f) \in frameS),
+   normal_size({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ freshLocs(heap) \cap footprintR = {},
+ footprintS \cap frameR = {},
+ footprintR \cap frameS = {},
+ frameR \cap frameS = {},
+    throwsExcR({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintR))
+ -> !throwsExcS({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintS)),
+    throwsExcS({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintS))
+ -> !throwsExcR({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintR))
+==>
+   returns_size({a:=_a
+                 || r:=_r
+                 || out:=_out
+                 || heap:={U_recv(irr(_recv0), frameR:=
+                                                       {r:=_r
+                                                        || out:=_out}
+                                                         value(footprintR))}
+                            heap}
+                  value(footprintS))
+ = TRUE,
+ throwsExcR({r:=_r || out:=_out}value(footprintR)),
+   throwsExc_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+ throwsExcS({a:=_a || r:=_r || out:=_out}
+              value(footprintS)),
+ continued#66 = TRUE,
+ broke#65 = TRUE,
+   throwsExc_size({a:=_a || r:=_r || out:=_out}
+                    value(footprintS))
+ = TRUE,
+   returns_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+   returns_size({a:=_a || r:=_r || out:=_out}
+                  value(footprintS))
+ = TRUE,
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ pvElementOf(PV(result), frameS),
+ pvElementOf(PV(exc), frameS),
+ pvElementOf(PV(result), footprintS),
+ pvElementOf(PV(exc), footprintS),
+ pvElementOf(PV(result), frameTA),
+ pvElementOf(PV(exc), frameTA),
+ pvElementOf(PV(result), footprintTA),
+ pvElementOf(PV(exc), footprintTA),
+ _objUnderTest = null,
+ {U_recv(irr(_recv0), frameR:=
+                              {r:=_r || out:=_out}
+                                value(footprintR))
+  || result:=null
+  || exc:=null
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || rv:=f_U_recv_0({r:=_r || out:=_out}
+                      value(footprintR))
+  || throwsExc:=throwsExc_size({a:=_a
+                                || r:=_r
+                                || out:=_out
+                                || heap:={U_recv(irr(_recv0), frameR:=
+                                                                      {r:=_r
+                                                                       || out:=_out}
+                                                                        value(footprintR))}
+                                           heap}
+                                 value(footprintS))
+  || returns:=FALSE
+  || U_size(irr(_size0), frameS:=
+                                 {a:=_a
+                                  || r:=_r
+                                  || out:=_out
+                                  || heap:={U_recv(irr(_recv0), frameR:=
+                                                                        {r:=_r
+                                                                         || out:=_out}
+                                                                          value(footprintR))}
+                                             heap}
+                                   value(footprintS))
+  || n:=f_U_size_0({a:=_a
+                    || r:=_r
+                    || out:=_out
+                    || heap:={U_recv(irr(_recv0), frameR:=
+                                                          {r:=_r
+                                                           || out:=_out}
+                                                            value(footprintR))}
+                               heap}
+                     value(footprintS))
+  || t:=exceptionObject_size({a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || U_size(irr(_size0), frameS:=
+                                                             {a:=_a
+                                                              || r:=_r
+                                                              || out:=_out
+                                                              || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                    {r:=_r
+                                                                                                     || out:=_out}
+                                                                                                      value(footprintR))}
+                                                                         heap}
+                                                               value(footprintS))
+                              || heap:={U_recv(irr(_recv0), frameR:=
+                                                                    {r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintR))
+                                        || U_size(irr(_size0), frameS:=
+                                                                       {a:=_a
+                                                                        || r:=_r
+                                                                        || out:=_out
+                                                                        || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                              {r:=_r
+                                                                                                               || out:=_out}
+                                                                                                                value(footprintR))}
+                                                                                   heap}
+                                                                         value(footprintS))}
+                                         heap}
+                               value(footprintS))
+  || o_2:=resultObject_size({a:=_a
+                             || r:=_r
+                             || out:=_out
+                             || U_size(irr(_size0), frameS:=
+                                                            {a:=_a
+                                                             || r:=_r
+                                                             || out:=_out
+                                                             || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                   {r:=_r
+                                                                                                    || out:=_out}
+                                                                                                     value(footprintR))}
+                                                                        heap}
+                                                              value(footprintS))
+                             || heap:={U_recv(irr(_recv0), frameR:=
+                                                                   {r:=_r
+                                                                    || out:=_out}
+                                                                     value(footprintR))
+                                       || U_size(irr(_size0), frameS:=
+                                                                      {a:=_a
+                                                                       || r:=_r
+                                                                       || out:=_out
+                                                                       || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                                             {r:=_r
+                                                                                                              || out:=_out}
+                                                                                                               value(footprintR))}
+                                                                                  heap}
+                                                                        value(footprintS))}
+                                        heap}
+                              value(footprintS))
+  || heap:={U_recv(irr(_recv0), frameR:=
+                                        {r:=_r
+                                         || out:=_out}
+                                          value(footprintR))
+            || U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out
+                                            || heap:={U_recv(irr(_recv0), frameR:=
+                                                                                  {r:=_r
+                                                                                   || out:=_out}
+                                                                                    value(footprintR))}
+                                                       heap}
+                                             value(footprintS))}
+             heap}
+   \<{try {method-frame(result->result, source=left(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : {
+           if (returns) {
+             return  o_2;
+           }
+           if (throwsExc) {
+             throw  t;
+           }
+           a=new Object[n];
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_P(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out))),
+ {U_size(irr(_size0), frameS:=
+                              {a:=_a
+                               || r:=_r
+                               || out:=_out}
+                                value(footprintS))
+  || result:=null
+  || exc:=null
+  || rv:=_rv
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || n:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+  || dim0:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                        value(footprintS))
+  || boolv:=FALSE
+  || heap:={U_size(irr(_size0), frameS:=
+                                        {a:=_a
+                                         || r:=_r
+                                         || out:=_out}
+                                          value(footprintS))}
+             heap}
+   \<{try {method-frame(result->result, source=right(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : { {
+             throw  new java.lang.NegativeArraySizeException ();
+             o=java.lang.Object[].<createArray>(dim0);
+           }
+           a=o;
+             \abstract_statement recv;
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_Q(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out)))
+ 
+
+---- open goal 4 ----
+ {U_recv(irr(_recv0), frameR:=
+                              {r:=_r || out:=_out}
+                                value(footprintR))
+  || result:=null
+  || exc:=null
+  || n:=_n
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || throwsExc:=throwsExc_recv({r:=_r || out:=_out}
+                                 value(footprintR))
+  || rv:=f_U_recv_0({r:=_r || out:=_out}
+                      value(footprintR))
+  || t:=exceptionObject_recv({U_recv(irr(_recv0), frameR:=
+                                                          {r:=_r
+                                                           || out:=_out}
+                                                            value(footprintR))
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_recv(irr(_recv0), frameR:=
+                                                                    {r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintR))}
+                                         heap}
+                               value(footprintR))
+  || heap:={U_recv(irr(_recv0), frameR:=
+                                        {r:=_r
+                                         || out:=_out}
+                                          value(footprintR))}
+             heap}
+   (throwsExc = TRUE),
+      throwsExc_recv({r:=_r || out:=_out}
+                       value(footprintR))
+    = TRUE
+ ->   !broke#8 = TRUE
+    & !continued#9 = TRUE
+    & !  exceptionObject_recv({U_recv(irr(_recv0), frameR:=
+                                                           {r:=_r
+                                                            || out:=_out}
+                                                             value(footprintR))
+                               || r:=_r
+                               || out:=_out
+                               || heap:={U_recv(irr(_recv0), frameR:=
+                                                                     {r:=_r
+                                                                      || out:=_out}
+                                                                       value(footprintR))}
+                                          heap}
+                                value(footprintR))
+       = null,
+ \forall Field f;
+   (    null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))}
+                 heap
+      = null.f
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_recv(irr(_recv0), frameR:=
+                                           {r:=_r
+                                            || out:=_out}
+                                             value(footprintR))}
+                heap
+        = o.f
+      | (o, f) \in frameR),
+       normal_recv({r:=_r || out:=_out}
+                     value(footprintR))
+     = TRUE
+ <-> !  throwsExc_recv({r:=_r || out:=_out}
+                         value(footprintR))
+      = TRUE,
+       throwsExc_recv({r:=_r || out:=_out}
+                        value(footprintR))
+     = TRUE
+ <-> throwsExcR({r:=_r || out:=_out}value(footprintR)),
+   exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                     {a:=_a
+                                                      || r:=_r
+                                                      || out:=_out}
+                                                       value(footprintS))
+                         || a:=_a
+                         || r:=_r
+                         || out:=_out
+                         || heap:={U_size(irr(_size0), frameS:=
+                                                               {a:=_a
+                                                                || r:=_r
+                                                                || out:=_out}
+                                                                 value(footprintS))}
+                                    heap}
+                          value(footprintS))
+ = null,
+    f_U_size_0({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ >= 0,
+ \forall Field f;
+   (    null.f@{U_size(irr(_size0), frameS:=
+                                            {a:=_a
+                                             || r:=_r
+                                             || out:=_out}
+                                              value(footprintS))}
+                 heap
+      = null.f
+    | (null, f) \in frameS),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out}
+                                             value(footprintS))}
+                heap
+        = o.f
+      | (o, f) \in frameS),
+   normal_size({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ = TRUE,
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ freshLocs(heap) \cap footprintR = {},
+ footprintS \cap frameR = {},
+ footprintR \cap frameS = {},
+ frameR \cap frameS = {},
+    throwsExcR({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintR))
+ -> !throwsExcS({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintS)),
+    throwsExcS({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintS))
+ -> !throwsExcR({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintR))
+==>
+ throwsExcS({a:=_a || r:=_r || out:=_out}
+              value(footprintS)),
+ continued#66 = TRUE,
+ broke#65 = TRUE,
+   throwsExc_size({a:=_a || r:=_r || out:=_out}
+                    value(footprintS))
+ = TRUE,
+   returns_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+   returns_size({a:=_a || r:=_r || out:=_out}
+                  value(footprintS))
+ = TRUE,
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ pvElementOf(PV(result), frameS),
+ pvElementOf(PV(exc), frameS),
+ pvElementOf(PV(result), footprintS),
+ pvElementOf(PV(exc), footprintS),
+ pvElementOf(PV(result), frameTA),
+ pvElementOf(PV(exc), frameTA),
+ pvElementOf(PV(result), footprintTA),
+ pvElementOf(PV(exc), footprintTA),
+ _objUnderTest = null,
+ {U_recv(irr(_recv0), frameR:=
+                              {r:=_r || out:=_out}
+                                value(footprintR))
+  || result:=null
+  || exc:=null
+  || n:=_n
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || throwsExc:=throwsExc_recv({r:=_r || out:=_out}
+                                 value(footprintR))
+  || rv:=f_U_recv_0({r:=_r || out:=_out}
+                      value(footprintR))
+  || t:=exceptionObject_recv({U_recv(irr(_recv0), frameR:=
+                                                          {r:=_r
+                                                           || out:=_out}
+                                                            value(footprintR))
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_recv(irr(_recv0), frameR:=
+                                                                    {r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintR))}
+                                         heap}
+                               value(footprintR))
+  || heap:={U_recv(irr(_recv0), frameR:=
+                                        {r:=_r
+                                         || out:=_out}
+                                          value(footprintR))}
+             heap}
+   \<{try {method-frame(result->result, source=left(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : { {
+             throw  t;
+           }
+             \abstract_statement size;
+           a=new Object[n];
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_P(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out))),
+ {U_size(irr(_size0), frameS:=
+                              {a:=_a
+                               || r:=_r
+                               || out:=_out}
+                                value(footprintS))
+  || result:=null
+  || exc:=null
+  || rv:=_rv
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || n:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+  || dim0:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                        value(footprintS))
+  || boolv:=FALSE
+  || heap:={U_size(irr(_size0), frameS:=
+                                        {a:=_a
+                                         || r:=_r
+                                         || out:=_out}
+                                          value(footprintS))}
+             heap}
+   \<{try {method-frame(result->result, source=right(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : { {
+             if (boolv)
+               throw  new java.lang.NegativeArraySizeException ();
+             o=java.lang.Object[].<createArray>(dim0);
+           }
+           a=o;
+             \abstract_statement recv;
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_Q(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out)))
+ 
+
+---- open goal 5 ----
+ {U_size(irr(_size0), frameS:=
+                              {a:=_a
+                               || r:=_r
+                               || out:=_out}
+                                value(footprintS))
+  || result:=null
+  || exc:=null
+  || rv:=_rv
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || throwsExc:=throwsExc_size({a:=_a
+                                || r:=_r
+                                || out:=_out}
+                                 value(footprintS))
+  || n:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+  || t:=exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+  || heap:={U_size(irr(_size0), frameS:=
+                                        {a:=_a
+                                         || r:=_r
+                                         || out:=_out}
+                                          value(footprintS))}
+             heap}
+   (throwsExc = TRUE),
+      throwsExc_recv({r:=_r || out:=_out}
+                       value(footprintR))
+    = TRUE
+ ->   !broke#8 = TRUE
+    & !continued#9 = TRUE
+    & !  exceptionObject_recv({U_recv(irr(_recv0), frameR:=
+                                                           {r:=_r
+                                                            || out:=_out}
+                                                             value(footprintR))
+                               || r:=_r
+                               || out:=_out
+                               || heap:={U_recv(irr(_recv0), frameR:=
+                                                                     {r:=_r
+                                                                      || out:=_out}
+                                                                       value(footprintR))}
+                                          heap}
+                                value(footprintR))
+       = null,
+ \forall Field f;
+   (    null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))}
+                 heap
+      = null.f
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_recv(irr(_recv0), frameR:=
+                                           {r:=_r
+                                            || out:=_out}
+                                             value(footprintR))}
+                heap
+        = o.f
+      | (o, f) \in frameR),
+       normal_recv({r:=_r || out:=_out}
+                     value(footprintR))
+     = TRUE
+ <-> !  throwsExc_recv({r:=_r || out:=_out}
+                         value(footprintR))
+      = TRUE,
+       throwsExc_recv({r:=_r || out:=_out}
+                        value(footprintR))
+     = TRUE
+ <-> throwsExcR({r:=_r || out:=_out}value(footprintR)),
+      throwsExc_size({a:=_a || r:=_r || out:=_out}
+                       value(footprintS))
+    = TRUE
+ ->   !broke#60 = TRUE
+    & !continued#61 = TRUE
+    & !  exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                           {a:=_a
+                                                            || r:=_r
+                                                            || out:=_out}
+                                                             value(footprintS))
+                               || a:=_a
+                               || r:=_r
+                               || out:=_out
+                               || heap:={U_size(irr(_size0), frameS:=
+                                                                     {a:=_a
+                                                                      || r:=_r
+                                                                      || out:=_out}
+                                                                       value(footprintS))}
+                                          heap}
+                                value(footprintS))
+       = null,
+      normal_size({a:=_a || r:=_r || out:=_out}
+                    value(footprintS))
+    = TRUE
+ ->   !broke#65 = TRUE
+    & !continued#66 = TRUE
+    &   exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+      = null
+    &    f_U_size_0({a:=_a || r:=_r || out:=_out}
+                      value(footprintS))
+      >= 0,
+ \forall Field f;
+   (    null.f@{U_size(irr(_size0), frameS:=
+                                            {a:=_a
+                                             || r:=_r
+                                             || out:=_out}
+                                              value(footprintS))}
+                 heap
+      = null.f
+    | (null, f) \in frameS),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out}
+                                             value(footprintS))}
+                heap
+        = o.f
+      | (o, f) \in frameS),
+       normal_size({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+     = TRUE
+ <-> !  throwsExc_size({a:=_a || r:=_r || out:=_out}
+                         value(footprintS))
+      = TRUE,
+       throwsExc_size({a:=_a || r:=_r || out:=_out}
+                        value(footprintS))
+     = TRUE
+ <-> throwsExcS({a:=_a || r:=_r || out:=_out}
+                  value(footprintS)),
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ freshLocs(heap) \cap footprintR = {},
+ footprintS \cap frameR = {},
+ footprintR \cap frameS = {},
+ frameR \cap frameS = {},
+    throwsExcR({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintR))
+ -> !throwsExcS({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintS)),
+    throwsExcS({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintS))
+ -> !throwsExcR({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintR)),
+    throwsExcR({r:=_r || out:=_out}value(footprintR))
+ -> !throwsExcS({a:=_a || r:=_r || out:=_out}
+                  value(footprintS)),
+    throwsExcS({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ -> !throwsExcR({r:=_r || out:=_out}value(footprintR))
+==>
+   returns_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+   returns_size({a:=_a || r:=_r || out:=_out}
+                  value(footprintS))
+ = TRUE,
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ pvElementOf(PV(result), frameS),
+ pvElementOf(PV(exc), frameS),
+ pvElementOf(PV(result), footprintS),
+ pvElementOf(PV(exc), footprintS),
+ pvElementOf(PV(result), frameTA),
+ pvElementOf(PV(exc), frameTA),
+ pvElementOf(PV(result), footprintTA),
+ pvElementOf(PV(exc), footprintTA),
+ _objUnderTest = null,
+ {U_recv(irr(_recv0), frameR:=
+                              {r:=_r || out:=_out}
+                                value(footprintR))
+  || result:=null
+  || exc:=null
+  || n:=_n
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || throwsExc:=throwsExc_recv({r:=_r || out:=_out}
+                                 value(footprintR))
+  || rv:=f_U_recv_0({r:=_r || out:=_out}
+                      value(footprintR))
+  || t:=exceptionObject_recv({U_recv(irr(_recv0), frameR:=
+                                                          {r:=_r
+                                                           || out:=_out}
+                                                            value(footprintR))
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_recv(irr(_recv0), frameR:=
+                                                                    {r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintR))}
+                                         heap}
+                               value(footprintR))
+  || heap:={U_recv(irr(_recv0), frameR:=
+                                        {r:=_r
+                                         || out:=_out}
+                                          value(footprintR))}
+             heap}
+   \<{try {method-frame(result->result, source=left(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : {
+           if (throwsExc) {
+             throw  t;
+           }
+             \abstract_statement size;
+           a=new Object[n];
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_P(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out))),
+ {U_size(irr(_size0), frameS:=
+                              {a:=_a
+                               || r:=_r
+                               || out:=_out}
+                                value(footprintS))
+  || result:=null
+  || exc:=null
+  || rv:=_rv
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || throwsExc:=throwsExc_size({a:=_a
+                                || r:=_r
+                                || out:=_out}
+                                 value(footprintS))
+  || n:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+  || t:=exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+  || heap:={U_size(irr(_size0), frameS:=
+                                        {a:=_a
+                                         || r:=_r
+                                         || out:=_out}
+                                          value(footprintS))}
+             heap}
+   \<{try {method-frame(result->result, source=right(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : { {
+             throw  t;
+           }
+           a=new Object[n];
+             \abstract_statement recv;
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_Q(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out)))
+ 
+
+---- open goal 6 ----
+ {U_recv(irr(_recv0), frameR:=
+                              {r:=_r || out:=_out}
+                                value(footprintR))
+  || result:=null
+  || exc:=null
+  || n:=_n
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || throwsExc:=throwsExc_recv({r:=_r || out:=_out}
+                                 value(footprintR))
+  || returns:=FALSE
+  || rv:=f_U_recv_0({r:=_r || out:=_out}
+                      value(footprintR))
+  || t:=exceptionObject_recv({U_recv(irr(_recv0), frameR:=
+                                                          {r:=_r
+                                                           || out:=_out}
+                                                            value(footprintR))
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_recv(irr(_recv0), frameR:=
+                                                                    {r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintR))}
+                                         heap}
+                               value(footprintR))
+  || o_1:=resultObject_recv({U_recv(irr(_recv0), frameR:=
+                                                         {r:=_r
+                                                          || out:=_out}
+                                                           value(footprintR))
+                             || r:=_r
+                             || out:=_out
+                             || heap:={U_recv(irr(_recv0), frameR:=
+                                                                   {r:=_r
+                                                                    || out:=_out}
+                                                                     value(footprintR))}
+                                        heap}
+                              value(footprintR))
+  || heap:={U_recv(irr(_recv0), frameR:=
+                                        {r:=_r
+                                         || out:=_out}
+                                          value(footprintR))}
+             heap}
+   (returns = TRUE),
+      throwsExc_recv({r:=_r || out:=_out}
+                       value(footprintR))
+    = TRUE
+ ->   !broke#8 = TRUE
+    & !continued#9 = TRUE
+    & !  exceptionObject_recv({U_recv(irr(_recv0), frameR:=
+                                                           {r:=_r
+                                                            || out:=_out}
+                                                             value(footprintR))
+                               || r:=_r
+                               || out:=_out
+                               || heap:={U_recv(irr(_recv0), frameR:=
+                                                                     {r:=_r
+                                                                      || out:=_out}
+                                                                       value(footprintR))}
+                                          heap}
+                                value(footprintR))
+       = null,
+ \forall Field f;
+   (    null.f@{U_recv(irr(_recv0), frameR:=
+                                            {r:=_r
+                                             || out:=_out}
+                                              value(footprintR))}
+                 heap
+      = null.f
+    | (null, f) \in frameR),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_recv(irr(_recv0), frameR:=
+                                           {r:=_r
+                                            || out:=_out}
+                                             value(footprintR))}
+                heap
+        = o.f
+      | (o, f) \in frameR),
+       normal_recv({r:=_r || out:=_out}
+                     value(footprintR))
+     = TRUE
+ <-> !  throwsExc_recv({r:=_r || out:=_out}
+                         value(footprintR))
+      = TRUE,
+       throwsExc_recv({r:=_r || out:=_out}
+                        value(footprintR))
+     = TRUE
+ <-> throwsExcR({r:=_r || out:=_out}value(footprintR)),
+      throwsExc_size({a:=_a || r:=_r || out:=_out}
+                       value(footprintS))
+    = TRUE
+ ->   !broke#60 = TRUE
+    & !continued#61 = TRUE
+    & !  exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                           {a:=_a
+                                                            || r:=_r
+                                                            || out:=_out}
+                                                             value(footprintS))
+                               || a:=_a
+                               || r:=_r
+                               || out:=_out
+                               || heap:={U_size(irr(_size0), frameS:=
+                                                                     {a:=_a
+                                                                      || r:=_r
+                                                                      || out:=_out}
+                                                                       value(footprintS))}
+                                          heap}
+                                value(footprintS))
+       = null,
+      normal_size({a:=_a || r:=_r || out:=_out}
+                    value(footprintS))
+    = TRUE
+ ->   !broke#65 = TRUE
+    & !continued#66 = TRUE
+    &   exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+      = null
+    &    f_U_size_0({a:=_a || r:=_r || out:=_out}
+                      value(footprintS))
+      >= 0,
+ \forall Field f;
+   (    null.f@{U_size(irr(_size0), frameS:=
+                                            {a:=_a
+                                             || r:=_r
+                                             || out:=_out}
+                                              value(footprintS))}
+                 heap
+      = null.f
+    | (null, f) \in frameS),
+ \forall Field f;
+   \forall java.lang.Object o;
+     (  !o.<created> = TRUE
+      |   o.f@{U_size(irr(_size0), frameS:=
+                                           {a:=_a
+                                            || r:=_r
+                                            || out:=_out}
+                                             value(footprintS))}
+                heap
+        = o.f
+      | (o, f) \in frameS),
+       normal_size({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+     = TRUE
+ <-> !  throwsExc_size({a:=_a || r:=_r || out:=_out}
+                         value(footprintS))
+      = TRUE,
+       throwsExc_size({a:=_a || r:=_r || out:=_out}
+                        value(footprintS))
+     = TRUE
+ <-> throwsExcS({a:=_a || r:=_r || out:=_out}
+                  value(footprintS)),
+ \forall Seq _res1; (!_P(_res1) | !_Q(_res1)),
+ Problem::exactInstance(_objUnderTest) = TRUE,
+ wellFormed(heap),
+ measuredByEmpty,
+ _objUnderTest.<created> = TRUE,
+ freshLocs(heap) \cap footprintR = {},
+ footprintS \cap frameR = {},
+ footprintR \cap frameS = {},
+ frameR \cap frameS = {},
+    throwsExcR({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintR))
+ -> !throwsExcS({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintS)),
+    throwsExcS({rv:=_rv
+                || n:=_n
+                || a:=_a
+                || r:=_r
+                || out:=_out}
+                 value(footprintS))
+ -> !throwsExcR({rv:=_rv
+                 || n:=_n
+                 || a:=_a
+                 || r:=_r
+                 || out:=_out}
+                  value(footprintR)),
+    throwsExcR({r:=_r || out:=_out}value(footprintR))
+ -> !throwsExcS({a:=_a || r:=_r || out:=_out}
+                  value(footprintS)),
+    throwsExcS({a:=_a || r:=_r || out:=_out}
+                 value(footprintS))
+ -> !throwsExcR({r:=_r || out:=_out}value(footprintR))
+==>
+   returns_recv({r:=_r || out:=_out}value(footprintR))
+ = TRUE,
+   returns_size({a:=_a || r:=_r || out:=_out}
+                  value(footprintS))
+ = TRUE,
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(rv), frameS),
+ pvElementOf(PV(rv), footprintS),
+ pvElementOf(PV(rv), frameTA),
+ pvElementOf(PV(rv), relevant),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(rv), footprintR),
+ pvElementOf(PV(n), frameR),
+ pvElementOf(PV(n), footprintR),
+ pvElementOf(PV(n), footprintS),
+ pvElementOf(PV(n), frameTA),
+ pvElementOf(PV(n), relevant),
+ pvElementOf(PV(a), frameR),
+ pvElementOf(PV(a), footprintR),
+ pvElementOf(PV(a), frameS),
+ pvElementOf(PV(a), frameTA),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(a), relevant),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameR),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), frameS),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), relevant),
+ pvElementOf(PV(r), footprintTA),
+ pvElementOf(PV(out), frameR),
+ pvElementOf(PV(out), frameS),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(out), frameTA),
+ pvElementOf(PV(result), relevant),
+ pvElementOf(PV(exc), relevant),
+ pvElementOf(PV(result), frameR),
+ pvElementOf(PV(exc), frameR),
+ pvElementOf(PV(result), footprintR),
+ pvElementOf(PV(exc), footprintR),
+ pvElementOf(PV(result), frameS),
+ pvElementOf(PV(exc), frameS),
+ pvElementOf(PV(result), footprintS),
+ pvElementOf(PV(exc), footprintS),
+ pvElementOf(PV(result), frameTA),
+ pvElementOf(PV(exc), frameTA),
+ pvElementOf(PV(result), footprintTA),
+ pvElementOf(PV(exc), footprintTA),
+ _objUnderTest = null,
+ {U_recv(irr(_recv0), frameR:=
+                              {r:=_r || out:=_out}
+                                value(footprintR))
+  || result:=null
+  || exc:=null
+  || n:=_n
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || throwsExc:=throwsExc_recv({r:=_r || out:=_out}
+                                 value(footprintR))
+  || returns:=FALSE
+  || rv:=f_U_recv_0({r:=_r || out:=_out}
+                      value(footprintR))
+  || t:=exceptionObject_recv({U_recv(irr(_recv0), frameR:=
+                                                          {r:=_r
+                                                           || out:=_out}
+                                                            value(footprintR))
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_recv(irr(_recv0), frameR:=
+                                                                    {r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintR))}
+                                         heap}
+                               value(footprintR))
+  || o_1:=resultObject_recv({U_recv(irr(_recv0), frameR:=
+                                                         {r:=_r
+                                                          || out:=_out}
+                                                           value(footprintR))
+                             || r:=_r
+                             || out:=_out
+                             || heap:={U_recv(irr(_recv0), frameR:=
+                                                                   {r:=_r
+                                                                    || out:=_out}
+                                                                     value(footprintR))}
+                                        heap}
+                              value(footprintR))
+  || heap:={U_recv(irr(_recv0), frameR:=
+                                        {r:=_r
+                                         || out:=_out}
+                                          value(footprintR))}
+             heap}
+   \<{try {method-frame(result->result, source=left(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : { {
+             return  o_1;
+           }
+           if (throwsExc) {
+             throw  t;
+           }
+             \abstract_statement size;
+           a=new Object[n];
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_P(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out))),
+ {U_size(irr(_size0), frameS:=
+                              {a:=_a
+                               || r:=_r
+                               || out:=_out}
+                                value(footprintS))
+  || result:=null
+  || exc:=null
+  || rv:=_rv
+  || a:=_a
+  || r:=_r
+  || out:=_out
+  || throwsExc:=throwsExc_size({a:=_a
+                                || r:=_r
+                                || out:=_out}
+                                 value(footprintS))
+  || n:=f_U_size_0({a:=_a || r:=_r || out:=_out}
+                     value(footprintS))
+  || t:=exceptionObject_size({U_size(irr(_size0), frameS:=
+                                                          {a:=_a
+                                                           || r:=_r
+                                                           || out:=_out}
+                                                            value(footprintS))
+                              || a:=_a
+                              || r:=_r
+                              || out:=_out
+                              || heap:={U_size(irr(_size0), frameS:=
+                                                                    {a:=_a
+                                                                     || r:=_r
+                                                                     || out:=_out}
+                                                                      value(footprintS))}
+                                         heap}
+                               value(footprintS))
+  || heap:={U_size(irr(_size0), frameS:=
+                                        {a:=_a
+                                         || r:=_r
+                                         || out:=_out}
+                                          value(footprintS))}
+             heap}
+   \<{try {method-frame(result->result, source=right(java.lang.Object, int, java.lang.Object[], java.lang.Object, java.lang.Object)@Problem,this=_objUnderTest)
+       : {
+           if (throwsExc) {
+             throw  t;
+           }
+           a=new Object[n];
+             \abstract_statement recv;
+             \abstract_statement toArray;
+           out=r;
+             return  null;
+         }
+       }   catch (Throwable t) {
+         exc=t;
+       }
+     }\> !_Q(seqConcat(seqConcat(seqConcat(seqSingleton(result),
+                                           seqSingleton(exc)),
+                                 seqSingleton(value(relevant))),
+                       seqSingleton(out)))
+ 
+

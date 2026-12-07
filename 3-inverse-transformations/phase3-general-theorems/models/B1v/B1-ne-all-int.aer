@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="\dl_inInt(x) &amp;&amp; \dl_inInt(y)" postCondition="\result_1==\result_2">
+    <programOne>d = x - y;
+if (x != y) {
+    /*@ assignable frameP;
+      @ accessible d, footprintP;
+      @ exceptional_behavior requires throwsExcP(d, \value(footprintP));
+      @ return_behavior requires returnsP(d, \value(footprintP));
+      @*/
+    \abstract_statement P;
+} else {
+    /*@ assignable frameQ;
+      @ accessible d, footprintQ;
+      @ exceptional_behavior requires throwsExcQ(d, \value(footprintQ));
+      @ return_behavior requires returnsQ(d, \value(footprintQ));
+      @*/
+    \abstract_statement Q;
+}</programOne>
+    <programTwo>d = x - y;
+if (d != 0) {
+    /*@ assignable frameP;
+      @ accessible d, footprintP;
+      @ exceptional_behavior requires throwsExcP(d, \value(footprintP));
+      @ return_behavior requires returnsP(d, \value(footprintP));
+      @*/
+    \abstract_statement P;
+} else {
+    /*@ assignable frameQ;
+      @ accessible d, footprintQ;
+      @ exceptional_behavior requires throwsExcQ(d, \value(footprintQ));
+      @ return_behavior requires returnsQ(d, \value(footprintQ));
+      @*/
+    \abstract_statement Q;
+}</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameP"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintP"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameQ"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintQ"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throwsExcP"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="returnsP"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcQ"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="returnsQ"><argSort>any</argSort><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="x"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="y"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="d"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:aeRelationalModel xmlns:ns2="http://www.key-project.org/abstractexecution" preCondition="" postCondition="\result_1==\result_2">
+    <programOne>/*@ ae_constraint
+  @   \disjoint(v, frameE) &amp;&amp;
+  @   \disjoint(v, footprintE) &amp;&amp;
+  @   \disjoint(h, frameE) &amp;&amp;
+  @   \disjoint(h, footprintE) &amp;&amp;
+  @   \disjoint(v, frameC) &amp;&amp;
+  @   \disjoint(h, frameC) &amp;&amp;
+  @   \disjoint(h, footprintC) &amp;&amp;
+  @   \disjoint(h, frameA) &amp;&amp;
+  @   \disjoint(h, footprintA) &amp;&amp;
+  @   \disjoint(v, frameA) &amp;&amp;
+  @   \disjoint(frameE, footprintE) &amp;&amp;
+  @   \disjoint(frameC, footprintE) &amp;&amp;
+  @   \disjoint(frameA, footprintE) &amp;&amp;
+  @   \disjoint(frameE, relevant) &amp;&amp;
+  @   \disjoint(frameE, footprintB);
+  @*/
+
+v = (/*@ assignable \nothing;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+if ((/*@ assignable frameC;
+    @ accessible v, footprintC;
+    @ exceptional_behavior requires throwsExcC(v, \value(footprintC));
+    @*/
+   \abstract_expression boolean c)) {
+    /*@ assignable frameA;
+      @ accessible v, footprintA;
+      @ exceptional_behavior requires throwsExcA(v, \value(footprintA));
+      @ return_behavior requires returnsA(v, \value(footprintA));
+      @*/
+    \abstract_statement A;
+    h = v;
+    /*@ assignable frameB;
+      @ accessible h, footprintB;
+      @ exceptional_behavior requires throwsExcB(h, \value(footprintB));
+      @ return_behavior requires returnsB(h, \value(footprintB));
+      @*/
+    \abstract_statement B;
+} else {
+    /*@ assignable frameEl;
+      @ accessible footprintEl;
+      @ exceptional_behavior requires throwsExcEl(\value(footprintEl));
+      @ return_behavior requires returnsEl(\value(footprintEl));
+      @*/
+    \abstract_statement Els;
+}</programOne>
+    <programTwo>/*@ ae_constraint
+  @   \disjoint(v, frameE) &amp;&amp;
+  @   \disjoint(v, footprintE) &amp;&amp;
+  @   \disjoint(h, frameE) &amp;&amp;
+  @   \disjoint(h, footprintE) &amp;&amp;
+  @   \disjoint(v, frameC) &amp;&amp;
+  @   \disjoint(h, frameC) &amp;&amp;
+  @   \disjoint(h, footprintC) &amp;&amp;
+  @   \disjoint(h, frameA) &amp;&amp;
+  @   \disjoint(h, footprintA) &amp;&amp;
+  @   \disjoint(v, frameA) &amp;&amp;
+  @   \disjoint(frameE, footprintE) &amp;&amp;
+  @   \disjoint(frameC, footprintE) &amp;&amp;
+  @   \disjoint(frameA, footprintE) &amp;&amp;
+  @   \disjoint(frameE, relevant) &amp;&amp;
+  @   \disjoint(frameE, footprintB);
+  @*/
+
+v = (/*@ assignable \nothing;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+if ((/*@ assignable frameC;
+    @ accessible v, footprintC;
+    @ exceptional_behavior requires throwsExcC(v, \value(footprintC));
+    @*/
+   \abstract_expression boolean c)) {
+    /*@ assignable frameA;
+      @ accessible v, footprintA;
+      @ exceptional_behavior requires throwsExcA(v, \value(footprintA));
+      @ return_behavior requires returnsA(v, \value(footprintA));
+      @*/
+    \abstract_statement A;
+    h = (/*@ assignable \nothing;
+    @ accessible footprintE;
+    @ exceptional_behavior requires throwsExcE(\value(footprintE));
+    @*/
+   \abstract_expression int e);
+    /*@ assignable frameB;
+      @ accessible h, footprintB;
+      @ exceptional_behavior requires throwsExcB(h, \value(footprintB));
+      @ return_behavior requires returnsB(h, \value(footprintB));
+      @*/
+    \abstract_statement B;
+} else {
+    /*@ assignable frameEl;
+      @ accessible footprintEl;
+      @ exceptional_behavior requires throwsExcEl(\value(footprintEl));
+      @ return_behavior requires returnsEl(\value(footprintEl));
+      @*/
+    \abstract_statement Els;
+}</programTwo>
+    <methodLevelContext></methodLevelContext>
+    <locationSets>
+        <locationSet funcName="relevant"><relevantOne>0</relevantOne><relevantTwo>0</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintE"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameC"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintC"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameA"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintA"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameB"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintB"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="frameEl"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+        <locationSet funcName="footprintEl"><relevantOne>-1</relevantOne><relevantTwo>-1</relevantTwo><resultSortName>LocSet</resultSortName></locationSet>
+    </locationSets>
+    <functions>
+
+    </functions>
+    <predicates>
+        <predicate predName="throwsExcE"><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcC"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcA"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="returnsA"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcB"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="returnsB"><argSort>any</argSort><argSort>any</argSort></predicate>
+        <predicate predName="throwsExcEl"><argSort>any</argSort></predicate>
+        <predicate predName="returnsEl"><argSort>any</argSort></predicate>
+    </predicates>
+    <programVariables>
+        <programVariable typeName="int" varName="v"><relevantOne>1</relevantOne><relevantTwo>1</relevantTwo></programVariable>
+        <programVariable typeName="int" varName="h"><relevantOne>2</relevantOne><relevantTwo>2</relevantTwo></programVariable>
+    </programVariables>
+</ns2:aeRelationalModel>

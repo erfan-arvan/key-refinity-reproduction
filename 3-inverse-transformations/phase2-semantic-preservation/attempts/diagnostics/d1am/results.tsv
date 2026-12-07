@@ -1,0 +1,2 @@
+D1-case3-main	INTRULES intRules:javaSemantics RESULT  CLOSED (proved) NODES   5747   OPEN GOALS 0   TIME 101.237s 
+D1-order-main	INTRULES intRules:javaSemantics RESULT  OPEN NODES   9775   OPEN GOALS 10   TIME 118.94s 
